@@ -7,7 +7,7 @@ import json, os, sys, html, glob
 ROOT = sys.argv[1] if len(sys.argv) > 1 else os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 HER = os.path.dirname(os.path.abspath(__file__))
 BASE = "https://bergverket.no"
-DATO = "2026-11-26"
+DATO = "2026-11-30"
 LOGO = '<svg viewBox="0 0 32 32" aria-hidden="true"><path d="M1.5 28.5 12 8.5l5.2 9.6 4-6.1 9.3 16.5Z" fill="currentColor"/><path d="M11.2 15h1.6v8.6h-1.6Z" fill="#101315"/><path d="m12 21.3 3 3-3 3-3-3Z" fill="#e57a41"/></svg>'
 
 TJENESTER = [
@@ -264,6 +264,7 @@ def footer():
           <li><a href="mailto:hei@bergverket.no">hei@bergverket.no</a></li>
           <li><a href="https://www.instagram.com/bergverket.no/" rel="me noopener">Instagram</a></li>
           <li><a href="https://www.facebook.com/bergverket.no" rel="me noopener">Facebook</a></li>
+          <li><a href="https://maps.google.com/?cid=9282270826489433244" rel="noopener">Google Maps</a></li>
           <li><a href="/personvern.html">Personvern</a></li>
           <li><button type="button" class="linkbtn" data-samtykke>Informasjonskapsler</button></li>
         </ul>
@@ -311,6 +312,11 @@ def aside_links(current):
     cur = ' aria-current="page"'
     return "\n".join(f'          <li><a href="{p}"{cur if p == current else ""}>{esc(t)}</a></li>' for p, t in TJENESTER)
 
+ORG = {"@type": "ProfessionalService", "@id": BASE + "/#org", "name": "Bergverket", "url": BASE + "/",
+       "logo": BASE + "/icon-512.png", "email": "hei@bergverket.no", "hasMap": "https://maps.google.com/?cid=9282270826489433244",
+       "address": {"@type": "PostalAddress", "addressLocality": "Stavanger", "addressRegion": "Rogaland", "addressCountry": "NO"},
+       "sameAs": ["https://www.instagram.com/bergverket.no/", "https://www.facebook.com/bergverket.no", "https://maps.google.com/?cid=9282270826489433244"]}
+
 def page(s):
     dato = s.get("dato", DATO)
     url = BASE + s["path"]
@@ -323,13 +329,14 @@ def page(s):
         {"@type": "WebPage" if not s.get("article") else "Article", "@id": url + "#side", "url": url,
          ("name" if not s.get("article") else "headline"): s["h1"], "description": s["desc"], "inLanguage": "nb-NO",
          "isPartOf": {"@id": BASE + "/#website"}, "dateModified": dato,
-         **({"datePublished": dato, "author": {"@id": BASE + "/#org"}, "publisher": {"@id": BASE + "/#org"}, "image": BASE + "/assets/og.jpg"} if s.get("article") else {"about": {"@id": BASE + "/#org"}})},
+         **({"datePublished": dato, "author": {"@id": BASE + "/#org"}, "publisher": {"@id": BASE + "/#org"}, "image": BASE + "/assets/og.jpg", "mainEntityOfPage": url, "about": {"@id": BASE + "/#org"}} if s.get("article") else {"about": {"@id": BASE + "/#org"}})},
+        ORG,
         {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": n, "item": u} for i, (n, u) in enumerate(crumbs)]},
     ]
     if s.get("service"):
         graph.append({"@type": "Service", "name": s["service"], "description": s["desc"], "url": url,
-                      "provider": {"@id": BASE + "/#org"},
-                      "areaServed": [{"@type": "Country", "name": "Norge"}, {"@type": "City", "name": "Stavanger"}]})
+                      "serviceType": s["service"], "provider": {"@id": BASE + "/#org"},
+                      "areaServed": [{"@type": "Country", "name": "Norge"}, {"@type": "City", "name": "Stavanger"}, {"@type": "AdministrativeArea", "name": "Rogaland"}]})
     if s.get("faq"):
         graph.append({"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in s["faq"]]})
     ld = json.dumps({"@context": "https://schema.org", "@graph": graph}, ensure_ascii=False, indent=1)
