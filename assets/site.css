@@ -368,7 +368,7 @@ fieldset.field { border: 0; margin: 0; padding: 0; }
   .menu-btn { padding: 10px; font-size: 0; gap: 0; }
 }
 /* ---------- Forside: case-lenke, Instagram, artikler, små animasjoner ---------- */
-.case__more { margin: 8px 0 0; }
+.case__more { margin: 8px 0 0; display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
 .case__more .btn { color: var(--rock-ink); }
 .ig { display: block; margin-top: clamp(40px, 6vw, 64px); border: 1px solid var(--rock-line); text-decoration: none; overflow: hidden; background: var(--rock-2); }
 .ig img { display: block; width: 100%; height: auto; transition: transform .6s cubic-bezier(.2,.7,.2,1); }
@@ -518,7 +518,8 @@ fieldset.field { border: 0; margin: 0; padding: 0; }
 .sc__title h3 { font-size: clamp(54px, 7.4vw, 104px); line-height: .86; font-weight: 900; margin: 14px 0 18px; letter-spacing: -.005em; }
 .sc__title p { margin: 0; color: var(--rock-muted); max-width: 46ch; font-size: 18px; }
 .sc__title .case__more { margin-top: 28px; }
-.sc__title .case__more .btn { color: var(--rock); }
+.sc__title .case__more .btn--ore { color: var(--rock); }
+.sc__title .case__more .btn--ghost:hover { background: var(--rock-ink); color: var(--rock); border-color: var(--rock-ink); }
 .sc__list { list-style: none; margin: 0; padding: 0; align-self: end; }
 .sc__list li { padding: 18px 0; border-bottom: 1px solid var(--rock-line); display: grid; gap: 4px; }
 .sc__list li:first-child { padding-top: 0; }
