@@ -20,6 +20,7 @@ TJENESTER = [
 SIDER = [
  {
   "path": "/nettbutikk-shopify/",
+  "dato": "2026-12-02",
   "kort": "Nettbutikk i Shopify",
   "title": "Nettbutikk i Shopify · Bergverket nettbyrå",
   "desc": "Vi lager nettbutikker i Shopify for små bedrifter i hele Norge: design, vareimport, Vipps og kort, frakt og vilkår på norsk. Første prat er uforpliktende.",
@@ -53,7 +54,7 @@ SIDER = [
 </ol>
 
 <h2>Eksempel: On the Record</h2>
-<p>Platesjappa On the Record i Trondheim ville selge brukte plater på nett ved siden av butikken. Vi bygde nettbutikken i Shopify fra bunnen, med eget tema, over 200 plater lagt inn fra bilder og regneark, og kortbetaling, frakt og vilkår på norsk. Butikken åpner 2. desember 2026.</p>
+<p>Platesjappa On the Record i Trondheim ville selge brukte plater på nett ved siden av butikken. Vi bygde nettbutikken i Shopify fra bunnen, med eget tema, over 200 plater lagt inn fra bilder og regneark, og kortbetaling, frakt og vilkår på norsk. Butikken åpnet kvelden 1. desember 2026, med offisiell åpning 2. desember.</p>
 """,
   "faq": [
    ("Hvor lang tid tar det å lage en nettbutikk?", "Det kommer an på hvor mange varer du har og hvor klart innholdet er. Du får en tidsplan sammen med tilbudet etter første prat."),
@@ -200,13 +201,14 @@ CASES = [
       </figure>
     </div>""",
   "h1": "On the Record",
-  "lead": "Platesjappa On the Record i Trondheim ville selge brukte plater på nett, ved siden av butikken. Vi bygde nettbutikken i Shopify fra bunnen, og den åpner 2. desember 2026.",
+  "dato": "2026-12-02",
+  "lead": "Platesjappa On the Record i Trondheim ville selge brukte plater på nett, ved siden av butikken. Vi bygde nettbutikken i Shopify fra bunnen. Butikken åpnet kvelden 1. desember 2026, med offisiell åpning 2. desember.",
   "butikk": "https://ontherecord.no",
   "butikk_tekst": "Besøk butikken på ontherecord.no",
   "body": """
 <div class="case-facts">
   <div><b>200+</b><span>plater lagt inn</span></div>
-  <div><b>2.12</b><span>åpningsdag 2026</span></div>
+  <div><b>2.12</b><span>offisiell åpning</span></div>
   <div><b>1</b><span>lager for butikk og nett</span></div>
 </div>
 <p><a href="https://ontherecord.no" rel="noopener">Besøk butikken på ontherecord.no</a></p>
@@ -271,6 +273,16 @@ def footer():
         <p>Nettbyrå i Stavanger for nettbutikker i Shopify, nettsider og automatisering med AI-agenter. For bedrifter i hele Norge. To berg, ett verk.</p>
       </div>
       <div>
+        <h2 class="foot-h">Sider</h2>
+        <ul>
+          <li><a href="/#oss">Om oss</a></li>
+          <li><a href="/#tjenester">Tjenester</a></li>
+          <li><a href="/#slik">Slik jobber vi</a></li>
+          <li><a href="/arbeid/on-the-record/">Arbeid</a></li>
+          <li><a href="/#sporsmal">Spørsmål</a></li>
+        </ul>
+      </div>
+      <div>
         <h2 class="foot-h">Tjenester</h2>
         <ul>
 {tj}
@@ -296,7 +308,9 @@ def footer():
   </div>
 </footer>'''
 
-def header():
+def header(current=""):
+    art = ' aria-current="page"' if current.startswith("/artikler") else ""
+    arb = ' aria-current="page"' if current.startswith("/arbeid/") else ""
     return f'''<header class="top">
   <div class="wrap">
     <a class="mark" href="/" aria-label="Bergverket, til forsiden">
@@ -307,9 +321,10 @@ def header():
     <button class="menu-btn" type="button" aria-expanded="false" aria-controls="meny"><span aria-hidden="true"></span>Meny</button>
     <nav class="nav" id="meny" aria-label="Hovedmeny">
       <a href="/#tjenester">Tjenester</a>
-      <a href="/arbeid/on-the-record/">Arbeid</a>
-      <a href="/artikler/">Artikler</a>
       <a href="/#oss">Om oss</a>
+      <a href="/#slik">Slik jobber vi</a>
+      <a href="/arbeid/on-the-record/"{arb}>Arbeid</a>
+      <a href="/artikler/"{art}>Artikler</a>
       <a class="btn btn--ore" href="/#kontakt">Start et prosjekt</a>
     </nav>
   </div>
@@ -407,9 +422,9 @@ def page(s):
 </head>
 <body>
 <a class="skip" href="#innhold">Hopp til innholdet</a>
-{header()}
+{header(s["path"])}
 <main id="innhold">
-<section class="sub-hero dark{' sub-hero--case' if s.get('hero_media') else ''}">
+<section class="sub-hero dark{' sub-hero--case' if s.get('hero_media') else ' sub-hero--art' if s.get('article') else ''}">
   <div class="wrap">
     <nav class="crumbs" aria-label="Brødsmuler">{crumb_html}</nav>
     <div class="depth">{esc(s["eyebrow"])}</div>
@@ -430,6 +445,10 @@ def page(s):
     <aside class="sub__aside" aria-label="Kontakt">
       <div class="aside-card">
         <div class="depth">Snakk med oss</div>
+        <div class="aside-faces" aria-hidden="true">
+          <img src="/assets/fabian.jpg" alt="" width="480" height="600">
+          <img src="/assets/viktor.jpg" alt="" width="480" height="600">
+        </div>
         <p>Fortell kort hva du vil få til, så svarer Fabian eller Viktor. Første prat er uforpliktende.</p>
         <a class="btn btn--ore" href="/#kontakt">Start et prosjekt</a>
         <a class="aside-mail" href="mailto:hei@bergverket.no">hei@bergverket.no</a>
@@ -462,12 +481,18 @@ def page(s):
 </html>
 '''
 
+def vis_dato(iso):
+    y, m, d = iso.split("-")
+    return f"{int(d)}.{int(m)}.{y}"
+
 def artikler_index():
-    lis = "\n".join(f'<li><a href="{a["path"]}">{esc(a["h1"])}</a><br>{esc(a["desc"])}</li>' for a in ART_SIDER)
+    lis = "\n".join(
+        f'<li><a href="{a["path"]}"><span class="rel__k">{esc(vis_dato(a["dato"]))}</span><strong>{esc(a["h1"])}</strong><span>{esc(a["desc"])}</span></a></li>'
+        for a in ART_SIDER)
     s = {"path": "/artikler/", "kort": "Artikler", "title": "Artikler om nettbutikk og nettside · Bergverket",
          "desc": "Korte, ærlige artikler om nettbutikk i Shopify, nettsider, Google og automatisering for små bedrifter.",
          "eyebrow": "Artikler", "h1": "Artikler", "lead": "Korte svar på det folk lurer på før de lager nettbutikk eller nettside.",
-         "body": f'<ul class="ticks">\n{lis}\n</ul>'}
+         "body": f'<ul class="art-index">\n{lis}\n</ul>'}
     return page(s)
 
 for s in SIDER:
@@ -494,7 +519,8 @@ if a in forside and b in forside:
     forside = forside[:forside.index(a) + len(a)] + forside_artikler() + forside[forside.index(b):]
     open(idx, "w", encoding="utf-8").write(forside)
 
-urls = [("/", DATO), ("/personvern.html", DATO)] + [(p, DATO) for p, _ in TJENESTER] + [(c["path"], DATO) for c in CASES] + [("/artikler/", max([DATO] + [a["dato"] for a in ART_SIDER]))] + [(a["path"], a["dato"]) for a in ART_SIDER]
+dato_for_sti = {s["path"]: s.get("dato", DATO) for s in SIDER}
+urls = [("/", "2026-12-02"), ("/personvern.html", DATO)] + [(p, dato_for_sti.get(p, DATO)) for p, _ in TJENESTER] + [(c["path"], c.get("dato", DATO)) for c in CASES] + [("/artikler/", max([DATO] + [a["dato"] for a in ART_SIDER]))] + [(a["path"], a["dato"]) for a in ART_SIDER]
 sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(
     f"  <url><loc>{BASE}{u}</loc><lastmod>{d}</lastmod></url>\n" for u, d in urls) + "</urlset>\n"
 open(os.path.join(ROOT, "sitemap.xml"), "w", encoding="utf-8").write(sm)
