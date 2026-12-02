@@ -1,0 +1,47 @@
+name: Sjekk nettstedet
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+env:
+  PYTHONDONTWRITEBYTECODE: "1"
+
+concurrency:
+  group: sjekk-nettstedet-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  innhold:
+    name: Artikler, lenker, sitemap og hemmeligheter
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 _verktoy/sjekk.py
+
+  generert:
+    name: Genererte filer er committet
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Kjør lag_sider.py og avvis diff
+        run: |
+          set -euo pipefail
+          python3 _verktoy/lag_sider.py
+          if [ -n "$(git status --porcelain)" ]; then
+            echo "lag_sider.py ville endret committede filer. Kjør skriptet fra repo-roten og commit resultatet."
+            git status --porcelain
+            git diff --
+            exit 1
+          fi
+
+  negativ:
+    name: Ødelagt kopi blir stoppet
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 _verktoy/sjekk.py --selvtest

@@ -5,6 +5,7 @@
 - Artikler: én JSON-fil per artikkel i `artikler/` (felt: path, kort, title, desc, h1, lead, body, faq, dato).
 - Kjør `python3 _verktoy/lag_sider.py` fra repo-roten. Den lager sidene, `/artikler/`, `sitemap.xml` og lenkene.
 - Legg ny artikkel til i `llms.txt` under «## Artikler».
+- Før en PR: kjør `python3 _verktoy/sjekk.py` fra repo-roten. GitHub Actions kjører den samme sjekken, og feiler hvis `lag_sider.py` ville endret filer som allerede er committet.
 
 ## Regler for artikler
 - Norsk, kort og konkret. Svar på noe kundene faktisk søker etter.
