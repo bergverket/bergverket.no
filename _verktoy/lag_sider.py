@@ -161,12 +161,28 @@ SIDER = [
 
 ]
 
+# Samme dato: behold rekkefølgen sidene ble publisert i. glob() er ikke stabil,
+# og en ny sortering ville byttet hvilke artikler som vises under «Mer fra Bergverket».
+PUBLISERT_REKKEFOLGE = [
+    "/artikler/hva-koster-en-nettbutikk/",
+    "/artikler/bli-funnet-pa-google/",
+    "/artikler/sjekkliste-for-nettbutikk-for-apning/",
+    "/artikler/shopify-eller-woocommerce/",
+]
+
+def _artikkel_nokkel(a):
+    try:
+        return PUBLISERT_REKKEFOLGE.index(a["path"])
+    except ValueError:
+        return len(PUBLISERT_REKKEFOLGE)
+
 ART_SIDER = []
 for f in glob.glob(os.path.join(HER, "artikler", "*.json")):
     a = json.load(open(f, encoding="utf-8"))
     a["article"] = True
     a["eyebrow"] = "Artikkel"
     ART_SIDER.append(a)
+ART_SIDER.sort(key=_artikkel_nokkel)
 # Case-sider (bare med kundens ja). Trond sa ja til On the Record-caset 2026-11-25.
 CASES = [
  {
@@ -185,12 +201,15 @@ CASES = [
     </div>""",
   "h1": "On the Record",
   "lead": "Platesjappa On the Record i Trondheim ville selge brukte plater på nett, ved siden av butikken. Vi bygde nettbutikken i Shopify fra bunnen, og den åpner 2. desember 2026.",
+  "butikk": "https://ontherecord.no",
+  "butikk_tekst": "Besøk butikken på ontherecord.no",
   "body": """
 <div class="case-facts">
   <div><b>200+</b><span>plater lagt inn</span></div>
   <div><b>2.12</b><span>åpningsdag 2026</span></div>
   <div><b>1</b><span>lager for butikk og nett</span></div>
 </div>
+<p><a href="https://ontherecord.no" rel="noopener">Besøk butikken på ontherecord.no</a></p>
 <h2>Utgangspunktet</h2>
 <p>On the Record selger brukte CD-er og LP-er i Trondheim. Hver plate er ofte den eneste i sitt slag, så alt må legges inn én og én, med riktig artist, tittel, format og stand. Det tar lang tid å gjøre for hånd, og det er derfor mange sjapper aldri kommer seg på nett.</p>
 <h2>Det vi gjorde</h2>
@@ -303,6 +322,12 @@ def hero_link(s):
         return '<a class="btn btn--ghost" href="/#tjenester">Se hva vi lager</a>'
     return '<a class="btn btn--ghost" href="/arbeid/on-the-record/">Se et eksempel</a>'
 
+def butikk_lenke(s):
+    url, tekst = s.get("butikk"), s.get("butikk_tekst")
+    if not url or not tekst:
+        return ""
+    return f'\n      <a class="btn btn--ghost" href="{esc(url)}" rel="noopener">{esc(tekst)}</a>'
+
 def cta_link(s):
     if s["path"].startswith("/arbeid/"):
         return '<a class="btn btn--ghost" href="/#tjenester">Se hva vi lager</a>'
@@ -392,7 +417,7 @@ def page(s):
     <p class="lead">{esc(s["lead"])}</p>{(chr(10) + '    <p class="updated">Publisert ' + dato + "</p>") if s.get("article") else ""}
     <div class="ctas">
       <a class="btn btn--ore" href="/#kontakt">Start et prosjekt <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5"/></svg></a>
-      {hero_link(s)}
+      {hero_link(s)}{butikk_lenke(s)}
     </div>{s.get('hero_media', '')}
   </div>
 </section>
