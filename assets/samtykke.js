@@ -104,14 +104,11 @@
     banner.className = 'consent';
     banner.setAttribute('aria-label', 'Informasjonskapsler');
     banner.innerHTML = harMeta
-      ? '<p><b>Får vi måle besøket ditt?</b> Statistikk (Google Analytics) viser oss hvordan siden brukes. ' +
-        'Markedsføring (Meta-pikselen) lar oss vise annonser på Facebook og Instagram til folk som har vært her. ' +
-        'Begge setter informasjonskapsler. Siden virker helt likt om du sier nei. <a href="/personvern.html#informasjonskapsler">Les mer</a></p>' +
+      ? '<p><b>Får vi måle besøket ditt?</b> Statistikk (Google Analytics) og markedsføring (Meta-pikselen) setter informasjonskapsler. Siden virker likt om du sier nei. <a href="/personvern.html#informasjonskapsler">Les mer</a></p>' +
         '<div class="consent__btns consent__btns--3"><button type="button" class="btn btn--ghost" data-svar="nei">Avslå</button>' +
         '<button type="button" class="btn btn--ghost" data-svar="stat">Bare statistikk</button>' +
         '<button type="button" class="btn btn--ghost" data-svar="alt">Godta alt</button></div>'
-      : '<p><b>Får vi måle besøket ditt?</b> Vi vil bruke Google Analytics til å se hvordan siden brukes, så vi kan gjøre den bedre. ' +
-        'Det setter informasjonskapsler. Siden virker helt likt om du sier nei. <a href="/personvern.html#informasjonskapsler">Les mer</a></p>' +
+      : '<p><b>Får vi måle besøket ditt?</b> Google Analytics setter informasjonskapsler, så vi ser hvordan siden brukes. Den virker likt om du sier nei. <a href="/personvern.html#informasjonskapsler">Les mer</a></p>' +
         '<div class="consent__btns"><button type="button" class="btn btn--ghost" data-svar="nei">Avslå</button>' +
         '<button type="button" class="btn btn--ghost" data-svar="alt">Godta</button></div>';
     banner.addEventListener('click', function (e) {

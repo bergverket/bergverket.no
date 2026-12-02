@@ -2,10 +2,22 @@
 # Tjenestesider står i SIDER under. Artikler er egne JSON-filer i _verktoy/artikler/ (en fil per artikkel),
 # med feltene path, kort, title, desc, h1, lead, body (HTML), faq ([[spm, svar], ...]) og dato (ÅÅÅÅ-MM-DD).
 # Ny artikkel: legg til en JSON-fil og kjør skriptet. Det lager også /artikler/, sitemap.xml og lenker i footeren.
-import json, os, sys, html, glob
+import hashlib, json, os, re, sys, html, glob
 
 ROOT = sys.argv[1] if len(sys.argv) > 1 else os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 HER = os.path.dirname(os.path.abspath(__file__))
+
+def ressurs_hash(navn):
+    p = os.path.join(ROOT, navn)
+    return hashlib.sha256(open(p, "rb").read()).hexdigest()[:10]
+
+CSS_V = ressurs_hash("assets/site.css")
+
+def stemple_css(tekst):
+    def bytt(m):
+        ren = m.group(1).split("?", 1)[0]
+        return f'href="{ren}?v={CSS_V}"'
+    return re.sub(r'href="([^"]*assets/site\.css(?:\?[^"]*)?)"', bytt, tekst)
 BASE = "https://bergverket.no"
 DATO = "2026-11-30"
 LOGO = '<svg viewBox="0 0 32 32" aria-hidden="true"><path d="M1.5 28.5 12 8.5l5.2 9.6 4-6.1 9.3 16.5Z" fill="currentColor"/><path d="M11.2 15h1.6v8.6h-1.6Z" fill="#101315"/><path d="m12 21.3 3 3-3 3-3-3Z" fill="#e57a41"/></svg>'
@@ -388,6 +400,18 @@ def page(s):
         faq_html = '<h2>Spørsmål</h2>\n<div class="faq">\n' + "\n".join(
             f'<details><summary>{esc(q)}</summary><div class="a"><p>{esc(a)}</p></div></details>' for q, a in s["faq"]) + "\n</div>"
     og_type = "article" if s.get("article") else "website"
+    if s.get("hero_media"):
+        hero_class = " sub-hero--case"
+    elif s.get("article"):
+        hero_class = " sub-hero--art"
+    elif s.get("liste"):
+        hero_class = " sub-hero--liste"
+    else:
+        hero_class = ""
+    ctas = "" if s.get("liste") else f'''    <div class="ctas">
+      <a class="btn btn--ore" href="/#kontakt">Start et prosjekt <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5"/></svg></a>
+      {hero_link(s)}{butikk_lenke(s)}
+    </div>'''
     return f'''<!doctype html>
 <html lang="nb">
 <head>
@@ -415,7 +439,7 @@ def page(s):
 <link rel="manifest" href="/site.webmanifest">
 <link rel="preload" href="/assets/fonts/big-shoulders.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/plex-sans.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/assets/site.css?v={CSS_V}">
 <script type="application/ld+json">
 {ld}
 </script>
@@ -424,16 +448,13 @@ def page(s):
 <a class="skip" href="#innhold">Hopp til innholdet</a>
 {header(s["path"])}
 <main id="innhold">
-<section class="sub-hero dark{' sub-hero--case' if s.get('hero_media') else ' sub-hero--art' if s.get('article') else ''}">
+<section class="sub-hero dark{hero_class}">
   <div class="wrap">
     <nav class="crumbs" aria-label="Brødsmuler">{crumb_html}</nav>
     <div class="depth">{esc(s["eyebrow"])}</div>
     <h1>{esc(s["h1"])}</h1>
     <p class="lead">{esc(s["lead"])}</p>{(chr(10) + '    <p class="updated">Publisert ' + dato + "</p>") if s.get("article") else ""}
-    <div class="ctas">
-      <a class="btn btn--ore" href="/#kontakt">Start et prosjekt <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5"/></svg></a>
-      {hero_link(s)}{butikk_lenke(s)}
-    </div>{s.get('hero_media', '')}
+    {ctas}{s.get('hero_media', '')}
   </div>
 </section>
 <div class="sub light">
@@ -446,8 +467,8 @@ def page(s):
       <div class="aside-card">
         <div class="depth">Snakk med oss</div>
         <div class="aside-faces" aria-hidden="true">
-          <img src="/assets/fabian.jpg" alt="" width="480" height="600">
-          <img src="/assets/viktor.jpg" alt="" width="480" height="600">
+          <img src="/assets/fabian.jpg" alt="" width="52" height="66" style="width:52px;height:66px;object-fit:cover">
+          <img src="/assets/viktor.jpg" alt="" width="52" height="66" style="width:52px;height:66px;object-fit:cover">
         </div>
         <p>Fortell kort hva du vil få til, så svarer Fabian eller Viktor. Første prat er uforpliktende.</p>
         <a class="btn btn--ore" href="/#kontakt">Start et prosjekt</a>
@@ -487,11 +508,14 @@ def vis_dato(iso):
 
 def artikler_index():
     lis = "\n".join(
-        f'<li><a href="{a["path"]}"><span class="rel__k">{esc(vis_dato(a["dato"]))}</span><strong>{esc(a["h1"])}</strong><span>{esc(a["desc"])}</span></a></li>'
+        f'<li><a href="{a["path"]}"><strong>{esc(a["h1"])}</strong>'
+        f'<span class="art-index__desc">{esc(a["desc"])}</span>'
+        f'<time class="art-index__dato" datetime="{esc(a["dato"])}">{esc(vis_dato(a["dato"]))}</time></a></li>'
         for a in ART_SIDER)
     s = {"path": "/artikler/", "kort": "Artikler", "title": "Artikler om nettbutikk og nettside · Bergverket",
          "desc": "Korte, ærlige artikler om nettbutikk i Shopify, nettsider, Google og automatisering for små bedrifter.",
          "eyebrow": "Artikler", "h1": "Artikler", "lead": "Korte svar på det folk lurer på før de lager nettbutikk eller nettside.",
+         "liste": True,
          "body": f'<ul class="art-index">\n{lis}\n</ul>'}
     return page(s)
 
@@ -517,7 +541,15 @@ forside = open(idx, encoding="utf-8").read()
 a, b = "<!-- ARTIKLER-START (lages av _verktoy/lag_sider.py) -->\n", "      <!-- ARTIKLER-SLUTT -->"
 if a in forside and b in forside:
     forside = forside[:forside.index(a) + len(a)] + forside_artikler() + forside[forside.index(b):]
-    open(idx, "w", encoding="utf-8").write(forside)
+forside = stemple_css(forside)
+open(idx, "w", encoding="utf-8").write(forside)
+for navn in ("404.html", "personvern.html"):
+    p = os.path.join(ROOT, navn)
+    if os.path.isfile(p):
+        gammel = open(p, encoding="utf-8").read()
+        ny = stemple_css(gammel)
+        if ny != gammel:
+            open(p, "w", encoding="utf-8").write(ny)
 
 dato_for_sti = {s["path"]: s.get("dato", DATO) for s in SIDER}
 urls = [("/", "2026-12-02"), ("/personvern.html", DATO)] + [(p, dato_for_sti.get(p, DATO)) for p, _ in TJENESTER] + [(c["path"], c.get("dato", DATO)) for c in CASES] + [("/artikler/", max([DATO] + [a["dato"] for a in ART_SIDER]))] + [(a["path"], a["dato"]) for a in ART_SIDER]
