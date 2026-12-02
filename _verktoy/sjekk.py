@@ -72,10 +72,12 @@ def ekstern(url):
 
 
 def splitt(url):
-    if "#" in url:
-        sti, frag = url.split("#", 1)
-        return sti.strip(), frag.strip()
-    return url.strip(), ""
+    sti, frag = url.strip(), ""
+    if "#" in sti:
+        sti, frag = sti.split("#", 1)
+    if "?" in sti:
+        sti = sti.split("?", 1)[0]
+    return sti.strip(), frag.strip()
 
 
 def peker(kilde, url, root):
@@ -456,9 +458,11 @@ def selvtest():
     krev(any("mangler/" in f for f in lenkefeil), "manglende lenke ble ikke stoppet")
     krev(any("ingen id" in f and "savnet" in f for f in lenkefeil), "manglende anker ble ikke stoppet")
     krev(any("mangler.png" in f for f in lenkefeil), "manglende css-fil ble ikke stoppet")
-    (root / "index.html").write_text('<a id="kontakt" href="/nettside/">ok</a><a href="/#kontakt">x</a>', encoding="utf-8")
+    (root / "index.html").write_text('<a id="kontakt" href="/nettside/">ok</a><a href="/#kontakt">x</a><link rel="stylesheet" href="/assets/site.css?v=abc">', encoding="utf-8")
     (root / "assets" / "site.css").write_text("p{}", encoding="utf-8")
     krev(sjekk_lenker(root) == [], "gyldige lenker ble stoppet: " + "; ".join(sjekk_lenker(root)))
+    (root / "index.html").write_text('<link rel="stylesheet" href="/assets/mangler.css?v=abc">', encoding="utf-8")
+    krev(any("mangler.css" in f for f in sjekk_lenker(root)), "versjonert lenke til manglende fil ble ikke stoppet")
     print("negativ test: manglende lenke og anker ble stoppet")
 
     art = root / "_verktoy" / "artikler" / "en-test.json"
