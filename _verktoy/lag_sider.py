@@ -181,6 +181,7 @@ PUBLISERT_REKKEFOLGE = [
     "/artikler/bli-funnet-pa-google/",
     "/artikler/sjekkliste-for-nettbutikk-for-apning/",
     "/artikler/shopify-eller-woocommerce/",
+    "/artikler/produkttekster-som-selger/",
 ]
 
 def _artikkel_nokkel(a):
