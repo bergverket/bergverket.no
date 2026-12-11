@@ -207,7 +207,6 @@ CASES = [
   "eyebrow": "Case · Nettbutikk i Shopify",
   "hero_media": """
 <div class="case-hero">
-      <div class="sc__glow" aria-hidden="true"></div>
       <figure class="browser">
         <div class="browser__bar" aria-hidden="true"><i></i><i></i><i></i><span>On the Record · nettbutikk</span></div>
         <picture><source srcset="/assets/arbeid/otr-forside-800.webp 800w, /assets/arbeid/otr-forside.webp 1493w" sizes="(max-width: 1200px) 92vw, 1120px" type="image/webp"><img src="/assets/arbeid/otr-forside.jpg" alt="Forsiden til nettbutikken On the Record: mørk bakgrunn, gul tekst «Plater, ikke algoritmer» og en stabel med plater" width="1493" height="812" fetchpriority="high" decoding="async"></picture>
@@ -411,7 +410,7 @@ def page(s):
         hero_class = ""
     ctas = "" if s.get("liste") else f'''    <div class="ctas">
       <a class="btn btn--ore" href="/#kontakt">Start et prosjekt <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5"/></svg></a>
-      {hero_link(s)}{butikk_lenke(s)}
+      {butikk_lenke(s).strip() or hero_link(s)}
     </div>'''
     return f'''<!doctype html>
 <html lang="nb">
