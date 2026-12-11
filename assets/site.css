@@ -698,3 +698,53 @@ h3, .case h3 { font-weight: 700; }
 
 /* Stikkordene: rolige punkter */
 .core li::before { background: var(--rock-muted); }
+
+/* ---------- Runde 7: unslop full modus ----------
+   Retning: gruvekart. Jordnær, presis, litt leken. Granitt og kobber.
+   Øyeblikk: tverrsnittet i toppen og ekte skjermbilder i caset. Signatur: dybdemerkene. */
+
+/* Overskrifter: setningsstil i Plex Sans, display-skriften bare i h1 og logo */
+h2, h3 { font-family: var(--body); text-transform: none; text-wrap: balance; }
+h2 { font-weight: 500; font-size: clamp(32px, 4vw, 48px); line-height: 1.08; letter-spacing: -.02em; }
+h3 { font-weight: 600; font-size: 20px; line-height: 1.25; letter-spacing: -.005em; }
+h1 { font-weight: 700; text-transform: none; font-size: clamp(56px, 7.4vw, 112px); line-height: .9; letter-spacing: -.005em; }
+.sub-hero h1 { font-weight: 700; text-transform: none; }
+.person h3, .svc h3 { font-size: clamp(22px, 2vw, 26px); }
+.sc__title h3, .case h3 { font-family: var(--body); font-weight: 500; text-transform: none; font-size: clamp(40px, 5vw, 64px); line-height: 1; letter-spacing: -.025em; }
+.sc__list b, .cut b { font-family: var(--body); font-weight: 600; text-transform: none; letter-spacing: 0; font-size: 17px; }
+.cut b { font-size: 16px; }
+.home-art__head h3 { font-size: 20px; }
+.layer-head .depth { margin-top: 14px; }
+
+/* Tverrsnittet får fjellet og tårnet over sjakta */
+.surface { position: relative; height: 96px; border-bottom: 1px solid var(--rock-line); }
+.surface__hill { position: absolute; inset: 0; width: 100%; height: 100%; }
+.surface__hill path { fill: var(--rock-3); }
+.surface__hill .ridge { fill: none; stroke: color-mix(in srgb, var(--rock-ink) 30%, transparent); stroke-width: 1; vector-effect: non-scaling-stroke; }
+.surface__frame { position: absolute; left: 25px; bottom: 0; width: 40px; height: 72px; fill: none; stroke: var(--rock-ink); stroke-width: 1.5; stroke-linejoin: round; }
+.surface__frame circle { stroke: var(--ore-hot); }
+@media (max-width: 880px) { .surface__frame { left: 17px; } }
+
+/* Tjenester som rader, ikke fire like kort */
+.services { display: block; border-top: 1px solid var(--line); }
+.svc { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr); grid-template-rows: auto auto 1fr; column-gap: clamp(24px, 5vw, 64px); row-gap: 8px; padding: clamp(24px, 3vw, 32px) 0; background: none; border: 0; border-bottom: 1px solid var(--line); border-radius: 0; overflow: visible; }
+.svc h3 { grid-column: 1; grid-row: 1; margin: 0; }
+.svc > p { grid-column: 1; grid-row: 2; font-size: 16px; }
+.svc .ticks { grid-column: 2; grid-row: 1 / span 3; margin: 0; }
+.svc .more { grid-column: 1; grid-row: 3; align-self: end; margin-top: 8px; }
+@media (max-width: 720px) {
+  .svc { grid-template-columns: 1fr; }
+  .svc h3, .svc > p, .svc .ticks, .svc .more { grid-column: 1; grid-row: auto; }
+  .svc .ticks { margin-top: 8px; }
+}
+
+/* Instagram som en rolig lenke, ikke et banner med tekst i bildet */
+.ig-line { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 16px; padding: 16px 0; border-block: 1px solid var(--line); text-decoration: none; font-weight: 500; }
+.ig-line__at { font-family: var(--mono); color: var(--muted); }
+.ig-line:hover span:last-child { color: var(--ore); }
+
+/* Portretter uten oransje stripe */
+.portrait::after { display: none; }
+
+/* Tall i samme skrift som resten, med faste sifre */
+.fact b, .sc .fact b, .case-facts b { font-family: var(--body); font-weight: 500; letter-spacing: -.03em; font-variant-numeric: tabular-nums; }
