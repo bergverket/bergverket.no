@@ -1,0 +1,24 @@
+{
+ "path": "/artikler/fra-woocommerce-til-shopify/",
+ "kort": "Fra WooCommerce til Shopify",
+ "dato": "2026-12-18",
+ "title": "Flytte nettbutikken fra WooCommerce til Shopify · Bergverket",
+ "desc": "Slik flytter du nettbutikken fra WooCommerce til Shopify uten å miste kunder eller plasseringen i Google: hva som flyttes, omdirigeringer og en enkel plan.",
+ "h1": "Slik flytter du nettbutikken fra WooCommerce til Shopify",
+ "lead": "Mange små nettbutikker startet på WordPress og WooCommerce, og merker etter hvert at oppdateringer, utvidelser og sikkerhet tar mye tid. Her er hva som flyttes, hva du må passe på, og en enkel plan for flyttingen.",
+ "body": "<h2>Når lønner det seg å flytte?</h2>\n<p>WooCommerce er et godt verktøy, men du har selv ansvaret for servere, oppdateringer av WordPress og utvidelser, sikkerhetskopier og at alt fortsatt virker etter hver oppdatering. Shopify tar seg av dette mot et fast månedsbeløp. Det kan lønne seg å flytte hvis du bruker mye tid på drift, hvis butikken har gått ned etter oppdateringer, eller hvis du vil kunne drive butikken fra mobilen. Les mer i <a href=\"/artikler/shopify-eller-woocommerce/\">Shopify eller WooCommerce for en liten nettbutikk?</a></p>\n\n<h2>Dette kan flyttes</h2>\n<ul class=\"ticks\">\n<li><strong>Varer:</strong> navn, beskrivelser, priser, varianter, lager og bilder. Kan eksporteres til regneark fra WooCommerce og importeres i Shopify, eller flyttes med en app for migrering.</li>\n<li><strong>Kunder:</strong> navn, e-post og adresser. Passord kan ikke flyttes, så kundene må lage nytt passord første gang de logger inn.</li>\n<li><strong>Tidligere ordre:</strong> kan flyttes med en migreringsapp, så du har historikken samlet. Det er ikke nødvendig for å komme i gang.</li>\n<li><strong>Sider og blogg:</strong> om oss, vilkår, kontakt og artikler. Tekstene kan kopieres over, men bør leses gjennom.</li>\n</ul>\n<p>Design, utvidelser og spesialfunksjoner kan ikke flyttes direkte. De må lages på nytt med et Shopify-tema og apper.</p>\n\n<h2>Ikke mist plasseringen i Google</h2>\n<p>Adressene til varene og kategoriene blir som regel annerledes i Shopify. En vare som lå på <code>/produkt/ullgenser</code>, havner gjerne på <code>/products/ullgenser</code>. Uten omdirigeringer får både Google og kundene en feilside når de klikker på gamle lenker.</p>\n<ol>\n<li>Lag en liste over alle gamle adresser før du flytter. Nettstedskartet til den gamle butikken er et godt sted å starte.</li>\n<li>Legg inn omdirigeringer (301) fra hver gammel adresse til den nye i Shopify. Det kan gjøres med en fil, ikke én og én.</li>\n<li>Behold titler og beskrivelser på de viktigste varene og kategoriene, så Google kjenner dem igjen.</li>\n<li>Send inn det nye nettstedskartet i Google Search Console, og følg med på feilsider de første ukene.</li>\n</ol>\n\n<h2>En enkel plan for flyttingen</h2>\n<ol>\n<li><strong>Kartlegg.</strong> Hvor mange varer, kategorier, kunder og sider har du? Hvilke utvidelser bruker du, og hva trenger du av dem i Shopify?</li>\n<li><strong>Bygg butikken ved siden av.</strong> Sett opp Shopify med tema, betaling, frakt og vilkår mens den gamle butikken fortsatt selger.</li>\n<li><strong>Flytt innholdet.</strong> Importer varer, kunder og sider. Sjekk et utvalg varer for hånd: bilder, varianter og priser.</li>\n<li><strong>Test.</strong> Gjør testkjøp med kort og Vipps, og sjekk e-postene kundene får.</li>\n<li><strong>Bytt.</strong> Legg inn omdirigeringer, flytt domenet til Shopify og send inn nytt nettstedskart. Velg en rolig dag, ikke midt i et salg.</li>\n<li><strong>Følg med.</strong> Se etter feilsider i Search Console og spør et par faste kunder om alt virker.</li>\n</ol>\n\n<h2>Hva med kassen i butikken?</h2>\n<p>Har du også en fysisk butikk, kan du samle salget i butikken og på nett i samme system, slik at lageret stemmer begge steder. Sjekk om kassesystemet ditt kan kobles til Shopify før du flytter.</p>\n\n<h2>Vil du ha hjelp?</h2>\n<p>Vi flytter nettbutikker til Shopify som en del av <a href=\"/nettbutikk-shopify/\">nettbutikk-tjenesten</a>, med omdirigeringer og testing før vi bytter. Se også <a href=\"/artikler/sjekkliste-for-nettbutikk-for-apning/\">sjekklista før du åpner nettbutikken</a>.</p>",
+ "faq": [
+  [
+   "Mister jeg plasseringen i Google når jeg flytter til Shopify?",
+   "Ikke hvis du legger inn omdirigeringer (301) fra de gamle adressene til de nye og beholder titler og beskrivelser på de viktigste sidene. Følg med i Google Search Console de første ukene."
+  ],
+  [
+   "Kan kundene beholde passordet sitt?",
+   "Nei. Passord kan ikke flyttes mellom WooCommerce og Shopify. Kundene kan lage nytt passord første gang de logger inn i den nye butikken."
+  ],
+  [
+   "Må den gamle butikken stenges mens vi flytter?",
+   "Nei. Den nye butikken bygges ved siden av, og den gamle selger som vanlig til dere bytter domenet."
+  ]
+ ]
+}

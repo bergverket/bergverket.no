@@ -12,11 +12,9 @@ GOOGLE = "googlecc4b3ce880b48861.html"
 FELT = ("path", "kort", "title", "desc", "h1", "lead", "body", "faq", "dato")
 # 404 er noindex. Bekreftelsesfila til Search Console er ikke en side.
 UTENFOR_SITEMAP = {"404.html", GOOGLE}
-# Disse to mangler lenke til en annen artikkel på main. Nye artikler må ha lenken.
-KJENT_UTEN_ARTIKKELLENKE = {
-    "_verktoy/artikler/bli-funnet-pa-google.json",
-    "_verktoy/artikler/hva-koster-en-nettbutikk.json",
-}
+# Artikler på main som mangler lenke til en annen artikkel (gir advarsel, ikke feil).
+# Tom siden 2026-12-18: alle artikler har lenken nå. Nye artikler må ha den.
+KJENT_UTEN_ARTIKKELLENKE = set()
 TEKST = {".html", ".css", ".js", ".json", ".txt", ".md", ".xml", ".py", ".svg", ".yml", ".yaml", ".webmanifest"}
 VALUTA = re.compile(r"\b\d[\d\s.]{0,8}\s*(?:kr|kroner|NOK)\b|\b\d+\s*,-", re.I)
 CLAUDE = re.compile(r"(?i)\bclaude\b")
@@ -445,7 +443,7 @@ def selvtest():
     feil, advarsler = kjor(ROOT)
     krev(feil == [], "repoet feiler allerede: " + "; ".join(feil))
     krev(set(advarsler) == KJENT_UTEN_ARTIKKELLENKE, "uventede artikkel-advarsler: " + "; ".join(advarsler))
-    print("negativ test: to artikler på main gir advarsel, ikke feil")
+    print("ok: ingen uventede artikkel-advarsler på main")
 
     d, root = mini()
     (root / "index.html").write_text(

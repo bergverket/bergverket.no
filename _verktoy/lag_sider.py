@@ -27,6 +27,7 @@ TJENESTER = [
     ("/nettside/", "Nettside for bedrifter"),
     ("/automatisering/", "Automatisering med AI-agenter"),
     ("/nettbyra-stavanger/", "Nettbyrå i Stavanger"),
+    ("/nettbyra-sandnes/", "Nettbyrå i Sandnes"),
 ]
 
 SIDER = [
@@ -160,7 +161,7 @@ SIDER = [
 </ul>
 
 <h2>For bedrifter i Stavanger og Rogaland</h2>
-<p>Vi lager nettbutikker og nettsider for butikker, håndverkere, frisører, kafeer og andre små bedrifter i Stavanger, Sandnes og resten av Rogaland, og for bedrifter i hele Norge. Du snakker med de samme to folka fra første prat til butikken eller nettsiden er oppe.</p>
+<p>Vi lager nettbutikker og nettsider for butikker, håndverkere, frisører, kafeer og andre små bedrifter i Stavanger, <a href="/nettbyra-sandnes/">Sandnes</a> og resten av Rogaland, og for bedrifter i hele Norge. Du snakker med de samme to folka fra første prat til butikken eller nettsiden er oppe.</p>
 
 <h2>Hvem vi er</h2>
 <p>Bergverket er startet av Fabian Berg og Viktor Mellberg. Fabian studerer innovasjon, markedsføring og ledelse ved NLA Høgskolen, og Viktor studerer ved Universitetet i Stavanger. Vi driver byrået ved siden av studiene, med god tid til hver kunde. <a href="/#oss">Les mer om oss</a>.</p>
@@ -168,6 +169,41 @@ SIDER = [
   "faq": [
    ("Kan vi møtes i Stavanger?", "Ja. Holder du til i Stavanger-området, møtes vi gjerne. Ellers tar vi første prat på video eller telefon."),
    ("Jobber dere bare med bedrifter i Stavanger?", "Nei. Vi jobber digitalt med bedrifter i hele Norge. Vår første nettbutikk laget vi for en platesjappe i Trondheim."),
+   ("Hva koster det?", "Det kommer an på hva du trenger. Etter første prat får du et tilbud med pris og plan, og vi starter ikke før du har sagt ja."),
+  ],
+ }
+
+ ,{
+  "path": "/nettbyra-sandnes/",
+  "dato": "2026-12-18",
+  "kort": "Nettbyrå i Sandnes",
+  "title": "Nettbyrå i Sandnes · Nettbutikk og nettside · Bergverket",
+  "desc": "Bergverket lager nettbutikker i Shopify og nettsider for små bedrifter i Sandnes, på Forus og Jæren. Vi holder til i Stavanger og møtes gjerne i Sandnes.",
+  "eyebrow": "Sandnes",
+  "h1": "Nettbyrå for bedrifter i Sandnes",
+  "lead": "Vi lager nettbutikker i Shopify og nettsider for butikker, håndverkere og andre små bedrifter i Sandnes og på Jæren. Vi holder til i Stavanger, så det er kort vei til et møte.",
+  "service": "Nettbutikk og nettside i Sandnes",
+  "body": """
+<h2>Hva vi kan hjelpe med</h2>
+<ul class="ticks">
+<li><a href="/nettbutikk-shopify/">Nettbutikk i Shopify</a> for deg som vil selge på nett ved siden av butikken i Sandnes</li>
+<li><a href="/nettside/">Nettside</a> som viser hva du gjør, og som folk finner når de søker etter tjenesten din i Sandnes</li>
+<li>Google-bedriftsprofil som er fylt ut, med riktig område, åpningstider og bilder</li>
+<li><a href="/automatisering/">AI-agenter</a> som skriver produkttekster, legger inn varer og sender ukesrapport, med et menneske som godkjenner alt</li>
+</ul>
+
+<h2>Bli funnet når folk søker lokalt</h2>
+<p>Mange søker på tjeneste og sted, som «rørlegger Sandnes» eller «blomsterbutikk Sandnes». Står ikke tjenesten og stedet tydelig på nettsiden og i Google-bedriftsprofilen, er det vanskelig å komme opp på de søkene. Vi skriver sidene slik at de svarer på det kundene dine faktisk søker etter, og setter opp Search Console, så du ser hvilke søk du dukker opp på. Les mer i artikkelen <a href="/artikler/bli-funnet-pa-google/">Slik blir bedriften din funnet på Google</a>.</p>
+
+<h2>Butikk i Sandnes, kunder i hele landet</h2>
+<p>Har du en fysisk butikk, kan en nettbutikk gi deg kunder utenfor Sandnes uten at du trenger flere ansatte. Vi kobler nettbutikken til kassen og lageret der det går, så du slipper å føre varene to steder. Vi gjorde det samme for platesjappa <a href="/arbeid/on-the-record/">On the Record i Trondheim</a>, der salget i butikken kommer inn i samme system som nettordrene.</p>
+
+<h2>Møtes i Sandnes eller på video</h2>
+<p>Første prat er uforpliktende. Vi kommer gjerne til deg i Sandnes, eller tar praten på video eller telefon. Etter praten får du et tilbud med pris og plan, og vi starter ikke før du har sagt ja.</p>
+""",
+  "faq": [
+   ("Kan dere komme til oss i Sandnes?", "Ja. Vi holder til i Stavanger og møtes gjerne i Sandnes, på Forus eller på Jæren. Første prat kan også tas på video eller telefon."),
+   ("Lager dere nettbutikker for små bedrifter?", "Ja, det er det vi gjør mest. Vi lager nettbutikker i Shopify for små butikker og bedrifter, også for deg som bare har noen titalls varer."),
    ("Hva koster det?", "Det kommer an på hva du trenger. Etter første prat får du et tilbud med pris og plan, og vi starter ikke før du har sagt ja."),
   ],
  }
@@ -182,6 +218,7 @@ PUBLISERT_REKKEFOLGE = [
     "/artikler/sjekkliste-for-nettbutikk-for-apning/",
     "/artikler/shopify-eller-woocommerce/",
     "/artikler/produkttekster-som-selger/",
+    "/artikler/fra-woocommerce-til-shopify/",
 ]
 
 def _artikkel_nokkel(a):
