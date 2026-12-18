@@ -1,0 +1,314 @@
+<!doctype html>
+<html lang="nb">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Flytte nettbutikken fra WooCommerce til Shopify · Bergverket</title>
+<meta name="description" content="Slik flytter du nettbutikken fra WooCommerce til Shopify uten å miste kunder eller plasseringen i Google: hva som flyttes, omdirigeringer og en enkel plan.">
+<link rel="canonical" href="https://bergverket.no/artikler/fra-woocommerce-til-shopify/">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="theme-color" content="#101315">
+<meta name="color-scheme" content="light dark">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="nb_NO">
+<meta property="og:site_name" content="Bergverket">
+<meta property="og:title" content="Slik flytter du nettbutikken fra WooCommerce til Shopify · Bergverket">
+<meta property="og:description" content="Slik flytter du nettbutikken fra WooCommerce til Shopify uten å miste kunder eller plasseringen i Google: hva som flyttes, omdirigeringer og en enkel plan.">
+<meta property="og:url" content="https://bergverket.no/artikler/fra-woocommerce-til-shopify/">
+<meta property="og:image" content="https://bergverket.no/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="preload" href="/assets/fonts/big-shoulders.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/plex-sans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css?v=faf521fc29">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "@id": "https://bergverket.no/artikler/fra-woocommerce-til-shopify/#side",
+   "url": "https://bergverket.no/artikler/fra-woocommerce-til-shopify/",
+   "headline": "Slik flytter du nettbutikken fra WooCommerce til Shopify",
+   "description": "Slik flytter du nettbutikken fra WooCommerce til Shopify uten å miste kunder eller plasseringen i Google: hva som flyttes, omdirigeringer og en enkel plan.",
+   "inLanguage": "nb-NO",
+   "isPartOf": {
+    "@id": "https://bergverket.no/#website"
+   },
+   "dateModified": "2026-12-18",
+   "datePublished": "2026-12-18",
+   "author": {
+    "@id": "https://bergverket.no/#org"
+   },
+   "publisher": {
+    "@id": "https://bergverket.no/#org"
+   },
+   "image": "https://bergverket.no/assets/og.jpg",
+   "mainEntityOfPage": "https://bergverket.no/artikler/fra-woocommerce-til-shopify/",
+   "about": {
+    "@id": "https://bergverket.no/#org"
+   }
+  },
+  {
+   "@type": "ProfessionalService",
+   "@id": "https://bergverket.no/#org",
+   "name": "Bergverket",
+   "url": "https://bergverket.no/",
+   "logo": "https://bergverket.no/icon-512.png",
+   "email": "hei@bergverket.no",
+   "hasMap": "https://maps.google.com/?cid=9282270826489433244",
+   "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Stavanger",
+    "addressRegion": "Rogaland",
+    "addressCountry": "NO"
+   },
+   "sameAs": [
+    "https://www.instagram.com/bergverket.no/",
+    "https://www.facebook.com/bergverket.no",
+    "https://maps.google.com/?cid=9282270826489433244"
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Bergverket",
+     "item": "https://bergverket.no/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Artikler",
+     "item": "https://bergverket.no/artikler/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Fra WooCommerce til Shopify",
+     "item": "https://bergverket.no/artikler/fra-woocommerce-til-shopify/"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Mister jeg plasseringen i Google når jeg flytter til Shopify?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Ikke hvis du legger inn omdirigeringer (301) fra de gamle adressene til de nye og beholder titler og beskrivelser på de viktigste sidene. Følg med i Google Search Console de første ukene."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Kan kundene beholde passordet sitt?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Nei. Passord kan ikke flyttes mellom WooCommerce og Shopify. Kundene kan lage nytt passord første gang de logger inn i den nye butikken."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Må den gamle butikken stenges mens vi flytter?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Nei. Den nye butikken bygges ved siden av, og den gamle selger som vanlig til dere bytter domenet."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#innhold">Hopp til innholdet</a>
+<header class="top">
+  <div class="wrap">
+    <a class="mark" href="/" aria-label="Bergverket, til forsiden">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M1.5 28.5 12 8.5l5.2 9.6 4-6.1 9.3 16.5Z" fill="currentColor"/><path d="M11.2 15h1.6v8.6h-1.6Z" fill="#101315"/><path d="m12 21.3 3 3-3 3-3-3Z" fill="#e57a41"/></svg>
+      Bergverket
+    </a>
+    <a class="btn btn--ore top-cta" href="/#kontakt">Kontakt</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="meny"><span aria-hidden="true"></span>Meny</button>
+    <nav class="nav" id="meny" aria-label="Hovedmeny">
+      <a href="/#tjenester">Tjenester</a>
+      <a href="/#oss">Om oss</a>
+      <a href="/#slik">Slik jobber vi</a>
+      <a href="/arbeid/on-the-record/">Arbeid</a>
+      <a href="/artikler/" aria-current="page">Artikler</a>
+      <a class="btn btn--ore" href="/#kontakt">Start et prosjekt</a>
+    </nav>
+  </div>
+</header>
+<main id="innhold">
+<section class="sub-hero dark sub-hero--art">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Brødsmuler"><a href="/">Bergverket</a> <span aria-hidden="true">/</span> <a href="/artikler/">Artikler</a> <span aria-hidden="true">/</span> <span aria-current="page">Fra WooCommerce til Shopify</span></nav>
+    <div class="depth">Artikkel</div>
+    <h1>Slik flytter du nettbutikken fra WooCommerce til Shopify</h1>
+    <p class="lead">Mange små nettbutikker startet på WordPress og WooCommerce, og merker etter hvert at oppdateringer, utvidelser og sikkerhet tar mye tid. Her er hva som flyttes, hva du må passe på, og en enkel plan for flyttingen.</p>
+    <p class="updated">Publisert 2026-12-18</p>
+        <div class="ctas">
+      <a class="btn btn--ore" href="/#kontakt">Start et prosjekt <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5"/></svg></a>
+      <a class="btn btn--ghost" href="/artikler/">Flere artikler</a>
+    </div>
+  </div>
+</section>
+<div class="sub light">
+  <div class="wrap sub__grid">
+    <article class="prose">
+<h2>Når lønner det seg å flytte?</h2>
+<p>WooCommerce er et godt verktøy, men du har selv ansvaret for servere, oppdateringer av WordPress og utvidelser, sikkerhetskopier og at alt fortsatt virker etter hver oppdatering. Shopify tar seg av dette mot et fast månedsbeløp. Det kan lønne seg å flytte hvis du bruker mye tid på drift, hvis butikken har gått ned etter oppdateringer, eller hvis du vil kunne drive butikken fra mobilen. Les mer i <a href="/artikler/shopify-eller-woocommerce/">Shopify eller WooCommerce for en liten nettbutikk?</a></p>
+
+<h2>Dette kan flyttes</h2>
+<ul class="ticks">
+<li><strong>Varer:</strong> navn, beskrivelser, priser, varianter, lager og bilder. Kan eksporteres til regneark fra WooCommerce og importeres i Shopify, eller flyttes med en app for migrering.</li>
+<li><strong>Kunder:</strong> navn, e-post og adresser. Passord kan ikke flyttes, så kundene må lage nytt passord første gang de logger inn.</li>
+<li><strong>Tidligere ordre:</strong> kan flyttes med en migreringsapp, så du har historikken samlet. Det er ikke nødvendig for å komme i gang.</li>
+<li><strong>Sider og blogg:</strong> om oss, vilkår, kontakt og artikler. Tekstene kan kopieres over, men bør leses gjennom.</li>
+</ul>
+<p>Design, utvidelser og spesialfunksjoner kan ikke flyttes direkte. De må lages på nytt med et Shopify-tema og apper.</p>
+
+<h2>Ikke mist plasseringen i Google</h2>
+<p>Adressene til varene og kategoriene blir som regel annerledes i Shopify. En vare som lå på <code>/produkt/ullgenser</code>, havner gjerne på <code>/products/ullgenser</code>. Uten omdirigeringer får både Google og kundene en feilside når de klikker på gamle lenker.</p>
+<ol>
+<li>Lag en liste over alle gamle adresser før du flytter. Nettstedskartet til den gamle butikken er et godt sted å starte.</li>
+<li>Legg inn omdirigeringer (301) fra hver gammel adresse til den nye i Shopify. Det kan gjøres med en fil, ikke én og én.</li>
+<li>Behold titler og beskrivelser på de viktigste varene og kategoriene, så Google kjenner dem igjen.</li>
+<li>Send inn det nye nettstedskartet i Google Search Console, og følg med på feilsider de første ukene.</li>
+</ol>
+
+<h2>En enkel plan for flyttingen</h2>
+<ol>
+<li><strong>Kartlegg.</strong> Hvor mange varer, kategorier, kunder og sider har du? Hvilke utvidelser bruker du, og hva trenger du av dem i Shopify?</li>
+<li><strong>Bygg butikken ved siden av.</strong> Sett opp Shopify med tema, betaling, frakt og vilkår mens den gamle butikken fortsatt selger.</li>
+<li><strong>Flytt innholdet.</strong> Importer varer, kunder og sider. Sjekk et utvalg varer for hånd: bilder, varianter og priser.</li>
+<li><strong>Test.</strong> Gjør testkjøp med kort og Vipps, og sjekk e-postene kundene får.</li>
+<li><strong>Bytt.</strong> Legg inn omdirigeringer, flytt domenet til Shopify og send inn nytt nettstedskart. Velg en rolig dag, ikke midt i et salg.</li>
+<li><strong>Følg med.</strong> Se etter feilsider i Search Console og spør et par faste kunder om alt virker.</li>
+</ol>
+
+<h2>Hva med kassen i butikken?</h2>
+<p>Har du også en fysisk butikk, kan du samle salget i butikken og på nett i samme system, slik at lageret stemmer begge steder. Sjekk om kassesystemet ditt kan kobles til Shopify før du flytter.</p>
+
+<h2>Vil du ha hjelp?</h2>
+<p>Vi flytter nettbutikker til Shopify som en del av <a href="/nettbutikk-shopify/">nettbutikk-tjenesten</a>, med omdirigeringer og testing før vi bytter. Se også <a href="/artikler/sjekkliste-for-nettbutikk-for-apning/">sjekklista før du åpner nettbutikken</a>.</p>
+<h2>Spørsmål</h2>
+<div class="faq">
+<details><summary>Mister jeg plasseringen i Google når jeg flytter til Shopify?</summary><div class="a"><p>Ikke hvis du legger inn omdirigeringer (301) fra de gamle adressene til de nye og beholder titler og beskrivelser på de viktigste sidene. Følg med i Google Search Console de første ukene.</p></div></details>
+<details><summary>Kan kundene beholde passordet sitt?</summary><div class="a"><p>Nei. Passord kan ikke flyttes mellom WooCommerce og Shopify. Kundene kan lage nytt passord første gang de logger inn i den nye butikken.</p></div></details>
+<details><summary>Må den gamle butikken stenges mens vi flytter?</summary><div class="a"><p>Nei. Den nye butikken bygges ved siden av, og den gamle selger som vanlig til dere bytter domenet.</p></div></details>
+</div>
+    </article>
+    <aside class="sub__aside" aria-label="Kontakt">
+      <div class="aside-card">
+        <div class="depth">Snakk med oss</div>
+        <div class="aside-faces" aria-hidden="true">
+          <img src="/assets/fabian.jpg" alt="" width="52" height="66" style="width:52px;height:66px;object-fit:cover">
+          <img src="/assets/viktor.jpg" alt="" width="52" height="66" style="width:52px;height:66px;object-fit:cover">
+        </div>
+        <p>Fortell kort hva du vil få til, så svarer Fabian eller Viktor. Første prat er uforpliktende.</p>
+        <a class="btn btn--ore" href="/#kontakt">Start et prosjekt</a>
+        <a class="aside-mail" href="mailto:hei@bergverket.no">hei@bergverket.no</a>
+      </div>
+      <div class="aside-card aside-card--plain">
+        <div class="depth">Tjenester</div>
+        <ul>
+          <li><a href="/nettbutikk-shopify/">Nettbutikk i Shopify</a></li>
+          <li><a href="/nettside/">Nettside for bedrifter</a></li>
+          <li><a href="/automatisering/">Automatisering med AI-agenter</a></li>
+          <li><a href="/nettbyra-stavanger/">Nettbyrå i Stavanger</a></li>
+          <li><a href="/nettbyra-sandnes/">Nettbyrå i Sandnes</a></li>
+        </ul>
+      </div>
+    </aside>
+  </div>
+</div>
+<section class="sub-cta dark">
+  <div class="wrap">
+    <h2>Har du noe vi skal <em>grave i?</em></h2>
+    <p>To folk, én kontakt, og du eier alt når vi er ferdige.</p>
+    <div class="ctas">
+      <a class="btn btn--ore" href="/#kontakt">Start et prosjekt</a>
+      <a class="btn btn--ghost" href="/arbeid/on-the-record/">Se On the Record-caset</a>
+    </div>
+  </div>
+</section>
+</main>
+<nav class="related light-2" aria-label="Mer fra Bergverket">
+  <div class="wrap">
+    <h2>Mer fra Bergverket</h2>
+    <ul class="rel stagger">
+<li><a href="/nettbutikk-shopify/"><span class="rel__k">Les mer</span>Nettbutikk i Shopify</a></li>
+<li><a href="/nettside/"><span class="rel__k">Les mer</span>Nettside for bedrifter</a></li>
+<li><a href="/automatisering/"><span class="rel__k">Les mer</span>Automatisering med AI-agenter</a></li>
+<li><a href="/nettbyra-stavanger/"><span class="rel__k">Les mer</span>Nettbyrå i Stavanger</a></li>
+<li><a href="/nettbyra-sandnes/"><span class="rel__k">Les mer</span>Nettbyrå i Sandnes</a></li>
+<li><a href="/artikler/produkttekster-som-selger/"><span class="rel__k">Artikkel</span>Produkttekster som selger</a></li>
+    </ul>
+  </div>
+</nav>
+<footer class="foot">
+  <div class="wrap">
+    <div class="grid">
+      <div>
+        <a class="mark" href="/">
+          <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M1.5 28.5 12 8.5l5.2 9.6 4-6.1 9.3 16.5Z" fill="currentColor"/><path d="M11.2 15h1.6v8.6h-1.6Z" fill="#0a0c0e"/><path d="m12 21.3 3 3-3 3-3-3Z" fill="#e57a41"/></svg>
+          Bergverket
+        </a>
+        <p>Nettbyrå i Stavanger for nettbutikker i Shopify, nettsider og automatisering med AI-agenter. For bedrifter i hele Norge. To berg, ett verk.</p>
+      </div>
+      <div>
+        <h2 class="foot-h">Sider</h2>
+        <ul>
+          <li><a href="/#oss">Om oss</a></li>
+          <li><a href="/#tjenester">Tjenester</a></li>
+          <li><a href="/#slik">Slik jobber vi</a></li>
+          <li><a href="/arbeid/on-the-record/">Arbeid</a></li>
+          <li><a href="/#sporsmal">Spørsmål</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="foot-h">Tjenester</h2>
+        <ul>
+          <li><a href="/nettbutikk-shopify/">Nettbutikk i Shopify</a></li>
+          <li><a href="/nettside/">Nettside for bedrifter</a></li>
+          <li><a href="/automatisering/">Automatisering med AI-agenter</a></li>
+          <li><a href="/nettbyra-stavanger/">Nettbyrå i Stavanger</a></li>
+          <li><a href="/nettbyra-sandnes/">Nettbyrå i Sandnes</a></li>
+          <li><a href="/artikler/">Artikler</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="foot-h">Kontakt</h2>
+        <ul>
+          <li><a href="/#kontakt">Start et prosjekt</a></li>
+          <li><a href="mailto:hei@bergverket.no">hei@bergverket.no</a></li>
+          <li><a href="https://www.instagram.com/bergverket.no/" rel="me noopener">Instagram</a></li>
+          <li><a href="https://www.facebook.com/bergverket.no" rel="me noopener">Facebook</a></li>
+          <li><a href="https://maps.google.com/?cid=9282270826489433244" rel="noopener">Google Maps</a></li>
+          <li><a href="/personvern.html">Personvern</a></li>
+          <li><button type="button" class="linkbtn" data-samtykke>Informasjonskapsler</button></li>
+        </ul>
+      </div>
+    </div>
+    <div class="base">
+      <span>© 2026 Bergverket</span>
+      <span><a href="/">bergverket.no</a></span>
+    </div>
+  </div>
+</footer>
+<script src="/assets/site.js" defer></script>
+<script src="/assets/samtykke.js" defer></script>
+</body>
+</html>

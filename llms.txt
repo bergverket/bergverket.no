@@ -40,6 +40,7 @@
 
 ## Mer
 - [Nettbyrå i Stavanger](https://bergverket.no/nettbyra-stavanger/)
+- [Nettbyrå i Sandnes](https://bergverket.no/nettbyra-sandnes/)
 - [Artikler](https://bergverket.no/artikler/)
 
 ## Artikler
@@ -53,3 +54,4 @@
 - [Personvern](https://bergverket.no/personvern.html)
 
 Sist oppdatert: 2026-12-05
+- [Slik flytter du nettbutikken fra WooCommerce til Shopify](https://bergverket.no/artikler/fra-woocommerce-til-shopify/)
