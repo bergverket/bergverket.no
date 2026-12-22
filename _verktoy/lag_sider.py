@@ -298,7 +298,7 @@ SIDER = SIDER + ART_SIDER
 # Konseptsidene i /eksempler/. Selve sidene ligger som egne filer i eksempler/<slug>/ og er noindex.
 # Bedriftene er oppdiktede, og det skal alltid stå tydelig. Rekkefølgen her er rekkefølgen på siden.
 EKSEMPLER = [
-    ("skodda", "Skodda", "Flytende badstue med booking", "Dra gjennom døgnet, så skifter fjorden lys og du ser hvilke timer som er ledige.",
+    ("glovik", "Glovik", "Flytende badstue med booking", "Dra gjennom døgnet, så skifter fjorden lys og du ser hvilke timer som er ledige.",
      "Badstue på en flåte i en fjord, med torvtak, lys i vinduene og kveldssol bak fjellene"),
     ("slurpen", "Slurpen", "Nudelbar med henting", "Én lang nudel løper gjennom hele siden. Gjesten bygger bolla si og ser prisen med en gang.",
      "Tegnet nudelbolle på rosa bakgrunn, der en nudel skriver navnet Slurpen"),

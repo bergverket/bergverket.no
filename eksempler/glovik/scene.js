@@ -238,9 +238,9 @@ export async function createScene(canvas, opt){
   const sh=(ty,s)=>{const x=gl.createShader(ty);gl.shaderSource(x,s);gl.compileShader(x);return x;};
   const P=gl.createProgram(); const v=sh(gl.VERTEX_SHADER,VS), f=sh(gl.FRAGMENT_SHADER,FS);
   gl.attachShader(P,v);gl.attachShader(P,f);gl.linkProgram(P);
-  const [fj,bs,ky,gl0]=await Promise.all(['fjell','badstue','sol','glod'].map(n=>load(`img/${n}.webp`)).concat(document.fonts.load('100px "Krona One"','SKODDA')).slice(0,4));
+  const [fj,bs,ky,gl0]=await Promise.all(['fjell','badstue','sol','glod'].map(n=>load(`img/${n}.webp`)).concat(document.fonts.load('100px "Krona One"','GLOVIK')).slice(0,4));
   if(!gl.getProgramParameter(P,gl.LINK_STATUS)) throw new Error(gl.getShaderInfoLog(f)||gl.getShaderInfoLog(v)||'link');
-  await document.fonts.load('100px "Krona One"','SKODDA');
+  await document.fonts.load('100px "Krona One"','GLOVIK');
   gl.useProgram(P);
   const b=gl.createBuffer(); gl.bindBuffer(gl.ARRAY_BUFFER,b); gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),gl.STATIC_DRAW);
   const lp=gl.getAttribLocation(P,'p'); gl.enableVertexAttribArray(lp); gl.vertexAttribPointer(lp,2,gl.FLOAT,false,0,0);

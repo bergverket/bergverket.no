@@ -221,7 +221,7 @@ let rw=0; addEventListener('resize',()=>{ drawHours(); if(innerWidth!==rw||Math.
 calm.addEventListener('change',()=>{ still=calm.matches; kSize(); render(); wake(); kWake(); });
 new IntersectionObserver(e=>{ if(e[0].isIntersecting&&!sceneVis) utsikt(); }).observe($('.cut'));
 try{
-  sc=await createScene($('#scene'),{word:'SKODDA',preserve:true}); root.classList.add('gl'); size(); sc.S.time=still?14:3; render(); if(still) utsikt(),render(); wake();
+  sc=await createScene($('#scene'),{word:'GLOVIK',preserve:true}); root.classList.add('gl'); size(); sc.S.time=still?14:3; render(); if(still) utsikt(),render(); wake();
   $('#scene').addEventListener('webglcontextlost',e=>{e.preventDefault();sc=null;root.classList.remove('gl');root.classList.add('nogl');});
 }catch(e){ root.classList.add('nogl'); }
 
