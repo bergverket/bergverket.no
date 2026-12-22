@@ -295,6 +295,34 @@ ART_SIDER.sort(key=lambda a: a["dato"], reverse=True)
 ARTIKLER = [(a["path"], a["kort"]) for a in ART_SIDER]
 SIDER = SIDER + ART_SIDER
 
+# Konseptsidene i /eksempler/. Selve sidene ligger som egne filer i eksempler/<slug>/ og er noindex.
+# Bedriftene er oppdiktede, og det skal alltid stå tydelig. Rekkefølgen her er rekkefølgen på siden.
+EKSEMPLER = [
+    ("glovik", "Glovik", "Flytende badstue med booking", "Dra gjennom døgnet, så skifter fjorden lys og du ser hvilke timer som er ledige.",
+     "Badstue på en flåte i en fjord, med torvtak, lys i vinduene og kveldssol bak fjellene"),
+    ("slurpen", "Slurpen", "Nudelbar med henting", "Én lang nudel løper gjennom hele siden. Gjesten bygger bolla si og ser prisen med en gang.",
+     "Tegnet nudelbolle på rosa bakgrunn, der en nudel skriver navnet Slurpen"),
+    ("tapp-og-not", "Tapp & Not", "Snekkerfirma med husbygger", "Huset bygges i 3D mens du leser. Kunden velger størrelse, tak og kledning, og sender skissen med forespørselen.",
+     "Modell av et lite trehus der tak, vegger og vinduer svever fra hverandre"),
+    ("nattbrent", "Nattbrent", "Kaffebrenneri med nettbutikk", "Brenn bønna fra rå til mørk, og finn posen som passer. Kurv, frakt og abonnement er på plass.",
+     "Store kaffebønner og en kaffepose med en ugle på, over en skala for brennegrad"),
+    ("villvikke", "Villvikke", "Blomsterbutikk med bukettbinder", "Velg blomster og se buketten vokse fram. Pris, kort og levering følger med.",
+     "Fargesterk blomstereng foran navnet Villvikke på gul bakgrunn"),
+]
+
+def eksempel_kort(e, nivaa):
+    slug, navn, hva, tekst, alt = e
+    b = f"/assets/eksempler/{slug}"
+    return f'''<li class="ex">
+  <a href="/eksempler/{slug}/">
+    <span class="ex__film"><picture><source srcset="{b}-720.webp 720w, {b}.webp 1200w" sizes="(max-width: 880px) 92vw, 720px" type="image/webp"><img src="{b}.webp" alt="{esc(alt)}" width="1200" height="750" loading="lazy" decoding="async"></picture><video data-src="{b}.mp4" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video></span>
+    <span class="ex__txt"><span class="ex__hode"><{nivaa}>{esc(navn)}</{nivaa}><span class="ex__hva">{esc(hva)}</span></span><span class="ex__om">{esc(tekst)}</span></span>
+  </a>
+</li>'''
+
+def eksempel_liste(nivaa="h3"):
+    return '<ul class="exs">\n' + "\n".join(eksempel_kort(e, nivaa) for e in EKSEMPLER) + "\n</ul>"
+
 def esc(s): return html.escape(s, quote=True)
 
 def related(current):
@@ -328,6 +356,7 @@ def footer():
           <li><a href="/#tjenester">Tjenester</a></li>
           <li><a href="/#slik">Slik jobber vi</a></li>
           <li><a href="/arbeid/on-the-record/">Arbeid</a></li>
+          <li><a href="/eksempler/">Eksempler</a></li>
           <li><a href="/#sporsmal">Spørsmål</a></li>
         </ul>
       </div>
@@ -360,6 +389,7 @@ def footer():
 def header(current=""):
     art = ' aria-current="page"' if current.startswith("/artikler") else ""
     arb = ' aria-current="page"' if current.startswith("/arbeid/") else ""
+    eks = ' aria-current="page"' if current.startswith("/eksempler/") else ""
     return f'''<header class="top">
   <div class="wrap">
     <a class="mark" href="/" aria-label="Bergverket, til forsiden">
@@ -373,6 +403,7 @@ def header(current=""):
       <a href="/#oss">Om oss</a>
       <a href="/#slik">Slik jobber vi</a>
       <a href="/arbeid/on-the-record/"{arb}>Arbeid</a>
+      <a href="/eksempler/"{eks}>Eksempler</a>
       <a href="/artikler/"{art}>Artikler</a>
       <a class="btn btn--ore" href="/#kontakt">Start et prosjekt</a>
     </nav>
@@ -384,6 +415,8 @@ def hero_link(s):
         return '<a class="btn btn--ghost" href="/artikler/">Flere artikler</a>'
     if s["path"].startswith("/arbeid/"):
         return '<a class="btn btn--ghost" href="/#tjenester">Se hva vi lager</a>'
+    if s["path"] == "/nettside/":
+        return '<a class="btn btn--ghost" href="/eksempler/">Se fem eksempler</a>'
     return '<a class="btn btn--ghost" href="/arbeid/on-the-record/">Se et eksempel</a>'
 
 def butikk_lenke(s):
@@ -441,10 +474,36 @@ def page(s):
         hero_class = " sub-hero--case"
     elif s.get("article"):
         hero_class = " sub-hero--art"
-    elif s.get("liste"):
+    elif s.get("liste") and not s.get("hel"):
         hero_class = " sub-hero--liste"
     else:
         hero_class = ""
+    innhold = f'''<div class="sub light">
+  <div class="wrap sub__grid">
+    <article class="prose">
+{s["body"].strip()}
+{faq_html}
+    </article>
+    <aside class="sub__aside" aria-label="Kontakt">
+      <div class="aside-card">
+        <div class="depth">Snakk med oss</div>
+        <div class="aside-faces" aria-hidden="true">
+          <img src="/assets/fabian.jpg" alt="" width="52" height="66" style="width:52px;height:66px;object-fit:cover">
+          <img src="/assets/viktor.jpg" alt="" width="52" height="66" style="width:52px;height:66px;object-fit:cover">
+        </div>
+        <p>Fortell kort hva du vil få til, så svarer Fabian eller Viktor. Første prat er uforpliktende.</p>
+        <a class="btn btn--ore" href="/#kontakt">Start et prosjekt</a>
+        <a class="aside-mail" href="mailto:hei@bergverket.no">hei@bergverket.no</a>
+      </div>
+      <div class="aside-card aside-card--plain">
+        <div class="depth">Tjenester</div>
+        <ul>
+{aside_links(s["path"])}
+        </ul>
+      </div>
+    </aside>
+  </div>
+</div>''' if not s.get("hel") else s["body"].strip()
     ctas = "" if s.get("liste") else f'''    <div class="ctas">
       <a class="btn btn--ore" href="/#kontakt">Start et prosjekt <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 10h11M11 5l5 5-5 5"/></svg></a>
       {butikk_lenke(s).strip() or hero_link(s)}
@@ -466,7 +525,7 @@ def page(s):
 <meta property="og:title" content="{esc(s["h1"])} · Bergverket">
 <meta property="og:description" content="{esc(s["desc"])}">
 <meta property="og:url" content="{url}">
-<meta property="og:image" content="{BASE}/assets/og.jpg">
+<meta property="og:image" content="{BASE}{s.get('og', '/assets/og.jpg')}">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
@@ -494,32 +553,7 @@ def page(s):
     {ctas}{s.get('hero_media', '')}
   </div>
 </section>
-<div class="sub light">
-  <div class="wrap sub__grid">
-    <article class="prose">
-{s["body"].strip()}
-{faq_html}
-    </article>
-    <aside class="sub__aside" aria-label="Kontakt">
-      <div class="aside-card">
-        <div class="depth">Snakk med oss</div>
-        <div class="aside-faces" aria-hidden="true">
-          <img src="/assets/fabian.jpg" alt="" width="52" height="66" style="width:52px;height:66px;object-fit:cover">
-          <img src="/assets/viktor.jpg" alt="" width="52" height="66" style="width:52px;height:66px;object-fit:cover">
-        </div>
-        <p>Fortell kort hva du vil få til, så svarer Fabian eller Viktor. Første prat er uforpliktende.</p>
-        <a class="btn btn--ore" href="/#kontakt">Start et prosjekt</a>
-        <a class="aside-mail" href="mailto:hei@bergverket.no">hei@bergverket.no</a>
-      </div>
-      <div class="aside-card aside-card--plain">
-        <div class="depth">Tjenester</div>
-        <ul>
-{aside_links(s["path"])}
-        </ul>
-      </div>
-    </aside>
-  </div>
-</div>
+{innhold}
 <section class="sub-cta dark">
   <div class="wrap">
     <h2>Har du noe vi skal <em>grave i?</em></h2>
@@ -556,12 +590,28 @@ def artikler_index():
          "body": f'<ul class="art-index">\n{lis}\n</ul>'}
     return page(s)
 
+def eksempel_side():
+    n = {"path": "/eksempler/", "kort": "Eksempler", "title": "Eksempler på nettsider og nettbutikk · Bergverket",
+         "desc": "Fem konsepter som viser hva vi kan lage: booking, nettbutikk, 3D-konfigurator, bukettbinder og bestilling. Åpne dem og prøv selv.",
+         "eyebrow": "Eksempler", "h1": "Fem sider du kan prøve", "liste": True, "hel": True, "og": "/assets/eksempler/og.jpg", "dato": "2026-12-22",
+         "lead": "Bedriftene er oppdiktede. Sidene virker på ordentlig, og alt du ser er laget i kode, uten kjøpte bilder. Trykk deg inn og lek litt.",
+         "body": f'''<section class="ex-side dark" aria-label="Konsepter">
+  <div class="wrap">
+{eksempel_liste("h2")}
+    <p class="ex-note">Vil du se noe vi har laget for en ekte kunde? <a href="/arbeid/on-the-record/">Les om nettbutikken til On the Record</a>.</p>
+  </div>
+</section>'''}
+    return page(n)
+
 for s in SIDER:
     d = os.path.join(ROOT, s["path"].strip("/"))
     os.makedirs(d, exist_ok=True)
     open(os.path.join(d, "index.html"), "w", encoding="utf-8").write(page(s))
 os.makedirs(os.path.join(ROOT, "artikler"), exist_ok=True)
 open(os.path.join(ROOT, "artikler", "index.html"), "w", encoding="utf-8").write(artikler_index())
+
+os.makedirs(os.path.join(ROOT, "eksempler"), exist_ok=True)
+open(os.path.join(ROOT, "eksempler", "index.html"), "w", encoding="utf-8").write(eksempel_side())
 
 # Siste artikler på forsiden (mellom ARTIKLER-START og ARTIKLER-SLUTT i index.html)
 def forside_artikler():
@@ -578,6 +628,9 @@ forside = open(idx, encoding="utf-8").read()
 a, b = "<!-- ARTIKLER-START (lages av _verktoy/lag_sider.py) -->\n", "      <!-- ARTIKLER-SLUTT -->"
 if a in forside and b in forside:
     forside = forside[:forside.index(a) + len(a)] + forside_artikler() + forside[forside.index(b):]
+a, b = "<!-- EKSEMPLER-START (lages av _verktoy/lag_sider.py) -->\n", "      <!-- EKSEMPLER-SLUTT -->"
+if a in forside and b in forside:
+    forside = forside[:forside.index(a) + len(a)] + eksempel_liste("h4") + "\n" + forside[forside.index(b):]
 forside = stemple_css(forside)
 open(idx, "w", encoding="utf-8").write(forside)
 for navn in ("404.html", "personvern.html"):
@@ -589,7 +642,7 @@ for navn in ("404.html", "personvern.html"):
             open(p, "w", encoding="utf-8").write(ny)
 
 dato_for_sti = {s["path"]: s.get("dato", DATO) for s in SIDER}
-urls = [("/", "2026-12-02"), ("/personvern.html", DATO)] + [(p, dato_for_sti.get(p, DATO)) for p, _ in TJENESTER] + [(c["path"], c.get("dato", DATO)) for c in CASES] + [("/artikler/", max([DATO] + [a["dato"] for a in ART_SIDER]))] + [(a["path"], a["dato"]) for a in ART_SIDER]
+urls = [("/", "2026-12-02"), ("/personvern.html", DATO)] + [(p, dato_for_sti.get(p, DATO)) for p, _ in TJENESTER] + [(c["path"], c.get("dato", DATO)) for c in CASES] + [("/eksempler/", "2026-12-22")] + [("/artikler/", max([DATO] + [a["dato"] for a in ART_SIDER]))] + [(a["path"], a["dato"]) for a in ART_SIDER]
 sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(
     f"  <url><loc>{BASE}{u}</loc><lastmod>{d}</lastmod></url>\n" for u, d in urls) + "</urlset>\n"
 open(os.path.join(ROOT, "sitemap.xml"), "w", encoding="utf-8").write(sm)

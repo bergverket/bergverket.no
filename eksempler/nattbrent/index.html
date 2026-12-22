@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="nb">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Nattbrent · konsept av Bergverket</title>
+<meta name="description" content="Nattbrent er et lite kaffebrenneri som brenner om natta og sender om morgenen. Dra i skyveren og finn kaffen som passer deg.">
+<meta name="robots" content="noindex, follow">
+<meta name="theme-color" content="#5f2f16">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/anybody.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/familjen.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../lib/konsept.css">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js');if(/[?&]demo\b/.test(location.search))document.documentElement.classList.add('demo')</script>
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<a class="hopp" href="#innhold">Hopp til innholdet</a>
+<div class="bv-bar"><p><b>Konsept av Bergverket.</b> Nattbrent er en oppdiktet bedrift.</p><a href="/eksempler/">Alle eksempler</a></div>
+
+<header class="topp" id="topp">
+  <a class="logo" href="#topp" aria-label="Nattbrent, til toppen">NATTBRENT</a>
+  <nav class="meny" id="meny" aria-label="Hovedmeny">
+    <a href="#kaffe">Kaffe</a><a href="#natta">Natta</a><a href="#brygging">Brygging</a><a href="#abonnement">Abonnement</a>
+  </nav>
+  <button class="menyknapp" type="button" aria-expanded="false" aria-controls="meny">Meny</button>
+  <button class="kurvknapp" type="button" aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l1.200 12.500H3.800z" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linejoin="round"/><path d="M8.500 10.500V7a3.500 3.500 0 0 1 7 0v3.500" fill="none" stroke="currentColor" stroke-width="2.200" stroke-linecap="round"/></svg><span>Kurv</span><b class="antall" aria-hidden="true">0</b><span class="skjult" id="kurv-sr">, tom</span></button>
+  <div class="mini"><input type="range" class="brenn" min="0" max="1000" value="825" aria-label="Brenningsgrad for hele siden" tabindex="-1"></div>
+</header>
+
+<main id="innhold">
+<section class="hero" aria-labelledby="h1">
+  <div class="ord" aria-hidden="true"></div>
+  <canvas class="bonner" aria-hidden="true"></canvas>
+  <div class="hero-tekst">
+    <h1 id="h1">Vi brenner om natta. Du får kaffen om morgenen.</h1>
+    <p class="fase" id="fase">Melkesjokolade, appelsin og kjeks. Mellombrent, ut av trommelen kl. 02.00.</p>
+    <a class="knapp lys" href="#kaffe">Se alle seks kaffene</a>
+  </div>
+  <div class="hero-pose">
+    <div class="poseplass" aria-hidden="true"></div>
+    <button class="knapp hurtig" type="button"><span>Legg i kurven</span><span class="hurtig-pris">155 kr</span></button>
+  </div>
+  <div class="skyver">
+    <div class="spor">
+      <input type="range" class="brenn stor" id="brenn" min="0" max="1000" value="825" aria-label="Brenneskyver, temperatur i bønna">
+      <output class="flagg" for="brenn" aria-hidden="true"><span>215°</span></output>
+    </div>
+    <div class="steg" role="group" aria-label="Hopp til brenningsgrad">
+      <button type="button" data-r="0" style="--x:0">Rå</button><button type="button" data-r=".36" style="--x:.36">Gulner</button><button type="button" data-r=".585" style="--x:.585">Første sprekk</button><button type="button" data-r=".685" style="--x:.685">Lys</button><button type="button" data-r=".825" style="--x:.825">Mellom</button><button type="button" data-r=".965" style="--x:.965">Mørk</button>
+    </div>
+  </div>
+</section>
+
+<section class="kaffe" id="kaffe" aria-labelledby="h-kaffe">
+  <div class="innledning">
+    <h2 id="h-kaffe">Seks kaffer, seks klokkeslett</h2>
+    <p>Hver kaffe heter det klokka er når den går ut av trommelen. De lyse først, de mørke sist. Og på hver pose sitter et dyr som også er våkent da.</p>
+  </div>
+  <div class="hylle">
+    <ul class="poser" id="poser">
+      <li><button type="button" data-id="kvart-pa-tolv"><b>Kvart på tolv</b><span>Lys, 169 kr</span></button></li>
+      <li><button type="button" data-id="halv-ett"><b>Halv ett</b><span>Lys, 179 kr</span></button></li>
+      <li><button type="button" data-id="kvart-over-ett"><b>Kvart over ett</b><span>Mellom, 149 kr</span></button></li>
+      <li><button type="button" data-id="to-blank"><b>To blank</b><span>Mellom, 155 kr</span></button></li>
+      <li><button type="button" data-id="ti-pa-tre"><b>Ti på tre</b><span>Mørk, 145 kr</span></button></li>
+      <li><button type="button" data-id="halv-fire"><b>Halv fire</b><span>Mørk, 159 kr</span></button></li>
+    </ul>
+  </div>
+  <form class="valgt" id="valgt" aria-label="Valgt kaffe">
+    <div class="v-om" aria-live="polite">
+      <h3 id="v-navn">To blank</h3>
+      <p id="v-tekst">Den de fleste begynner med og mange blir hos. Sjokolade først, litt appelsin etterpå.</p>
+      <dl><div><dt>Fra</dt><dd id="v-fra">Huehuetenango, Guatemala</dd></div><div><dt>Smaker av</dt><dd id="v-smak">melkesjokolade, appelsin og kjeks</dd></div><div><dt>Brent til</dt><dd id="v-temp">215 grader</dd></div></dl>
+    </div>
+    <div class="v-valg">
+      <fieldset><legend>Hele eller malt</legend><div class="valg"><label><input type="radio" name="mal" value="Hele bønner" checked><span>Hele bønner</span></label><label><input type="radio" name="mal" value="Malt"><span>Malt</span></label></div></fieldset>
+      <fieldset><legend>Størrelse</legend><div class="valg"><label><input type="radio" name="vekt" value="250 g" checked><span>250 g</span></label><label><input type="radio" name="vekt" value="1 kg"><span>1 kg</span></label></div></fieldset>
+    </div>
+    <div class="v-kjop">
+      <p class="pris"><span id="v-pris">155 kr</span><small id="v-kilo">620 kr per kilo</small></p>
+      <button class="knapp" type="submit">Legg i kurven</button>
+      <p class="smatt">Bestiller du før kl. 22, brenner vi den i natt.</p>
+    </div>
+  </form>
+</section>
+
+<section class="natta" id="natta" aria-labelledby="h-natta">
+  <div class="scene">
+    <div class="bilde" aria-hidden="true"></div>
+    <div class="kurve" aria-hidden="true"></div>
+    <div class="klokke"><h2 id="h-natta">Natta i brenneriet</h2><p class="tid" aria-hidden="true">23.00</p></div>
+    <ol class="hendelser">
+      <li data-p="0"><h3><time>23.00</time> Trommelen varmes opp</h3><p>Vi låser døra ut mot gata, skrur på radioen og venter til trommelen holder 200 grader.</p></li>
+      <li data-p=".13"><h3><time>23.34</time> Tolv kilo rett i varmen</h3><p>Bønnene er kalde og grønne, så temperaturen stuper før den snur og begynner å klatre.</p></li>
+      <li data-p=".385"><h3><time>23.43</time> Første sprekk</h3><p>Ved 196 grader knepper det som popkorn i trommelen. Nå har det blitt kaffe.</p></li>
+      <li data-p=".47"><h3><time>23.45</time> Ut og ned i kjølekaret</h3><p>Vi suger kald luft gjennom bønnene, så brenningen stopper der vi vil.</p></li>
+      <li data-p=".54"><h3><time>00.30</time> Fem kaffer til</h3><p>Litt mørkere for hver runde. Trommelen er varmest på slutten, så tigeren går sist.</p></li>
+      <li data-p=".76"><h3><time>05.00</time> Rett i posen</h3><p>Vi pakker for hånd. Ventilen foran slipper gassen ut og holder lufta ute.</p></li>
+      <li data-p=".86"><h3><time>06.15</time> Sykkelen ruller</h3><p>Bor du i byen, henger posen på døra før du står opp. Resten går med første postbil.</p></li>
+      <li data-p=".96"><h3><time>07.00</time> God morgen</h3><p>Vi går og legger oss. Kaffen er best fra i morgen av, men vi skjønner det om du ikke klarer å vente.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="brygg" id="brygging" aria-labelledby="h-brygg">
+  <div class="b-tegning" aria-hidden="true"></div>
+  <div class="b-kort">
+    <h2 id="h-brygg">Hvordan brygger du?</h2>
+    <div class="metoder" role="group" aria-label="Velg bryggemetode">
+      <button type="button" data-m="hand" aria-pressed="true">Håndbrygg</button><button type="button" data-m="press" aria-pressed="false">Presskanne</button><button type="button" data-m="kok" aria-pressed="false">Kokekaffe</button>
+    </div>
+    <div class="kopper"><span id="kopplab">Kopper</span><div class="teller"><button type="button" data-k="-1" aria-label="Færre kopper">−</button><output id="koppant" aria-live="polite">2</output><button type="button" data-k="1" aria-label="Flere kopper">+</button></div></div>
+    <dl class="mengder"><div><dt>Kaffe</dt><dd id="b-kaffe">30 g</dd></div><div><dt>Vann</dt><dd id="b-vann">5 dl</dd></div><div><dt>Maling</dt><dd id="b-mal">Middels</dd></div></dl>
+    <ol class="trinn" id="trinn"></ol>
+    <div class="klokkerad"><p class="nedtelling" id="b-tid" role="timer" aria-live="off">0.00</p>
+      <div><button class="knapp" type="button" id="b-start">Start klokka</button><button class="knapp lys" type="button" id="b-spol" aria-pressed="false">Spol fort</button></div></div>
+    <p class="skjult" id="b-live" aria-live="polite"></p>
+  </div>
+</section>
+
+<section class="abo" id="abonnement" aria-labelledby="h-abo">
+  <div class="maane" aria-hidden="true"></div>
+  <form class="a-kort" id="abo">
+    <h2 id="h-abo">Kaffe som kommer av seg selv</h2>
+    <p>Du velger hvor ofte, vi sørger for at skapet aldri er tomt. Ti prosent billigere, og du kan stoppe når du vil.</p>
+    <fieldset class="faser"><legend>Hvor ofte?</legend>
+      <label><input type="radio" name="ofte" value="uke"><span><i data-fase="ny"></i><b>Hver uke</b></span></label>
+      <label><input type="radio" name="ofte" value="to" checked><span><i data-fase="halv"></i><b>Annenhver uke</b></span></label>
+      <label><input type="radio" name="ofte" value="maane"><span><i data-fase="full"></i><b>Hver fullmåne</b></span></label>
+    </fieldset>
+    <div class="a-rad">
+      <label class="felt">Kaffe<select id="a-kaffe" name="kaffe"></select></label>
+      <div class="felt"><span id="a-poslab">Poser à 250 g</span><div class="teller"><button type="button" data-a="-1" aria-label="Færre poser">−</button><output id="a-ant" aria-live="polite">2</output><button type="button" data-a="1" aria-label="Flere poser">+</button></div></div>
+    </div>
+    <p class="a-sum" aria-live="polite"><b id="a-pris"></b> <span id="a-neste"></span></p>
+    <button class="knapp" type="submit">Legg abonnementet i kurven</button>
+  </form>
+</section>
+</main>
+
+<footer class="bunn">
+  <div class="b-info">
+    <p><b>Kom innom når vi er våkne</b>Luka mot gata er åpen fra klokka fem til ni om morgenen, onsdag til lørdag. Bank på hvis det lyser.</p>
+    <p><b>Spørsmål?</b>Skriv til <a href="mailto:hei@eksempel.no">hei@eksempel.no</a>. Vi svarer som regel midt på natta.</p>
+    <p><b>Frakt</b>59 kr, og gratis når du handler for 500 kr. Alle priser på siden er eksempler.</p>
+  </div>
+  <p class="bunnlogo" aria-hidden="true"><span>NATTBRENT</span></p>
+</footer>
+
+<aside class="bv-end" aria-label="Om konseptet"><p><b>Vil du ha noe sånt til din bedrift?</b>Nattbrent finnes ikke, men siden gjør det. Vi lager gjerne en som passer deg.</p><div><a href="/#kontakt">Start et prosjekt</a><a href="/eksempler/">Se flere eksempler</a></div></aside>
+
+<dialog class="skuff" id="skuff" aria-labelledby="k-tittel"><div class="s-inn"></div></dialog>
+<p class="skjult" id="melding" aria-live="polite"></p>
+</body>
+</html>

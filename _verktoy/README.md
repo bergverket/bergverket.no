@@ -12,3 +12,9 @@
 - Ingen priser fra Bergverket. Ikke gjett fakta: skriv bare det som er sikkert, og lenk heller til kilden.
 - Ikke «Claude» i tekst om merkevaren. Lenk til minst én tjenesteside og én annen artikkel.
 - Ikke slett `googlecc4b3ce880b48861.html` i roten (Google Search Console).
+
+## Eksempler (konseptsider)
+- Hver konseptside ligger ferdig i `eksempler/<slug>/` og redigeres der. Listen på `/eksempler/` og forsiden lages fra `EKSEMPLER` i `lag_sider.py`.
+- Bedriftene er oppdiktede. Baren øverst og feltet nederst som sier det, skal stå. Sidene er `noindex` og skal ikke i sitemap.
+- Film og bilder til listen ligger i `assets/eksempler/`. Åpne en konseptside med `?demo` og kall `window.__demo(t)` (t fra 0 til 6) for å filme på nytt.
+- Biblioteker ligger i `eksempler/lib/` (GSAP og three.js), ikke fra CDN.

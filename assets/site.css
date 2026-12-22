@@ -748,3 +748,34 @@ h1 { font-weight: 700; text-transform: none; font-size: clamp(56px, 7.4vw, 112px
 
 /* Tall i samme skrift som resten, med faste sifre */
 .fact b, .sc .fact b, .case-facts b { font-family: var(--body); font-weight: 500; letter-spacing: -.03em; font-variant-numeric: tabular-nums; }
+
+/* ---------- Eksempler: konseptsidene vises som film, ikke kort ---------- */
+.exs { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: clamp(40px, 5vw, 72px) clamp(20px, 2.6vw, 32px); }
+.ex { grid-column: span 6; }
+.ex:first-child { grid-column: 1 / -1; }
+.ex a { display: grid; gap: 18px; text-decoration: none; color: var(--rock-ink); border-radius: var(--r); }
+.ex__film { display: block; position: relative; aspect-ratio: 8 / 5; border-radius: var(--r); overflow: hidden; background: var(--rock-3); }
+.ex:first-child .ex__film { aspect-ratio: 16 / 9; }
+.ex__film img, .ex__film video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
+.ex__film video { opacity: 0; transition: opacity .35s ease; }
+.ex__film video.spiller { opacity: 1; }
+.ex__txt { display: grid; gap: 6px; }
+.ex__hode { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 14px; }
+.ex__hode h2, .ex__hode h3, .ex__hode h4 { font-family: var(--body); font-weight: 600; text-transform: none; font-size: clamp(24px, 2.4vw, 32px); line-height: 1.15; letter-spacing: -.015em; margin: 0; text-decoration: underline; text-decoration-color: transparent; text-decoration-thickness: 2px; text-underline-offset: 6px; transition: text-decoration-color .2s ease; }
+.ex a:hover h2, .ex a:hover h3, .ex a:hover h4 { text-decoration-color: currentColor; }
+.ex__hva { color: var(--rock-muted); font-size: 16px; }
+.ex__om { color: var(--rock-muted); max-width: 56ch; }
+.ex:first-child .ex__txt { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 6px 40px; align-items: baseline; }
+.ex-side { padding-block: 0 clamp(64px, 8vw, 112px); }
+.ex-note { margin: clamp(48px, 6vw, 80px) 0 0; color: var(--rock-muted); }
+.ex-note a { color: var(--rock-ink); }
+.ex-hjem { margin-top: clamp(72px, 9vw, 128px); }
+.ex-hjem__hode { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 12px 40px; align-items: end; margin-bottom: clamp(28px, 4vw, 48px); }
+.ex-hjem__hode h3 { font-family: var(--body); font-weight: 500; text-transform: none; font-size: clamp(32px, 4vw, 48px); line-height: 1.05; letter-spacing: -.025em; }
+.ex-hjem__hode p { margin: 0; color: var(--rock-muted); max-width: 48ch; }
+@media (max-width: 720px) {
+  .ex, .ex:first-child { grid-column: 1 / -1; }
+  .ex:first-child .ex__film { aspect-ratio: 8 / 5; }
+  .ex:first-child .ex__txt, .ex-hjem__hode { grid-template-columns: minmax(0, 1fr); }
+}
+@media (min-width: 881px) and (max-width: 1060px) { .nav { gap: 16px; font-size: 14.5px; } }
