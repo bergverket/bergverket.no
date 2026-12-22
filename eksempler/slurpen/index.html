@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="nb">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Slurpen · konsept av Bergverket</title>
+<meta name="description" content="Slurpen er en liten nudelbar med 18 krakker, åpent kjøkken og kø ut døra. Bygg din egen bolle, se hvem som sitter og bestill henting. Oppdiktet bedrift.">
+<meta name="robots" content="noindex, follow">
+<meta name="theme-color" content="#FF7DB5">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/bagel.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/eksempler/lib/konsept.css">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js')</script>
+<script type="module" src="main.js" onerror="document.documentElement.classList.remove('js')"></script>
+</head>
+<body>
+<a class="hopp" href="#innhold">Hopp til innholdet</a>
+<div class="bv-bar"><p><b>Konsept av Bergverket.</b> Slurpen er en oppdiktet bedrift.</p><a href="/eksempler/">Alle eksempler</a></div>
+
+<header class="topp">
+  <a class="logo" href="#hjem">Slurpen</a>
+  <nav aria-label="Hovedmeny" id="nav">
+    <a href="#bygg">Bygg bolla</a>
+    <a href="#meny">Meny</a>
+    <a href="#krakker">Krakker</a>
+    <a href="#finn">Finn oss</a>
+  </nav>
+  <a class="kurv" href="#bestill">Bestill <span id="antall" aria-label="0 ting i ordren">0</span></a>
+  <button class="menyknapp" type="button" aria-expanded="false" aria-controls="nav"><span class="vh">Meny</span><svg viewBox="0 0 32 32" aria-hidden="true"><path class="s1" d="M5 11C9 7 13 7 16 11S23 15 27 11"/><path class="s2" d="M5 21C9 17 13 17 16 21S23 25 27 21"/><path class="x" d="M8 8L24 24M24 8L8 24"/></svg></button>
+</header>
+
+<canvas id="nudel" aria-hidden="true"></canvas>
+
+<main id="innhold">
+  <section class="hero" id="hjem" aria-labelledby="tittel">
+    <canvas id="herobolle" aria-hidden="true"></canvas>
+    <canvas id="pinne" aria-hidden="true"></canvas>
+    <h1 id="tittel">Slurpen</h1>
+    <div class="hero-tekst lag">
+      <p>Nudelbar med 18 krakker, åpent kjøkken og kø ut døra.</p>
+      <div class="knapper"><a class="knapp gul" href="#bygg">Bygg bolla di</a><a class="lenke" href="#meny">Se menyen</a></div>
+    </div>
+  </section>
+
+  <section class="bygg" id="bygg" aria-labelledby="h-bygg">
+    <div class="ramme">
+      <div class="bygg-hode lag">
+        <h2 class="kin" id="h-bygg">Bygg bolla di</h2>
+        <p>Kast oppi det du har lyst på. Vi koker det samme, bare varmere.</p>
+      </div>
+      <div class="scene">
+        <canvas id="byggbolle" role="img" aria-label="Bolla di slik den ser ut nå"></canvas>
+      </div>
+      <form class="valg lag" id="byggskjema">
+        <fieldset><legend>Kraft</legend><div class="fliser fire" id="v-kraft"></div></fieldset>
+        <fieldset><legend>Nudler</legend><div class="fliser fire" id="v-nudler"></div></fieldset>
+        <fieldset><legend>Topping</legend><div class="fliser fire" id="v-topping"></div></fieldset>
+        <div class="styrke">
+          <label for="styrke">Styrke</label>
+          <output id="styrketekst" for="styrke">Passe</output>
+          <input type="range" id="styrke" min="0" max="5" step="1" value="1">
+          <p id="styrkeinfo">En liten kile bak øra.</p>
+        </div>
+        <div class="sum">
+          <p class="pris"><span id="pris">0</span> kr</p>
+          <p id="innhold-bolle"></p>
+          <button class="knapp gul" type="submit" id="leggi">Legg i henteordren</button>
+          <p class="melding" id="byggmelding" role="status"></p>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <section class="meny" id="meny" aria-labelledby="h-meny">
+    <div class="ramme lag">
+      <div class="meny-hode">
+        <h2 class="kin" id="h-meny">Dette koker vi</h2>
+        <div class="filter" role="group" aria-label="Vis bare retter som passer">
+          <button type="button" aria-pressed="false" data-f="vegansk">Vegansk</button>
+          <button type="button" aria-pressed="false" data-f="hvete">Uten hvete</button>
+          <button type="button" aria-pressed="false" data-f="egg">Uten egg</button>
+          <button type="button" aria-pressed="false" data-f="melk">Uten melk</button>
+        </div>
+      </div>
+      <div id="menyliste"></div>
+      <p class="fot">Prisene er eksempler. Vi har ett lite kjøkken og melstøv i lufta, så si fra hvis du er allergisk.</p>
+    </div>
+  </section>
+
+  <section class="krakker" id="krakker" aria-labelledby="h-krakk">
+    <div class="ramme lag">
+      <h2 class="kin" id="h-krakk">Hvem sitter nå?</h2>
+      <div class="status">
+        <p class="tall" aria-live="polite"><b id="ledige">4 ledige krakker</b><span id="kotekst"></span></p>
+        <div class="klokke"><label for="tid">Klokka <output id="tidtekst" for="tid">16.30</output></label><input type="range" id="tid" min="0" max="19" step="1" value="10"></div>
+      </div>
+    </div>
+    <div class="kjokken" aria-hidden="true" id="kjokken"></div>
+    <div class="rader" id="rader"></div>
+    <div class="ramme lag"><p class="prat" id="prat" aria-live="polite">Trykk på en ledig krakk og sett deg.</p><p class="fot">Eksempeltall. Dette er ikke direkte fra baren.</p></div>
+  </section>
+
+  <section class="bestill" id="bestill" aria-labelledby="h-best">
+    <div class="ramme lag">
+      <div class="best-hode"><h2 class="kin" id="h-best">Hent selv, eller ta med gjengen</h2></div>
+      <form id="bestillskjema" novalidate>
+        <div class="bryter" role="radiogroup" aria-label="Hva vil du bestille?">
+          <label><input type="radio" name="type" value="hent" checked><span>Henting</span></label>
+          <label><input type="radio" name="type" value="bord"><span>Bord for 6 til 18</span></label>
+        </div>
+        <p class="hjelp" id="typehjelp"></p>
+        <div class="felt bare-bord" hidden><span id="l-ant">Hvor mange er dere?</span>
+          <div class="teller" role="group" aria-labelledby="l-ant"><button type="button" data-d="-1" aria-label="Færre">−</button><output id="gjeng" aria-live="polite">8</output><button type="button" data-d="1" aria-label="Flere">+</button></div></div>
+        <div class="to">
+          <div class="felt"><label for="dag">Dag</label><select id="dag"></select></div>
+          <div class="felt"><label for="kl">Klokkeslett</label><select id="kl"></select></div>
+        </div>
+        <div class="felt"><label for="navn">Navn</label><input id="navn" type="text" autocomplete="given-name" maxlength="40" aria-describedby="navnfeil"><p class="feil" id="navnfeil"></p></div>
+        <div class="felt"><label for="beskjed">Beskjed til kjøkkenet <small>(valgfritt)</small></label><input id="beskjed" type="text" maxlength="120" placeholder="Ekstra vårløk, takk"></div>
+        <button class="knapp" type="submit" id="send">Send henteordren</button>
+        <p class="feil" id="ordrefeil" role="alert"></p>
+      </form>
+      <div class="lapp" id="lapp" tabindex="-1" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <section class="finn" id="finn" aria-labelledby="h-finn">
+    <div class="ramme">
+      <div class="finn-tekst lag">
+        <h2 class="kin" id="h-finn">Følg dampen</h2>
+        <p>Vi ligger i bakgården i Gryteveien 18. Gå inn porten ved sykkelstativet og se etter den røde døra. Er det kø, er du framme.</p>
+        <p class="fot">Adressen er oppdiktet, så ikke gå dit sulten.</p>
+        <h3>Åpent</h3>
+        <p class="naa" id="naa"></p>
+        <table id="timer"><tbody>
+          <tr data-d="1"><th scope="row">Mandag</th><td>Stengt, vi koker kraft</td></tr>
+          <tr data-d="2,3,4"><th scope="row">Tirsdag til torsdag</th><td>11.30–21.00</td></tr>
+          <tr data-d="5"><th scope="row">Fredag</th><td>11.30–22.30</td></tr>
+          <tr data-d="6"><th scope="row">Lørdag</th><td>12.00–22.30</td></tr>
+          <tr data-d="0"><th scope="row">Søndag</th><td>13.00–20.00</td></tr>
+        </tbody></table>
+      </div>
+      <div class="gard" id="gard"></div>
+    </div>
+  </section>
+
+  <footer class="slutt" id="slutt">
+    <div class="ramme lag slutt-topp">
+      <h2 class="kin" id="takk">Takk for maten</h2>
+      <button class="knapp gul" type="button" id="slurp">Slurp</button>
+    </div>
+    <div class="munn" id="munn" aria-hidden="true"><svg class="bak" viewBox="-320 -200 640 400"></svg><svg class="fram" viewBox="-320 -200 640 400"></svg></div>
+    <div class="ramme lag slutt-info">
+      <p>Slurpen nudelbar<br>Gryteveien 18, i bakgården</p>
+      <p><a href="mailto:hei@eksempel.no">hei@eksempel.no</a><br>Drop-in for inntil fem, bord for resten.</p>
+      <p><a href="#hjem">Opp til bolla</a></p>
+    </div>
+  </footer>
+</main>
+<canvas id="svette" aria-hidden="true"></canvas>
+<aside class="bv-end" aria-label="Om konseptet"><p><b>Vil du ha noe sånt til din bedrift?</b>Slurpen finnes ikke, men siden gjør det. Vi lager gjerne en som passer deg.</p><div><a href="/#kontakt">Start et prosjekt</a><a href="/eksempler/">Se flere eksempler</a></div></aside>
+</body>
+</html>

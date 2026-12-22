@@ -1,0 +1,16 @@
+/* Felles merking av konseptsidene. Holdes nøytral, så den ikke tar over stilen på siden. */
+@font-face { font-family: "BV Plex"; src: url(../../assets/fonts/plex-sans.woff2) format("woff2"); font-weight: 100 700; font-display: swap; }
+.bv-bar, .bv-end { box-sizing: border-box; position: relative; z-index: 60; background: #101315; color: #eceae5; font: 500 14px/1.35 "BV Plex", "Helvetica Neue", Arial, sans-serif; letter-spacing: 0; text-transform: none; text-align: left; }
+.bv-bar *, .bv-end * { box-sizing: border-box; }
+.bv-bar { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 44px; padding: 4px max(16px, env(safe-area-inset-right, 0px)) 4px max(16px, env(safe-area-inset-left, 0px)); }
+.bv-bar p { margin: 0; color: #a2a8ac; }
+.bv-bar b { color: #eceae5; font-weight: 600; }
+.bv-bar a { color: #eceae5; text-underline-offset: 3px; white-space: nowrap; padding: 10px 0; }
+.bv-end { padding: clamp(32px, 5vw, 56px) max(20px, 5vw); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px 40px; }
+.bv-end p { margin: 0; max-width: 52ch; color: #a2a8ac; font-size: 16px; line-height: 1.5; }
+.bv-end p b { display: block; color: #eceae5; font-size: 22px; line-height: 1.25; font-weight: 600; margin-bottom: 6px; }
+.bv-end div { display: flex; flex-wrap: wrap; gap: 12px; }
+.bv-end a { display: inline-flex; align-items: center; min-height: 48px; padding: 0 20px; border: 2px solid #eceae5; border-radius: 10px; color: #eceae5; font-weight: 600; font-size: 16px; text-decoration: none; }
+.bv-end a:first-child { background: #e57a41; border-color: #e57a41; color: #101315; }
+.bv-bar a:focus-visible, .bv-end a:focus-visible { outline: 2px solid #e57a41; outline-offset: 3px; }
+@media (max-width: 480px) { .bv-bar { font-size: 13px; } .bv-end a { width: 100%; justify-content: center; } .bv-end div { width: 100%; } }

@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="nb">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Villvikke · konsept av Bergverket</title>
+<meta name="description" content="Blomsterbutikk som binder det sesongen gir. Bind din egen bukett, stilk for stilk, og få den levert i byen.">
+<meta name="robots" content="noindex, follow">
+<meta name="theme-color" content="#ffd63d">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/kavoon.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/eksempler/lib/konsept.css">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js')</script>
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<a class="hopp" href="#innhold">Hopp til innholdet</a>
+<div class="bv-bar"><p><b>Konsept av Bergverket.</b> Villvikke er en oppdiktet bedrift.</p><a href="/eksempler/">Alle eksempler</a></div>
+
+<header class="topp" id="topp">
+  <a class="merke" href="#hjem">Villvikke</a>
+  <button class="menyknapp" type="button" aria-expanded="false" aria-controls="meny">Meny</button>
+  <nav id="meny" aria-label="Hovedmeny">
+    <a href="#bind">Bind selv</a>
+    <a href="#sesong">I sesong</a>
+    <a href="#butikk">Ferdige buketter</a>
+    <a href="#hoytid">Bryllup og begravelse</a>
+    <a href="#stell">Stell</a>
+    <a class="bestill" href="#levering">Bestill levering</a>
+  </nav>
+</header>
+
+<main id="innhold">
+<section class="hero" id="hjem" data-felt="#ffd63d">
+  <div class="hero-fast">
+    <img class="eng-reserve" src="reserve/eng.webp" alt="" aria-hidden="true" width="1400" height="875">
+    <canvas class="bak" aria-hidden="true"></canvas>
+    <h1><span class="sr">Villvikke</span><span class="navn" aria-hidden="true"><span>Vill</span><span>vikke</span></span></h1>
+    <canvas class="foran" aria-hidden="true"></canvas>
+    <div class="hero-tekst">
+      <p>Vi binder det som blomstrer akkurat nå, og sykler det hjem til deg samme dag.</p>
+      <a class="knapp" href="#bind">Bind din egen bukett</a>
+    </div>
+  </div>
+</section>
+
+<section class="bind" id="bind" data-felt="#62bdfb" aria-labelledby="bind-t">
+  <div class="scene">
+    <h2 id="bind-t">Bind din egen bukett</h2>
+    <p class="ingress">Trykk på en blomst, så vokser den fram. Trykk på den i buketten for å ta den ut igjen.</p>
+    <canvas id="bukett" role="img" aria-label="Buketten din"></canvas>
+    <img class="bukett-reserve" src="reserve/grofta.webp" alt="" aria-hidden="true" loading="lazy" width="560" height="700">
+    <span class="lapp" hidden aria-hidden="true"></span>
+    <p class="hilsen" aria-hidden="true" hidden></p>
+    <div class="verktoy">
+      <button type="button" data-v="overrask" class="sterk">Overrask meg</button>
+      <button type="button" data-v="angre">Angre</button>
+      <button type="button" data-v="tom">Tøm</button>
+    </div>
+  </div>
+  <div class="panel">
+    <div class="brett" role="group" aria-label="Velg stilker"></div>
+    <div class="regning">
+      <div class="innhold">
+        <h3>I buketten</h3>
+        <ul class="liste"></ul>
+        <p class="om" aria-live="polite"></p>
+      </div>
+      <div class="valg">
+        <fieldset class="pakk"><legend>Papir eller vase</legend></fieldset>
+        <label class="kort">Kort til buketten <small>gratis, 90 tegn</small>
+          <textarea id="kort" maxlength="90" rows="2" placeholder="Gratulerer med dagen, mormor!"></textarea></label>
+      </div>
+      <div class="sum">
+        <p><span class="pris" aria-live="polite">0 kr</span><small class="prisdel"></small></p>
+        <a class="knapp mork" href="#levering" data-bestill="egen">Bestill denne</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sesong" id="sesong" aria-labelledby="sesong-t">
+  <div class="sesong-topp">
+    <h2 id="sesong-t">Hva blomstrer når?</h2>
+    <p>Vi kjøper norsk når det finnes, og fra Nederland når snøen ligger. Dra gjennom året.</p>
+  </div>
+  <p class="mnd" aria-hidden="true">Juni</p>
+  <canvas id="aaret" aria-hidden="true"></canvas>
+  <div class="sesong-info" aria-live="polite"><p class="mnd-tekst"></p><ul class="mnd-liste"></ul></div>
+  <div class="skyver">
+    <label class="sr" for="mnd">Måned</label>
+    <input type="range" id="mnd" min="0" max="11" step="1" value="5">
+    <div class="mnd-navn" aria-hidden="true"></div>
+  </div>
+</section>
+
+<section class="butikk" id="butikk" data-felt="#ffffff" aria-labelledby="butikk-t">
+  <div class="butikk-topp">
+    <h2 id="butikk-t">Ferdig bundet i dag</h2>
+    <p>Fire faste buketter. Innholdet skifter litt med hva som kom inn på morgenen, størrelsen og prisen gjør ikke det.</p>
+  </div>
+  <div class="hylle">
+    <article class="vare stor" data-vare="grofta"><div class="bilde"><img src="reserve/grofta.webp" alt="Stor sommerbukett med vikke, valmuer og prestekrager i blomstret papir" loading="lazy" width="560" height="700"></div>
+      <div class="info"><h3>Grøftekanten</h3><p>Vikke, valmue, prestekrage og kornblomst. Som om du plukket den selv på vei hjem.</p><p class="kr">645 kr <small>stor, ca. 45 cm</small></p><div class="knapper"><button type="button" data-kjop="grofta">Bestill</button><button type="button" class="lett" data-endre="grofta">Gjør den til din</button></div></div></article>
+    <article class="vare liten" data-vare="takk"><div class="bilde"><img src="reserve/takk.webp" alt="Liten bukett med ranunkler og harehale i blått papir" loading="lazy" width="560" height="700"></div>
+      <div class="info"><h3>Takk for sist</h3><p>Fem ranunkler og litt gress. Passer på et nattbord.</p><p class="kr">325 kr <small>liten</small></p><div class="knapper"><button type="button" data-kjop="takk">Bestill</button><button type="button" class="lett" data-endre="takk">Gjør den til din</button></div></div></article>
+    <article class="vare bred" data-vare="bursdag"><div class="bilde"><img src="reserve/bursdag.webp" alt="Høy bukett med løvemunn, tulipaner og dahlia i rød keramikkvase" loading="lazy" width="560" height="700"></div>
+      <div class="info"><h3>Hurra</h3><p>Løvemunn, dahlia og tulipan i en vase de får beholde. Mest farge vi klarer å få plass til.</p><p class="kr">890 kr <small>medium, med vase</small></p><div class="knapper"><button type="button" data-kjop="bursdag">Bestill</button><button type="button" class="lett" data-endre="bursdag">Gjør den til din</button></div></div></article>
+    <article class="vare hoy" data-vare="sondag"><div class="bilde"><img src="reserve/sondag.webp" alt="Peoner, kornblomst og eukalyptus i glassvase" loading="lazy" width="560" height="700"></div>
+      <div class="info"><h3>Søndag</h3><p>Peoner som åpner seg utover uka, med eukalyptus rundt.</p><p class="kr">740 kr <small>medium, med glassvase</small></p><div class="knapper"><button type="button" data-kjop="sondag">Bestill</button><button type="button" class="lett" data-endre="sondag">Gjør den til din</button></div></div></article>
+  </div>
+</section>
+
+<section class="hoytid" id="hoytid" data-felt="#0c3f2a" aria-labelledby="hoytid-t">
+  <div class="bilde" data-vare="hvit"><img src="reserve/hvit.webp" alt="Hvit bukett med peoner, julerose, bregne og eukalyptus" loading="lazy" width="560" height="700"></div>
+  <div class="hoytid-tekst">
+    <h2 id="hoytid-t">Når dagen betyr mye</h2>
+    <h3>Bryllup</h3>
+    <p>Vi møtes over en kaffe i butikken, ser på farger og finner ut hva som faktisk blomstrer den helgen. Dere får en prøvebukett tre uker før. Brudebuketter fra 1 800 kr.</p>
+    <h3>Begravelse</h3>
+    <p>Fortell oss gjerne litt om den dere skal ta farvel med. En yndlingsfarge eller en hage er nok. Vi leverer rett til kirken eller kapellet og ordner båndet. Bårebuketter fra 900 kr.</p>
+    <p class="kontakt">Skriv til Ingrid på <a href="mailto:ingrid@eksempel.no">ingrid@eksempel.no</a>, så svarer hun samme dag.</p>
+  </div>
+</section>
+
+<section class="levering" id="levering" data-felt="#ff7ab8" aria-labelledby="levering-t">
+  <div class="lev-venstre">
+    <h2 id="levering-t">På døra i dag eller en annen dag</h2>
+    <p>Bestiller du før klokka tolv, sykler vi samme ettermiddag. Levering i byen koster 79 kr. Er ingen hjemme, setter vi buketten i vann hos naboen.</p>
+    <div class="kvittering" aria-live="polite"><h3>Du bestiller</h3><p class="k-navn"></p><p class="k-del"></p><p class="k-hilsen"></p><p class="k-sum"></p></div>
+  </div>
+  <form class="skjema" novalidate>
+    <fieldset class="dager"><legend>Velg dag</legend><div class="rad"></div></fieldset>
+    <fieldset class="tider"><legend>Velg tidsrom</legend><div class="rad"></div></fieldset>
+    <div class="felt"><label for="til">Hvem skal få den?</label><input id="til" name="til" autocomplete="off" required aria-describedby="til-f"><p class="feil" id="til-f" hidden>Skriv navnet på den som skal få blomstene.</p></div>
+    <div class="felt"><label for="hvor">Gate og nummer</label><input id="hvor" name="hvor" autocomplete="off" required aria-describedby="hvor-f"><p class="feil" id="hvor-f" hidden>Skriv adressen, så sykkelen finner fram.</p></div>
+    <button class="knapp mork" type="submit">Bestill <span class="s-sum"></span></button>
+  </form>
+  <div class="ferdig" tabindex="-1" hidden>
+    <h3></h3><p class="f-tekst"></p><p class="f-konsept">Dette er et konsept. Ingenting er sendt, bestilt eller betalt.</p>
+    <button type="button" class="knapp mork" data-ny>Lag en ny bukett</button>
+  </div>
+</section>
+
+<section class="stell" id="stell" data-felt="#ff5a36" aria-labelledby="stell-t">
+  <div class="stell-tekst">
+    <h2 id="stell-t">Få den til å vare</h2>
+    <p class="ingress">Huk av det du gjør hjemme, og dra dagene framover. Buketten svarer.</p>
+    <div class="vaner">
+      <label><input type="checkbox" data-dager="2" checked><span><b>Skjær stilkene på skrå</b> To centimeter av bunnen, med skarp kniv, før de går i vann.</span></label>
+      <label><input type="checkbox" data-dager="3"><span><b>Bytt vann annenhver dag</b> Vask vasen samtidig. Bakterier er det som tar livet av dem.</span></label>
+      <label><input type="checkbox" data-dager="2"><span><b>Hold den unna fruktfatet</b> Epler og bananer slipper gass som får blomster til å visne.</span></label>
+      <label><input type="checkbox" data-dager="2"><span><b>Sett den kaldt om natta</b> En trapp eller en gang holder fint.</span></label>
+    </div>
+    <div class="dagskyver"><label for="dag">Dag <output for="dag" class="dagnr">4</output></label><input type="range" id="dag" min="1" max="14" step="0.1" value="4"><p class="dagtekst" aria-live="polite"></p></div>
+  </div>
+  <div class="bilde" data-vare="stell"><img src="reserve/stell.webp" alt="Bukett i fiolett vase" loading="lazy" width="560" height="700"></div>
+</section>
+</main>
+
+<footer class="bunn" data-felt="#2b0d73">
+  <p class="bunn-navn" aria-hidden="true">Villvikke</p>
+  <div><h2>Butikken</h2><p>Åpent tirsdag til fredag 10 til 18, lørdag 9 til 16. Søndag og mandag er vi ute og henter blomster.</p></div>
+  <div><h2>Skriv til oss</h2><p><a href="mailto:hei@eksempel.no">hei@eksempel.no</a></p><p>Vi svarer mellom kundene, som regel samme dag.</p></div>
+  <div><h2>Snarveier</h2><p><a href="#bind">Bind selv</a><br><a href="#sesong">Hva er i sesong</a><br><a href="#levering">Bestill levering</a></p></div>
+</footer>
+<aside class="bv-end" aria-label="Om konseptet"><p><b>Vil du ha noe sånt til din bedrift?</b>Villvikke finnes ikke, men siden gjør det. Vi lager gjerne en som passer deg.</p><div><a href="/#kontakt">Start et prosjekt</a><a href="/eksempler/">Se flere eksempler</a></div></aside>
+</body>
+</html>

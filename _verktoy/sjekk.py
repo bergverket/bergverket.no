@@ -122,6 +122,8 @@ def sider(root):
             continue
         if p.name == "index.html":
             katalog = p.parent.relative_to(root).as_posix()
+            if katalog.startswith("eksempler/"):
+                continue  # konseptsider for oppdiktede bedrifter er noindex
             stier.append("/" if katalog == "." else "/" + katalog + "/")
         elif p.parent == root:
             stier.append("/" + p.name)

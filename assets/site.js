@@ -55,6 +55,21 @@
   function onScroll() { if (!ticking) { ticking = true; requestAnimationFrame(update); } }
   if (layers.length) { window.addEventListener('scroll', onScroll, { passive: true }); window.addEventListener('resize', onScroll); update(); }
 
+  // Eksempelfilmene hentes og spilles bare når de er på skjermen
+  var filmer = [].slice.call(doc.querySelectorAll('.ex__film video'));
+  var spar = navigator.connection && navigator.connection.saveData;
+  if (filmer.length && 'IntersectionObserver' in window && !spar && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    var filmIo = new IntersectionObserver(function (es) {
+      es.forEach(function (e) {
+        var v = e.target;
+        if (!e.isIntersecting) { v.pause(); return; }
+        if (!v.src) { v.src = v.dataset.src; v.addEventListener('playing', function () { v.classList.add('spiller'); }); }
+        var p = v.play(); if (p && p.catch) p.catch(function () {});
+      });
+    }, { threshold: .35 });
+    filmer.forEach(function (v) { filmIo.observe(v); });
+  }
+
   // Kopier e-post
   var copyBtn = doc.getElementById('copyBtn'), msg = doc.getElementById('copyMsg'), mail = doc.getElementById('mail');
   if (copyBtn) copyBtn.addEventListener('click', function () {
