@@ -297,31 +297,91 @@ SIDER = SIDER + ART_SIDER
 
 # Konseptsidene i /eksempler/. Selve sidene ligger som egne filer i eksempler/<slug>/ og er noindex.
 # Bedriftene er oppdiktede, og det skal alltid stå tydelig. Rekkefølgen her er rekkefølgen på siden.
+# Felt: slug, navn, hva det er, én setning, alt-tekst, grupper (nøklene i GRUPPER, for knappene på /eksempler/).
 EKSEMPLER = [
+    ("svidd-gummi", "Svidd Gummi", "Gokarthall med bane du kan kjøre", "Forsiden er banen. Kjør en runde, svi litt gummi og ta med tida til bestillingen.",
+     "Rødt gokart sladder gjennom en blå hårnålssving på oker gulv, over navnet Svidd Gummi", "gass booking"),
+    ("styrtregn", "Styrtregn", "Regnjakker med nettbutikk", "Dra i værspaken og se jakka stå i storm. Fargen du velger, endrer hele siden.",
+     "Mintgrønn regnjakke blafrer i storm foran bokstavene STYRTREGN på rød bunn, med vanndråper på glasset", "gass butikk"),
+    ("pannelugg", "Pannelugg", "Frisør med timebestilling", "Bestill ved å fylle ut én setning. Velg time, så klippes luggen øverst på siden rett.",
+     "En saks klipper en kobberrød lugg rett over teksten Litt kortere, takk", "rolig booking"),
+    ("subbass", "Subbass", "Nattklubb med billettsalg", "Skru på lyden og spill på høyttalerveggen, eller kjøp billett til natta.",
+     "Vegg av grønne høyttalere med SUBBASS malt i oransje tvers over membranene", "gass booking"),
+    ("drapestopp", "Dråpestopp", "Rørlegger med hjelp når det lekker", "Rolig, rask og nyttig. Steng krana, så slutter det å dryppe.",
+     "Grønn forside med hvitt rør, gul hendel og en dråpe under teksten Drypper det, kommer vi", "rolig tjeneste"),
     ("glovik", "Glovik", "Flytende badstue med booking", "Dra gjennom døgnet, så skifter fjorden lys og du ser hvilke timer som er ledige.",
-     "Badstue på en flåte i en fjord, med torvtak, lys i vinduene og kveldssol bak fjellene"),
+     "Badstue på en flåte i en fjord, med torvtak, lys i vinduene og kveldssol bak fjellene", "gass booking"),
+    ("blekksol", "Blekksøl", "Tatoveringsstudio med prøving på huden", "Dra i blekket, velg et motiv, prøv det på armen og bestill time.",
+     "En tegnet møll løses opp i svart og grønt blekk over navnet Blekksøl i tykke, svarte bokstaver", "gass booking"),
+    ("bilagsro", "Bilagsro", "Regnskapskontor med priskalkulator", "Alle tall står på linje. Trykk Rydd, så gjør kvitteringene det også.",
+     "Teksten Gi oss rotet ved en skjev haug kvitteringer i hvitt, rosa, gult og blått", "rolig tjeneste"),
     ("slurpen", "Slurpen", "Nudelbar med henting", "Én lang nudel løper gjennom hele siden. Gjesten bygger bolla si og ser prisen med en gang.",
-     "Tegnet nudelbolle på rosa bakgrunn, der en nudel skriver navnet Slurpen"),
+     "Tegnet nudelbolle på rosa bakgrunn, der en nudel skriver navnet Slurpen", "gass butikk"),
     ("tapp-og-not", "Tapp & Not", "Snekkerfirma med husbygger", "Huset bygges i 3D mens du leser. Kunden velger størrelse, tak og kledning, og sender skissen med forespørselen.",
-     "Modell av et lite trehus der tak, vegger og vinduer svever fra hverandre"),
+     "Modell av et lite trehus der tak, vegger og vinduer svever fra hverandre", "gass tjeneste"),
     ("nattbrent", "Nattbrent", "Kaffebrenneri med nettbutikk", "Brenn bønna fra rå til mørk, og finn posen som passer. Kurv, frakt og abonnement er på plass.",
-     "Store kaffebønner og en kaffepose med en ugle på, over en skala for brennegrad"),
+     "Store kaffebønner og en kaffepose med en ugle på, over en skala for brennegrad", "gass butikk"),
     ("villvikke", "Villvikke", "Blomsterbutikk med bukettbinder", "Velg blomster og se buketten vokse fram. Pris, kort og levering følger med.",
-     "Fargesterk blomstereng foran navnet Villvikke på gul bakgrunn"),
+     "Fargesterk blomstereng foran navnet Villvikke på gul bakgrunn", "gass butikk"),
 ]
+GRUPPER = [("gass", "Full gass"), ("rolig", "Rolig og enkelt"), ("butikk", "Nettbutikk"), ("booking", "Booking og billetter"), ("tjeneste", "Håndverk og tjenester")]
+TALLORD = {5: "fem", 6: "seks", 7: "sju", 8: "åtte", 9: "ni", 10: "ti", 11: "elleve", 12: "tolv"}
+ANTALL = TALLORD.get(len(EKSEMPLER), str(len(EKSEMPLER)))
+FORSIDE_EKSEMPLER = ["svidd-gummi", "styrtregn", "blekksol", "pannelugg", "subbass", "drapestopp"]
+# Hvilke tre eksempler som vises på tjenestesidene
+SIDE_EKSEMPLER = {
+    "/nettbutikk-shopify/": ["styrtregn", "nattbrent", "villvikke"],
+    "/nettside/": ["drapestopp", "svidd-gummi", "pannelugg"],
+    "/nettbyra-stavanger/": ["glovik", "bilagsro", "subbass"],
+    "/nettbyra-sandnes/": ["tapp-og-not", "blekksol", "slurpen"],
+}
 
 def eksempel_kort(e, nivaa):
-    slug, navn, hva, tekst, alt = e
+    slug, navn, hva, tekst, alt, grupper = e
     b = f"/assets/eksempler/{slug}"
-    return f'''<li class="ex">
+    return f'''<li class="ex" data-g="{grupper}">
   <a href="/eksempler/{slug}/">
     <span class="ex__film"><picture><source srcset="{b}-720.webp 720w, {b}.webp 1200w" sizes="(max-width: 880px) 92vw, 720px" type="image/webp"><img src="{b}.webp" alt="{esc(alt)}" width="1200" height="750" loading="lazy" decoding="async"></picture><video data-src="{b}.mp4" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video></span>
     <span class="ex__txt"><span class="ex__hode"><{nivaa}>{esc(navn)}</{nivaa}><span class="ex__hva">{esc(hva)}</span></span><span class="ex__om">{esc(tekst)}</span></span>
   </a>
 </li>'''
 
-def eksempel_liste(nivaa="h3"):
-    return '<ul class="exs">\n' + "\n".join(eksempel_kort(e, nivaa) for e in EKSEMPLER) + "\n</ul>"
+def eksempel_liste(nivaa="h3", slugs=None, klasse=""):
+    valgt = EKSEMPLER if slugs is None else [next(e for e in EKSEMPLER if e[0] == s) for s in slugs]
+    return f'<ul class="exs{klasse}">\n' + "\n".join(eksempel_kort(e, nivaa) for e in valgt) + "\n</ul>"
+
+def eksempel_knapper():
+    """Knapper som viser et utvalg. Skjult til site.js slår dem på."""
+    k = [("", "Alle", len(EKSEMPLER))] + [(g, t, sum(g in e[5].split() for e in EKSEMPLER)) for g, t in GRUPPER]
+    return '<div class="ex-valg" role="group" aria-label="Vis eksempler" hidden>\n' + "\n".join(
+        f'<button type="button" data-vis="{g}" aria-pressed="{"true" if not g else "false"}">{esc(t)} <span>{n}</span></button>' for g, t, n in k) + '\n</div>'
+
+def eksempel_stripe(path):
+    if path not in SIDE_EKSEMPLER:
+        return ""
+    return f'''<section class="ex-stripe dark" aria-labelledby="ex-stripe">
+  <div class="wrap">
+    <div class="ex-hode">
+      <h2 id="ex-stripe">Prøv noe vi har laget</h2>
+      <p>Konsepter for oppdiktede bedrifter, så du ser hva en side kan være. <a href="/eksempler/">Se alle {ANTALL}</a></p>
+    </div>
+{eksempel_liste("h3", SIDE_EKSEMPLER[path], " exs--tre")}
+  </div>
+</section>
+'''
+
+def stemple_neste():
+    """Setter «Neste: …» nederst på hver konseptside, så man kan bla gjennom alle."""
+    for i, e in enumerate(EKSEMPLER):
+        n = EKSEMPLER[(i + 1) % len(EKSEMPLER)]
+        p = os.path.join(ROOT, "eksempler", e[0], "index.html")
+        gammel = open(p, encoding="utf-8").read()
+        ny, antall = re.subn(r'(<aside class="bv-end".*?<a href="/#kontakt">Start et prosjekt</a>)\s*<a href="[^"]*">[^<]*</a>',
+                             lambda m: f'{m.group(1)}<a href="/eksempler/{n[0]}/">Neste: {esc(n[1])}</a>', gammel, count=1, flags=re.S)
+        if not antall:
+            raise SystemExit(f"Fant ikke feltet nederst i eksempler/{e[0]}/index.html")
+        if ny != gammel:
+            open(p, "w", encoding="utf-8").write(ny)
 
 def esc(s): return html.escape(s, quote=True)
 
@@ -399,11 +459,11 @@ def header(current=""):
     <a class="btn btn--ore top-cta" href="/#kontakt">Kontakt</a>
     <button class="menu-btn" type="button" aria-expanded="false" aria-controls="meny"><span aria-hidden="true"></span>Meny</button>
     <nav class="nav" id="meny" aria-label="Hovedmeny">
+      <a class="nav__eks" href="/eksempler/"{eks}>Eksempler <span aria-hidden="true">{len(EKSEMPLER)}</span></a>
       <a href="/#tjenester">Tjenester</a>
       <a href="/#oss">Om oss</a>
       <a href="/#slik">Slik jobber vi</a>
       <a href="/arbeid/on-the-record/"{arb}>Arbeid</a>
-      <a href="/eksempler/"{eks}>Eksempler</a>
       <a href="/artikler/"{art}>Artikler</a>
       <a class="btn btn--ore" href="/#kontakt">Start et prosjekt</a>
     </nav>
@@ -415,8 +475,8 @@ def hero_link(s):
         return '<a class="btn btn--ghost" href="/artikler/">Flere artikler</a>'
     if s["path"].startswith("/arbeid/"):
         return '<a class="btn btn--ghost" href="/#tjenester">Se hva vi lager</a>'
-    if s["path"] == "/nettside/":
-        return '<a class="btn btn--ghost" href="/eksempler/">Se fem eksempler</a>'
+    if s["path"] in SIDE_EKSEMPLER:
+        return f'<a class="btn btn--ghost" href="/eksempler/">Prøv {ANTALL} eksempler</a>'
     return '<a class="btn btn--ghost" href="/arbeid/on-the-record/">Se et eksempel</a>'
 
 def butikk_lenke(s):
@@ -554,7 +614,7 @@ def page(s):
   </div>
 </section>
 {innhold}
-<section class="sub-cta dark">
+{eksempel_stripe(s["path"])}<section class="sub-cta dark">
   <div class="wrap">
     <h2>Har du noe vi skal <em>grave i?</em></h2>
     <p>To folk, én kontakt, og du eier alt når vi er ferdige.</p>
@@ -592,12 +652,13 @@ def artikler_index():
 
 def eksempel_side():
     n = {"path": "/eksempler/", "kort": "Eksempler", "title": "Eksempler på nettsider og nettbutikk · Bergverket",
-         "desc": "Fem konsepter som viser hva vi kan lage: booking, nettbutikk, 3D-konfigurator, bukettbinder og bestilling. Åpne dem og prøv selv.",
-         "eyebrow": "Eksempler", "h1": "Fem sider du kan prøve", "liste": True, "hel": True, "og": "/assets/eksempler/og.jpg", "dato": "2026-12-22",
-         "lead": "Bedriftene er oppdiktede. Sidene virker på ordentlig, og alt du ser er laget i kode, uten kjøpte bilder. Trykk deg inn og lek litt.",
+         "desc": f"{ANTALL.capitalize()} nettsider du kan prøve: spill, 3D og lyd, og rolige sider for frisør, rørlegger og regnskap. Se hva vi kan lage til bedriften din.",
+         "eyebrow": "Eksempler", "h1": f"{ANTALL.capitalize()} sider du kan prøve", "liste": True, "hel": True, "og": "/assets/eksempler/og.jpg", "dato": "2026-12-23",
+         "lead": "Noen gir full gass, andre holder seg i ro. Bedriftene er oppdiktede, men sidene virker på ordentlig, og alt du ser er laget i kode. Trykk deg inn og lek litt.",
          "body": f'''<section class="ex-side dark" aria-label="Konsepter">
   <div class="wrap">
-{eksempel_liste("h2")}
+{eksempel_knapper()}
+{eksempel_liste("h2", klasse=" exs--alle")}
     <p class="ex-note">Vil du se noe vi har laget for en ekte kunde? <a href="/arbeid/on-the-record/">Les om nettbutikken til On the Record</a>.</p>
   </div>
 </section>'''}
@@ -630,9 +691,10 @@ if a in forside and b in forside:
     forside = forside[:forside.index(a) + len(a)] + forside_artikler() + forside[forside.index(b):]
 a, b = "<!-- EKSEMPLER-START (lages av _verktoy/lag_sider.py) -->\n", "      <!-- EKSEMPLER-SLUTT -->"
 if a in forside and b in forside:
-    forside = forside[:forside.index(a) + len(a)] + eksempel_liste("h4") + "\n" + forside[forside.index(b):]
+    forside = forside[:forside.index(a) + len(a)] + eksempel_liste("h3", FORSIDE_EKSEMPLER, " exs--hjem") + "\n" + forside[forside.index(b):]
 forside = stemple_css(forside)
 open(idx, "w", encoding="utf-8").write(forside)
+stemple_neste()
 for navn in ("404.html", "personvern.html"):
     p = os.path.join(ROOT, navn)
     if os.path.isfile(p):
@@ -642,7 +704,7 @@ for navn in ("404.html", "personvern.html"):
             open(p, "w", encoding="utf-8").write(ny)
 
 dato_for_sti = {s["path"]: s.get("dato", DATO) for s in SIDER}
-urls = [("/", "2026-12-02"), ("/personvern.html", DATO)] + [(p, dato_for_sti.get(p, DATO)) for p, _ in TJENESTER] + [(c["path"], c.get("dato", DATO)) for c in CASES] + [("/eksempler/", "2026-12-22")] + [("/artikler/", max([DATO] + [a["dato"] for a in ART_SIDER]))] + [(a["path"], a["dato"]) for a in ART_SIDER]
+urls = [("/", "2026-12-02"), ("/personvern.html", DATO)] + [(p, dato_for_sti.get(p, DATO)) for p, _ in TJENESTER] + [(c["path"], c.get("dato", DATO)) for c in CASES] + [("/eksempler/", "2026-12-23")] + [("/artikler/", max([DATO] + [a["dato"] for a in ART_SIDER]))] + [(a["path"], a["dato"]) for a in ART_SIDER]
 sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(
     f"  <url><loc>{BASE}{u}</loc><lastmod>{d}</lastmod></url>\n" for u, d in urls) + "</urlset>\n"
 open(os.path.join(ROOT, "sitemap.xml"), "w", encoding="utf-8").write(sm)

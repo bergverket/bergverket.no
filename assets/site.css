@@ -752,10 +752,10 @@ h1 { font-weight: 700; text-transform: none; font-size: clamp(56px, 7.4vw, 112px
 /* ---------- Eksempler: konseptsidene vises som film, ikke kort ---------- */
 .exs { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: clamp(40px, 5vw, 72px) clamp(20px, 2.6vw, 32px); }
 .ex { grid-column: span 6; }
-.ex:first-child { grid-column: 1 / -1; }
+.exs--hjem .ex:first-child, .ex.stor { grid-column: 1 / -1; }
 .ex a { display: grid; gap: 18px; text-decoration: none; color: var(--rock-ink); border-radius: var(--r); }
 .ex__film { display: block; position: relative; aspect-ratio: 8 / 5; border-radius: var(--r); overflow: hidden; background: var(--rock-3); }
-.ex:first-child .ex__film { aspect-ratio: 16 / 9; }
+.exs--hjem .ex:first-child .ex__film, .ex.stor .ex__film { aspect-ratio: 16 / 9; }
 .ex__film img, .ex__film video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
 .ex__film video { opacity: 0; transition: opacity .35s ease; }
 .ex__film video.spiller { opacity: 1; }
@@ -765,17 +765,46 @@ h1 { font-weight: 700; text-transform: none; font-size: clamp(56px, 7.4vw, 112px
 .ex a:hover h2, .ex a:hover h3, .ex a:hover h4 { text-decoration-color: currentColor; }
 .ex__hva { color: var(--rock-muted); font-size: 16px; }
 .ex__om { color: var(--rock-muted); max-width: 56ch; }
-.ex:first-child .ex__txt { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 6px 40px; align-items: baseline; }
+.ex.stor .ex__txt { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 6px 40px; align-items: baseline; }
 .ex-side { padding-block: 0 clamp(64px, 8vw, 112px); }
 .ex-note { margin: clamp(48px, 6vw, 80px) 0 0; color: var(--rock-muted); }
 .ex-note a { color: var(--rock-ink); }
-.ex-hjem { margin-top: clamp(72px, 9vw, 128px); }
-.ex-hjem__hode { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 12px 40px; align-items: end; margin-bottom: clamp(28px, 4vw, 48px); }
-.ex-hjem__hode h3 { font-family: var(--body); font-weight: 500; text-transform: none; font-size: clamp(32px, 4vw, 48px); line-height: 1.05; letter-spacing: -.025em; }
-.ex-hjem__hode p { margin: 0; color: var(--rock-muted); max-width: 48ch; }
+.ex a:hover .ex__film { outline: 2px solid var(--rock-ink); outline-offset: 4px; }
+.ex a:focus-visible { outline: none; }
+.ex a:focus-visible .ex__film { outline: 3px solid var(--ore-hot); outline-offset: 4px; }
+/* Forsiden: én stor og to ved siden av, så tre under */
+.exs--hjem { gap: clamp(28px, 3.4vw, 44px) clamp(18px, 2.2vw, 28px); }
+.exs--hjem .ex:first-child { grid-column: span 8; grid-row: span 2; }
+.exs--hjem .ex { grid-column: span 4; }
+.exs--hjem .ex:first-child .ex__film { aspect-ratio: auto; min-height: 100%; }
+.exs--hjem .ex:first-child a { height: 100%; grid-template-rows: minmax(0, 1fr) auto; }
+.exs--hjem .ex:not(:first-child) .ex__om, .exs--tre .ex__om { display: none; }
+.exs--hjem .ex:not(:first-child) h3, .exs--tre h3 { font-size: clamp(21px, 1.8vw, 25px); }
+.exs--hjem .ex:not(:first-child) a, .exs--tre .ex a { gap: 12px; }
+.exs--tre .ex { grid-column: span 4; }
+.ex-alle { margin: clamp(32px, 4vw, 52px) 0 0; }
+.ex-stripe { padding-block: clamp(56px, 7vw, 96px); }
+.ex-stripe + .sub-cta { border-top: 1px solid var(--rock-line); }
+.ex-hode { margin-bottom: clamp(28px, 3.4vw, 44px); }
+.ex-hode h2 { font-family: var(--body); font-weight: 500; text-transform: none; font-size: clamp(32px, 4vw, 48px); line-height: 1.05; letter-spacing: -.025em; margin: 0; }
+.ex-hode p { margin: 12px 0 0; color: var(--rock-muted); max-width: 60ch; }
+.ex-hode a { color: var(--rock-ink); }
+/* Knappene på /eksempler/ */
+.ex-valg { display: flex; flex-wrap: wrap; gap: 4px 28px; margin-bottom: clamp(28px, 3.4vw, 44px); border-bottom: 1px solid var(--rock-line); }
+.ex-valg[hidden] { display: none; }
+.ex-valg button { background: none; border: 0; padding: 12px 0; min-height: 48px; margin-bottom: -1px; color: var(--rock-muted); font: 500 17px/1.3 var(--body); cursor: pointer; border-bottom: 3px solid transparent; }
+.ex-valg button span { font-variant-numeric: tabular-nums; font-size: 14px; margin-left: 3px; }
+.ex-valg button:hover { color: var(--rock-ink); }
+.ex-valg button[aria-pressed="true"] { color: var(--rock-ink); border-bottom-color: var(--ore-hot); }
+.ex[hidden] { display: none; }
+/* Eksempler ligger først i menyen og skal synes */
+.nav a.nav__eks { color: var(--rock-ink); font-weight: 600; }
+.nav__eks span { display: inline-block; min-width: 24px; padding: 0 6px; margin-left: 4px; border-radius: 6px; background: var(--rock-ink); color: var(--rock); font-size: 13px; line-height: 22px; text-align: center; font-variant-numeric: tabular-nums; }
 @media (max-width: 720px) {
-  .ex, .ex:first-child { grid-column: 1 / -1; }
-  .ex:first-child .ex__film { aspect-ratio: 8 / 5; }
-  .ex:first-child .ex__txt, .ex-hjem__hode { grid-template-columns: minmax(0, 1fr); }
+  .ex, .ex.stor, .exs--hjem .ex, .exs--hjem .ex:first-child, .exs--tre .ex { grid-column: 1 / -1; grid-row: auto; }
+  .ex.stor .ex__film, .exs--hjem .ex:first-child .ex__film { aspect-ratio: 8 / 5; min-height: 0; }
+  .ex.stor .ex__txt { grid-template-columns: minmax(0, 1fr); }
+  .ex-valg { flex-wrap: nowrap; overflow-x: auto; margin-inline: -20px; padding-inline: 20px; gap: 24px; scrollbar-width: none; }
+  .ex-valg button { flex: none; margin-bottom: 0; }
 }
 @media (min-width: 881px) and (max-width: 1060px) { .nav { gap: 16px; font-size: 14.5px; } }

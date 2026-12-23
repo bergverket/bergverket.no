@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="nb">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Bilagsro · konsept av Bergverket</title>
+<meta name="description" content="Bilagsro er et regnskapskontor med seks ansatte for små bedrifter. Fast månedspris, frister du slipper å huske og folk som tar telefonen. Oppdiktet bedrift.">
+<meta name="robots" content="noindex, follow">
+<meta name="theme-color" content="#cbd9d3">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/ysabeau.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/eksempler/lib/konsept.css">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js')</script>
+<script type="module" src="main.js" onerror="document.documentElement.classList.remove('js')"></script>
+</head>
+<body>
+<a class="hopp" href="#innhold">Hopp til innholdet</a>
+<div class="bv-bar"><p><b>Konsept av Bergverket.</b> Bilagsro er en oppdiktet bedrift.</p><a href="/eksempler/">Alle eksempler</a></div>
+
+<div class="ark">
+<header class="topp">
+  <a class="logo" href="#innhold">Bilagsro</a>
+  <nav aria-label="Hovedmeny"><a href="#maned">Hver måned</a><a href="#pris" class="alltid">Pris</a><a href="#frister">Frister</a><a href="#folk">Folkene</a><a href="#sporsmal">Spørsmål</a></nav>
+  <a class="skrivlenke" href="#skriv">Skriv til oss</a>
+</header>
+
+<main id="innhold">
+  <section class="hero" aria-labelledby="tittel">
+    <div class="hero-t">
+      <h1 id="tittel">Gi oss rotet.</h1>
+      <p>Bilagsro er seks regnskapsfolk for små bedrifter. Du sender kvitteringene slik de er. Vi fører, rapporterer og passer fristene, til samme pris hver måned.</p>
+      <p class="knapper"><button class="knapp" id="rydd" type="button" aria-controls="bunke">Rydd</button><a href="#pris">Se hva det koster</a></p>
+    </div>
+    <div class="haug" id="bunke">
+      <ul class="kvitt" aria-label="Sju kvitteringer fra november">
+        <li class="kv hvit" style="--i:0;--x:-150;--y:34;--r:-13;--h:196px"><p class="topp-l"><span>Kaffe, fire kopper</span><b>196,00</b></p><p>3. nov</p><p>4 kopper svart</p><p>Møte med Jon</p><p>Betalt med kort</p></li>
+        <li class="kv rosa" style="--i:1;--x:-10;--y:-2;--r:8;--h:226px"><p class="topp-l"><span>Skruer, én eske</span><b>249,00</b></p><p>5. nov</p><p>Terrasseskrue 4,2 × 55</p><p>200 stk.</p><p>Lå i bilen til torsdag</p></li>
+        <li class="kv gul" style="--i:2;--x:96;--y:64;--r:-6;--h:170px"><p class="topp-l"><span>Parkering</span><b>84,00</b></p><p>5. nov</p><p>2 timer</p><p>Sone 4</p></li>
+        <li class="kv hvit" style="--i:3;--x:-168;--y:24;--r:13;--h:240px"><p class="topp-l"><span>Tog, tur og retur</span><b>538,00</b></p><p>11. nov</p><p>Vindu, stille vogn</p><p>Kom fram i tide</p><p>Kvittering 2 av 2</p></li>
+        <li class="kv bla" style="--i:4;--x:44;--y:-12;--r:-17;--h:206px"><p class="topp-l"><span>Diesel</span><b>1 012,50</b></p><p>14. nov</p><p>Varebilen</p><p>48,2 liter</p><p>Pumpe 3</p></li>
+        <li class="kv rosa" style="--i:5;--x:-120;--y:-50;--r:5;--h:236px"><p class="topp-l"><span>Maling, 10 liter</span><b>1 390,00</b></p><p>19. nov</p><p>Halvmatt hvit</p><p>Kunden ombestemte seg</p><p>Ny kvittering kommer</p></li>
+        <li class="kv gul" style="--i:6;--x:-40;--y:-70;--r:-4;--h:214px"><p class="topp-l"><span>Lunsj, to personer</span><b>410,00</b></p><p>26. nov</p><p>2 fiskesupper</p><p>1 brødkurv, delt</p><p>Hvem: Sara og Jon</p></li>
+      </ul>
+      <p class="hsum"><span class="hs-t">Sju bilag, ført</span><b class="n">3 879,50</b><span class="e">kr</span></p>
+      <p class="vh" role="status" id="rydd-status"></p>
+    </div>
+  </section>
+
+  <section class="del" id="hvem" aria-labelledby="hvem-t">
+    <div class="hode"><h2 id="hvem-t">Hvem vi passer for</h2><p>Snekkeren, frisøren, kafeen, konsulenten og den som nettopp startet og ikke helt vet hva et bilag er.</p></div>
+    <ul class="rader">
+      <li class="rad"><div class="t"><h3>Små bedrifter</h3><p>Fra deg alene til et lag som får plass rundt ett langbord.</p></div><b class="n">1–20</b><span class="e">ansatte</span></li>
+      <li class="rad"><div class="t"><h3>Vanlig mengde papir</h3><p>Har du mer, trenger du sannsynligvis noen på huset. Det sier vi fra om.</p></div><b class="n">10–300</b><span class="e">bilag i måneden</span></li>
+      <li class="rad"><div class="t"><h3>Konsern og børsnoterte</h3><p>Dere er i gode hender et annet sted. Vi ville bare vært i veien.</p></div><b class="n">0</b><span class="e">kunder</span></li>
+    </ul>
+  </section>
+  <section class="del" id="maned" aria-labelledby="maned-t">
+    <div class="hode"><h2 id="maned-t">Det du får hver måned</h2><p>Alt dette ligger i den faste prisen. Det finnes ikke noe tillegg som heter tillegg.</p></div>
+    <ul class="rader">
+      <li class="rad"><div class="t"><h3>Bilagene ført</h3><p>Fra du sender bildet til det står på riktig konto. Mangler det noe, spør vi én gang, samlet.</p></div><b class="n">3</b><span class="e">virkedager</span></li>
+      <li class="rad"><div class="t"><h3>Lønn og a-&#8288;melding</h3><p>Lønnsslippene går ut til de ansatte, og a-&#8288;meldingen går inn før fristen.</p></div><b class="n">25.</b><span class="e">hver måned</span></li>
+      <li class="rad"><div class="t"><h3>En rapport du faktisk leser</h3><p>Hva som kom inn, hva som gikk ut, og hva du bør sette av til skatt og mva.</p></div><b class="n">1</b><span class="e">side</span></li>
+      <li class="rad"><div class="t"><h3>En beskjed før hver frist</h3><p>Du får vite beløpet i god tid, så pengene står klare.</p></div><b class="n">7</b><span class="e">dager før</span></li>
+      <li class="rad"><div class="t"><h3>Den samme personen</h3><p>Du slipper å forklare bedriften din på nytt. En kollega kan den også, i tilfelle influensa.</p></div><b class="n">1</b><span class="e">fast kontakt</span></li>
+    </ul>
+  </section>
+  <section class="del" id="pris" aria-labelledby="pris-t">
+    <div class="hode"><h2 id="pris-t">Regn ut prisen</h2><p>Tre ting avgjør hva det koster. Still dem inn, så står summen nederst, der summer skal stå.</p></div>
+    <div class="kalk">
+      <form id="kalk" aria-label="Priskalkulator">
+        <div class="felt"><label for="bilag">Bilag i måneden<small>Kvitteringer, fakturaer inn og fakturaer ut</small></label><input type="range" id="bilag" min="10" max="300" step="10" value="60"><output class="n" for="bilag" id="o-bilag">60</output><span class="e">bilag</span></div>
+        <div class="felt"><span class="lab" id="l-ans">Ansatte på lønn<small>Regn med deg selv hvis du tar ut lønn</small></span><div class="tell" role="group" aria-labelledby="l-ans"><button type="button" data-d="-1" aria-label="Én færre ansatt">−</button><button type="button" data-d="1" aria-label="Én ansatt til">+</button></div><output class="n" id="o-ans">2</output><span class="e" id="e-ans">ansatte</span></div>
+        <div class="felt"><label for="mvaplikt">Mva-pliktig<small>De fleste som selger noe for over 50 000 kroner i året</small></label><div class="kryss"><input type="checkbox" id="mvaplikt" checked></div><output class="n" id="o-mva">Ja</output><span class="e">mva-melding</span></div>
+      </form>
+      <dl class="regn">
+        <div><dt>Grunnpris</dt><dd class="n" id="p-grunn">1 190</dd><dd class="e">kr</dd></div>
+        <div><dt><span id="t-bilag">60 bilag à 16 kr</span></dt><dd class="n" id="p-bilag">960</dd><dd class="e">kr</dd></div>
+        <div><dt><span id="t-ans">Lønn for 2 à 210 kr</span></dt><dd class="n" id="p-ans">420</dd><dd class="e">kr</dd></div>
+        <div><dt><span id="t-mva">Mva-melding annenhver måned</span></dt><dd class="n" id="p-mva">290</dd><dd class="e">kr</dd></div>
+        <div class="sum" aria-live="polite" aria-atomic="true"><dt>Fast pris<small>Eks. mva. Årsregnskap og skattemelding er med.</small></dt><dd class="n" id="p-sum">2 860</dd><dd class="e">kr i måneden</dd></div>
+      </dl>
+      <p class="under">Bommer du med noen bilag en måned, betaler du det samme. Vi ser på prisen sammen én gang i året, aldri i desember. <a href="#skriv" id="bruk">Spør om denne prisen</a></p>
+      <noscript><p class="under">Kalkulatoren trenger JavaScript. Regnestykket over gjelder 60 bilag, to ansatte og mva-plikt.</p></noscript>
+    </div>
+  </section>
+  <section class="del" id="bytte" aria-labelledby="bytte-t">
+    <div class="hode"><h2 id="bytte-t">Slik bytter du</h2><p>Du trenger ikke vente til nyttår, og du slipper den litt pinlige samtalen med den du har i dag.</p></div>
+    <ol class="rader">
+      <li class="rad"><div class="t"><h3>Vi snakker sammen</h3><p>Du forteller hva bedriften gjør og hva som plager deg. Etterpå får du prisen skriftlig.</p></div><b class="n">20</b><span class="e">minutter</span></li>
+      <li class="rad"><div class="t"><h3>Du signerer en fullmakt</h3><p>Med den henter vi regnskap, saldoer og bilag fra den gamle regnskapsføreren.</p></div><b class="n">1</b><span class="e">underskrift</span></li>
+      <li class="rad"><div class="t"><h3>Vi stemmer av og tar over</h3><p>Hver konto sjekkes før vi begynner. Finner vi noe rart, får du vite det med en gang.</p></div><b class="n">10</b><span class="e">virkedager</span></li>
+    </ol>
+  </section>
+  <section class="del" id="frister" aria-labelledby="frister-t">
+    <div class="hode"><h2 id="frister-t">Året, satt opp pent</h2><p>Tallene er datoer. Velg hva som gjelder for deg, så blir resten borte.</p></div>
+    <div class="aarshjul">
+      <form class="filter" id="filter" aria-label="Vis fristene som gjelder deg">
+        <fieldset><legend>Vi er</legend><label><input type="radio" name="form" value="as" checked><span>aksjeselskap</span></label><label><input type="radio" name="form" value="enk"><span>enkeltpersonforetak</span></label></fieldset>
+        <fieldset><legend>og har</legend><label><input type="checkbox" name="ansatte" checked><span>ansatte</span></label><label><input type="checkbox" name="mva" checked><span>mva-plikt</span></label></fieldset>
+      </form>
+      <table>
+        <caption class="vh">Vanlige frister måned for måned. Tallene er datoer.</caption>
+        <thead><tr><th scope="col" class="aar">Én gang i året</th><th scope="col"><span>Forskudds&shy;skatt</span></th><th scope="col"><span>Arbeids&shy;giver&shy;avgift</span></th><th scope="col"><span>Mva-<br>melding</span></th><th scope="col"><span>A-<br>melding</span></th><td></td></tr></thead>
+        <tbody>
+          <tr><td class="aar k-as"><span>Aksjonær&shy;register&shy;oppgave</span> <b>31</b></td><td></td><td class="k-ansatte"><b>15</b></td><td></td><td class="k-ansatte"><b>5</b></td><th scope="row">januar</th></tr>
+          <tr><td class="aar"></td><td class="k-as"><b>15</b></td><td></td><td class="k-mva"><b>10</b></td><td class="k-ansatte"><b>5</b></td><th scope="row">februar</th></tr>
+          <tr><td class="aar"></td><td class="k-enk"><b>15</b></td><td class="k-ansatte"><b>15</b></td><td></td><td class="k-ansatte"><b>5</b></td><th scope="row">mars</th></tr>
+          <tr><td class="aar"></td><td class="k-as"><b>15</b></td><td></td><td class="k-mva"><b>10</b></td><td class="k-ansatte"><b>5</b></td><th scope="row">april</th></tr>
+          <tr><td class="aar k-alle"><span>Skatte&shy;melding</span> <b>31</b></td><td></td><td class="k-ansatte"><b>15</b></td><td></td><td class="k-ansatte"><b>5</b></td><th scope="row">mai</th></tr>
+          <tr><td class="aar"></td><td class="k-enk"><b>15</b></td><td></td><td class="k-mva"><b>10</b></td><td class="k-ansatte"><b>5</b></td><th scope="row">juni</th></tr>
+          <tr><td class="aar k-as"><span>Årsregnskap</span> <b>31</b></td><td></td><td class="k-ansatte"><b>15</b></td><td></td><td class="k-ansatte"><b>5</b></td><th scope="row">juli</th></tr>
+          <tr><td class="aar"></td><td></td><td></td><td class="k-mva"><b>31</b></td><td class="k-ansatte"><b>5</b></td><th scope="row">august</th></tr>
+          <tr><td class="aar"></td><td class="k-enk"><b>15</b></td><td class="k-ansatte"><b>15</b></td><td></td><td class="k-ansatte"><b>5</b></td><th scope="row">september</th></tr>
+          <tr><td class="aar"></td><td></td><td></td><td class="k-mva"><b>10</b></td><td class="k-ansatte"><b>5</b></td><th scope="row">oktober</th></tr>
+          <tr><td class="aar"></td><td></td><td class="k-ansatte"><b>15</b></td><td></td><td class="k-ansatte"><b>5</b></td><th scope="row">november</th></tr>
+          <tr><td class="aar"></td><td class="k-enk"><b>15</b></td><td></td><td class="k-mva"><b>10</b></td><td class="k-ansatte"><b>5</b></td><th scope="row">desember</th></tr>
+        </tbody>
+      </table>
+      <p class="neste" id="neste" hidden><span>Neste frist for deg: <span id="neste-hva"></span></span><b class="n"></b><span class="e"></span></p>
+      <div class="smaa">
+        <p>Forskuddstrekket for de ansatte har egen takt: det betales senest første virkedag etter at lønna er utbetalt. Faller en frist på en helg eller helligdag, er det som regel neste virkedag som gjelder.</p>
+        <p>Kilde: Skatteetatens skattekalender for bedrift og sider om a-&#8288;melding, skattemelding og forskuddsskatt. Årsregnskap: Brønnøysundregistrene. Lest 23. desember 2026. Tabellen viser de vanlige fristene. Noen bransjer og små virksomheter har andre, og det er alltid Skatteetaten som har fasiten.</p>
+      </div>
+    </div>
+  </section>
+  <section class="del" id="folk" aria-labelledby="folk-t">
+    <div class="hode"><h2 id="folk-t">De seks</h2><p>Alle kan bokføre. Utenom det er de ganske forskjellige.</p></div>
+    <ul class="rader">
+      <li class="rad"><div class="t"><h3>Oddvar</h3><p>Startet kontoret ved et kjøkkenbord. Leser fortsatt kontoutskrifter med linjal.</p></div><b class="n">31</b><span class="e">år med tall</span></li>
+      <li class="rad"><div class="t"><h3>Mariam</h3><p>Lønn, ferie og sykepenger. Svarer på spørsmålet du egentlig lurte på.</p></div><b class="n">14</b><span class="e">år med tall</span></li>
+      <li class="rad"><div class="t"><h3>Sindre</h3><p>Mva og alt som krysser en grense. Synes unntakene er det beste med regelverket.</p></div><b class="n">9</b><span class="e">år med tall</span></li>
+      <li class="rad"><div class="t"><h3>Ragnhild</h3><p>Årsregnskap. Usynlig i mai, veldig blid i august.</p></div><b class="n">22</b><span class="e">år med tall</span></li>
+      <li class="rad"><div class="t"><h3>Jonas</h3><p>Tar imot nye kunder og gamle skoesker. Har funnet en brødskive i en perm.</p></div><b class="n">6</b><span class="e">år med tall</span></li>
+      <li class="rad"><div class="t"><h3>Live</h3><p>Lærer faget og stiller spørsmålene vi andre har sluttet å stille.</p></div><b class="n">1</b><span class="e">år med tall</span></li>
+    </ul>
+  </section>
+  <section class="del" id="sporsmal" aria-labelledby="sporsmal-t">
+    <div class="hode"><h2 id="sporsmal-t">Vanlige spørsmål</h2><p>Svaret står til høyre. Trykk for begrunnelsen.</p></div>
+    <div class="rader faq">
+      <details class="rad" open><summary><h3 class="t">Hvor lenge binder jeg meg?</h3><b class="n">1</b><span class="e">måned</span></summary><p>Du sier opp når du vil, og får med deg alt som er ført. Vi bruker måneden på å rydde ferdig etter oss.</p></details>
+      <details class="rad"><summary><h3 class="t">Hva koster en telefon?</h3><b class="n">0</b><span class="e">kr</span></summary><p>Ring så mye du trenger. Vi har ikke takstameter, og Oddvar har tatt av klokka.</p></details>
+      <details class="rad"><summary><h3 class="t">Må jeg sortere kvitteringene?</h3><b class="n">0</b><span class="e">permer</span></summary><p>Nei. Ta bilde av dem og send dem i den rekkefølgen de ramler ut av lomma.</p></details>
+      <details class="rad"><summary><h3 class="t">Jeg ligger langt etter. Hvor langt er for langt?</h3><b class="n">3</b><span class="e">år</span></summary><p>Så langt tilbake rydder vi til fast pris. Er det lenger, tar vi en prat først. Vi har sett verre.</p></details>
+      <details class="rad"><summary><h3 class="t">Hvor fort svarer dere?</h3><b class="n">1</b><span class="e">virkedag</span></summary><p>Spør før lunsj, så får du ofte svar før du har spist ferdig.</p></details>
+      <details class="rad"><summary><h3 class="t">Kan vi møtes?</h3><b class="n">4</b><span class="e">ganger i året</span></summary><p>Ja, hvert kvartal, hos oss eller på skjerm. Vi har kaffe og én god stol.</p></details>
+    </div>
+  </section>
+  <section class="del" id="skriv" aria-labelledby="skriv-t">
+    <div class="hode"><h2 id="skriv-t">Skriv til oss</h2><p>Mariam eller Jonas svarer innen én virkedag. Prisen fra kalkulatoren følger med.</p></div>
+    <div class="skriv">
+      <form id="skjema" novalidate>
+        <div class="par"><label for="navn">Navn</label><input id="navn" name="navn" autocomplete="name" required aria-describedby="f-navn"><p class="feil" id="f-navn"></p></div>
+        <div class="par"><label for="firma">Bedrift</label><input id="firma" name="firma" autocomplete="organization" required aria-describedby="f-firma"><p class="feil" id="f-firma"></p></div>
+        <div class="par"><label for="epost">E-post</label><input id="epost" name="epost" type="email" autocomplete="email" required placeholder="navn@eksempel.no" aria-describedby="f-epost"><p class="feil" id="f-epost"></p></div>
+        <div class="par"><label for="hva">Det gjelder</label><select id="hva" name="hva"><option>Bytte regnskapsfører</option><option>Ny bedrift</option><option>Rydde opp i etterslep</option><option>Bare et spørsmål</option></select></div>
+        <div class="par"><label for="mer">Noe mer vi bør vite?</label><textarea id="mer" name="mer" rows="3"></textarea></div>
+        <p class="linje"><span id="s-tekst">60 bilag, 2 ansatte, mva-pliktig</span><b class="n" id="s-sum">2 860</b><span class="e">kr i måneden</span></p>
+        <button class="knapp" type="submit">Send forespørsel</button>
+      </form>
+      <div class="kvittering" id="kvittering" tabindex="-1" hidden>
+        <h3>Kvittering</h3>
+        <dl id="k-linjer"></dl>
+        <p class="konsept">Dette er et konsept, så ingenting er sendt, lagret eller betalt.</p>
+        <button class="knapp lys" type="button" id="igjen">Skriv en ny</button>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="bunn">
+  <p class="logo">Bilagsro</p>
+  <dl class="rader">
+    <div class="rad"><dt>Mandag til fredag, fra</dt><dd class="n">08.00</dd><dd class="e">til 15.30</dd></div>
+    <div class="rad"><dt>Telefon</dt><dd class="n">00 00</dd><dd class="e">00 00</dd></div>
+    <div class="rad"><dt>E-post</dt><dd class="n">hei</dd><dd class="e">@eksempel.no</dd></div>
+    <div class="rad"><dt>Kontoret ligger over en blomsterbutikk, i</dt><dd class="n">2.</dd><dd class="e">etasje</dd></div>
+    <div class="rad"><dt>Kontoer som ikke stemmer</dt><dd class="n slutt">0,00</dd><dd class="e">kr</dd></div>
+  </dl>
+</footer>
+</div>
+
+<aside class="bv-end" aria-label="Om konseptet"><p><b>Vil du ha noe sånt til din bedrift?</b>Bilagsro finnes ikke, men siden gjør det. Vi lager gjerne en som passer deg.</p><div><a href="/#kontakt">Start et prosjekt</a><a href="/eksempler/slurpen/">Neste: Slurpen</a></div></aside>
+</body>
+</html>

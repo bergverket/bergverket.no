@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="nb">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Subbass · konsept av Bergverket</title>
+<meta name="description" content="Subbass er en liten klubb i en kjeller med et altfor stort lydanlegg. Skru på lyden, spill på høyttalerveggen, se programmet og kjøp billett. Oppdiktet bedrift.">
+<meta name="robots" content="noindex, follow">
+<meta name="theme-color" content="#0B1F1A">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/gasoek.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/eksempler/lib/konsept.css">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js')</script>
+<script type="module" src="main.js" onerror="document.documentElement.classList.remove('js')"></script>
+</head>
+<body>
+<a class="hopp" href="#innhold">Hopp til innholdet</a>
+<div class="bv-bar"><p><b>Konsept av Bergverket.</b> Subbass er en oppdiktet bedrift.</p><a href="/eksempler/">Alle eksempler</a></div>
+
+<header class="topp">
+  <a class="logo" href="#hjem">Subbass</a>
+  <nav id="nav" aria-label="Hovedmeny">
+    <a href="#spill">Spill selv</a>
+    <a href="#program">Program</a>
+    <a href="#billett">Billett</a>
+    <a href="#regler">Husregler</a>
+    <a href="#ned">Finn ned</a>
+  </nav>
+  <div class="lyd">
+    <label class="vol" for="vol" hidden><span class="vh">Volum</span><input id="vol" type="range" min="0" max="100" value="55"></label>
+    <button type="button" id="lydknapp" class="lydknapp" aria-pressed="false"><span class="maler" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span class="lt">Skru på lyden</span></button>
+  </div>
+  <button type="button" class="menyknapp" aria-expanded="false" aria-controls="nav">Meny</button>
+</header>
+
+<main id="innhold">
+  <section class="hero" id="hjem" aria-labelledby="tittel">
+    <canvas id="vegg" aria-hidden="true"></canvas>
+    <h1 id="tittel"><span>SUB</span><span>BASS</span></h1>
+    <div class="plate">
+      <div><p class="linje">Liten kjeller. Altfor stort anlegg.</p>
+      <p>Rommet tar 140 gjester. Høyttalerne er bygd for 2000. Vi målte ikke før vi bestilte.</p></div>
+      <div><div class="knapper"><button type="button" class="kn tomat stor" data-lyd>Skru på anlegget</button><a class="kn stor" href="#program">Se programmet</a></div>
+      <p class="neste">Neste natt: <b id="neste">Mørketid Lydlag, fredag</b></p></div>
+    </div>
+  </section>
+
+  <section class="spill" id="spill" aria-labelledby="h-spill">
+    <div class="spillhode">
+      <h2 id="h-spill" data-dunk="1">Spill på anlegget</h2>
+      <p>Hver høyttaler er et slag i takta. Trykk på dem du vil ha med, så slår de når det er deres tur. Diskanten henger øverst, basstromma står på gulvet, som i kjelleren.</p>
+    </div>
+    <div class="brett" id="brett">
+      <canvas id="brettvegg" aria-hidden="true"></canvas>
+      <div class="spor" id="spor"></div>
+      <noscript><p class="utenjs">Anlegget trenger JavaScript for å spille. Døra i kjelleren gjør ikke det, så les videre.</p></noscript>
+    </div>
+    <div class="konsoll">
+      <div class="k-start">
+        <button type="button" class="kn tomat stor" id="start" aria-pressed="false">Skru på lyden</button>
+        <label class="tempo" for="tempo"><span>Tempo <output id="tempoverdi" for="tempo">122</output></span><input id="tempo" type="range" min="60" max="144" value="122"></label>
+        <div class="sma"><button type="button" class="kn" id="tilfeldig">Overrask meg</button><button type="button" class="kn" id="tom">Tøm alt</button></div>
+      </div>
+      <div class="k-filter">
+        <div class="knott" id="knott" role="slider" tabindex="0" aria-label="Filter" aria-valuemin="-100" aria-valuemax="100" aria-valuenow="0" aria-valuetext="Åpent"><span class="skala" aria-hidden="true"></span><span class="skive" aria-hidden="true"><i></i></span></div>
+        <p><b>Filter</b><span id="filtertekst">Åpent</span></p>
+        <p class="tips">Dra opp for å ta bort bassen, ned for å ta bort resten.</p>
+      </div>
+      <div class="k-drop">
+        <button type="button" id="drop"><span class="ring" aria-hidden="true"></span><b>Drop</b></button>
+        <p id="droptekst" aria-live="polite">Bygger opp, holder pusten, smeller.</p>
+      </div>
+      <div class="k-valg" role="group" aria-label="Last inn en groove fra programmet"><p>Lån en groove fra programmet</p><div id="grooves"></div></div>
+      <p class="lydhjelp">Hører du ingenting? Sjekk lydbryteren på siden av mobilen. Hører du bare klikk, trenger du større høyttalere. Det gjorde vi også.</p>
+    </div>
+  </section>
+
+  <section class="program" id="program" aria-labelledby="h-program">
+    <div class="phode">
+      <h2 id="h-program" data-dunk="1">Program</h2>
+      <p>Bølgen bak hvert navn er den laveste tonen den natta, i riktig størrelse. Bredden på lista er rommet vårt: 14 meter fra dør til membran.</p>
+    </div>
+    <ol class="netter">
+      <li class="natt" data-natt="0">
+        <p class="nar"><time>Fredag</time><span>22 til 03</span></p>
+        <div class="hvem"><h3 data-dunk=".5">Mørketid Lydlag</h3><p>Dub og steppers. Fire folk, én boks med ekko og en trombone de har lovet å bruke pent.</p></div>
+        <dl><div><dt>Tempo</dt><dd>142 slag</dd></div><div><dt>Laveste tone</dt><dd>29 Hz</dd></div><div><dt>Lengden på bølgen</dt><dd>11,8 meter</dd></div></dl>
+        <div class="gjor"><b>220 kr</b><button type="button" class="kn hor" data-hor="0" aria-pressed="false">Hør natta</button><a class="kn fyll" href="#billett" data-velg="0">Billett</a></div>
+        <svg class="bolge" data-hz="29" aria-hidden="true" preserveAspectRatio="none" viewBox="0 0 1400 100"></svg>
+      </li>
+      <li class="natt" data-natt="1">
+        <p class="nar"><time>Lørdag</time><span>22 til 03</span></p>
+        <div class="hvem"><h3 data-dunk=".5">Kari Kjeller</h3><p>Varm house hele natta. Kari spiller alene i fem timer og vil ha en stol, men får den ikke.</p></div>
+        <dl><div><dt>Tempo</dt><dd>122 slag</dd></div><div><dt>Laveste tone</dt><dd>41 Hz</dd></div><div><dt>Lengden på bølgen</dt><dd>8,4 meter</dd></div></dl>
+        <div class="gjor"><b>240 kr</b><button type="button" class="kn hor" data-hor="1" aria-pressed="false">Hør natta</button><a class="kn fyll" href="#billett" data-velg="1">Billett</a></div>
+        <svg class="bolge" data-hz="41" aria-hidden="true" preserveAspectRatio="none" viewBox="0 0 1400 100"></svg>
+      </li>
+      <li class="natt" data-natt="2">
+        <p class="nar"><time>Fredag</time><span>22 til 03</span></p>
+        <div class="hvem"><h3 data-dunk=".5">Betongblanda</h3><p>Tung, rett techno. Kommer du før midnatt, slipper du å spørre når det tar av. Det har det gjort.</p></div>
+        <dl><div><dt>Tempo</dt><dd>135 slag</dd></div><div><dt>Laveste tone</dt><dd>33 Hz</dd></div><div><dt>Lengden på bølgen</dt><dd>10,4 meter</dd></div></dl>
+        <div class="gjor"><b>240 kr</b><button type="button" class="kn hor" data-hor="2" aria-pressed="false">Hør natta</button><a class="kn fyll" href="#billett" data-velg="2">Billett</a></div>
+        <svg class="bolge" data-hz="33" aria-hidden="true" preserveAspectRatio="none" viewBox="0 0 1400 100"></svg>
+      </li>
+      <li class="natt" data-natt="3">
+        <p class="nar"><time>Lørdag</time><span>22 til 03</span></p>
+        <div class="hvem"><h3 data-dunk=".5">DJ Fryseboks</h3><p>Kald elektro, spilt live på maskiner fra et dødsbo. Går strømmen, begynner hun på nytt.</p></div>
+        <dl><div><dt>Tempo</dt><dd>128 slag</dd></div><div><dt>Laveste tone</dt><dd>36 Hz</dd></div><div><dt>Lengden på bølgen</dt><dd>9,5 meter</dd></div></dl>
+        <div class="gjor"><b>260 kr</b><button type="button" class="kn hor" data-hor="3" aria-pressed="false">Hør natta</button><a class="kn fyll" href="#billett" data-velg="3">Billett</a></div>
+        <svg class="bolge" data-hz="36" aria-hidden="true" preserveAspectRatio="none" viewBox="0 0 1400 100"></svg>
+      </li>
+      <li class="natt" data-natt="4">
+        <p class="nar"><time>Fredag</time><span>22 til 03</span></p>
+        <div class="hvem"><h3 data-dunk=".5">Tante Trykk</h3><p>UK garage og 2-step. Ta med sko du kan svinge i og noen å svinge med.</p></div>
+        <dl><div><dt>Tempo</dt><dd>132 slag</dd></div><div><dt>Laveste tone</dt><dd>44 Hz</dd></div><div><dt>Lengden på bølgen</dt><dd>7,8 meter</dd></div></dl>
+        <div class="gjor"><b>220 kr</b><button type="button" class="kn hor" data-hor="4" aria-pressed="false">Hør natta</button><a class="kn fyll" href="#billett" data-velg="4">Billett</a></div>
+        <svg class="bolge" data-hz="44" aria-hidden="true" preserveAspectRatio="none" viewBox="0 0 1400 100"></svg>
+      </li>
+      <li class="natt" data-natt="5">
+        <p class="nar"><time>Lørdag</time><span>22 til 01</span></p>
+        <div class="hvem"><h3 data-dunk=".5">Stille natt</h3><p>Én akkord fra 22 til 01. Alle ligger på gulvet. Ta med liggeunderlag, vi har tepper.</p></div>
+        <dl><div><dt>Tempo</dt><dd>60 slag</dd></div><div><dt>Laveste tone</dt><dd>27 Hz</dd></div><div><dt>Lengden på bølgen</dt><dd>12,7 meter</dd></div></dl>
+        <div class="gjor"><b>180 kr</b><button type="button" class="kn hor" data-hor="5" aria-pressed="false">Hør natta</button><a class="kn fyll" href="#billett" data-velg="5">Billett</a></div>
+        <svg class="bolge" data-hz="27" aria-hidden="true" preserveAspectRatio="none" viewBox="0 0 1400 100"></svg>
+      </li>
+    </ol>
+  </section>
+
+  <section class="billett" id="billett" aria-labelledby="h-billett">
+    <h2 id="h-billett" data-dunk="1">Billett</h2>
+    <div class="bdel">
+      <form id="bform" novalidate>
+        <fieldset class="nattvalg"><legend>Hvilken natt?</legend><label class="nv"><input type="radio" name="natt" value="0" checked><span><b>Mørketid Lydlag</b><small data-dato="0">Fredag</small><i>220 kr</i></span></label><label class="nv"><input type="radio" name="natt" value="1"><span><b>Kari Kjeller</b><small data-dato="1">Lørdag</small><i>240 kr</i></span></label><label class="nv"><input type="radio" name="natt" value="2"><span><b>Betongblanda</b><small data-dato="2">Fredag</small><i>240 kr</i></span></label><label class="nv"><input type="radio" name="natt" value="3"><span><b>DJ Fryseboks</b><small data-dato="3">Lørdag</small><i>260 kr</i></span></label><label class="nv"><input type="radio" name="natt" value="4"><span><b>Tante Trykk</b><small data-dato="4">Fredag</small><i>220 kr</i></span></label><label class="nv"><input type="radio" name="natt" value="5"><span><b>Stille natt</b><small data-dato="5">Lørdag</small><i>180 kr</i></span></label></fieldset>
+        <div class="to">
+          <div class="felt antall"><span id="l-antall">Hvor mange?</span><div class="teller" role="group" aria-labelledby="l-antall"><button type="button" data-ant="-1" aria-label="Én færre">−</button><output id="antall">2</output><button type="button" data-ant="1" aria-label="Én til">+</button></div></div>
+          <div class="felt"><label for="navn">Navn på lista</label><input id="navn" name="navn" type="text" autocomplete="name" aria-describedby="f-navn"><p class="feil" id="f-navn" hidden>Skriv et navn, så finner vi deg i døra.</p></div>
+        </div>
+        <label class="hake"><input type="checkbox" id="garderobe"><span>Garderobe på forhånd, 40 kr per jakke. Det sparer deg for én kø.</span></label>
+        <label class="hake"><input type="checkbox" id="propper" checked><span>Ørepropper, gratis. Vi legger dem klare i døra.</span></label>
+        <label class="hake"><input type="checkbox" id="alder" aria-describedby="f-alder"><span>Alle i følget er 20 år eller eldre og har med legitimasjon.</span></label>
+        <p class="feil" id="f-alder" hidden>Vi må vite at alle er over 20. Døra spør igjen.</p>
+        <button class="kn blekk stor" type="submit">Kjøp for&nbsp;<span id="sumknapp">440 kr</span></button>
+      </form>
+      <div class="lapp" id="lapp" tabindex="-1" aria-live="polite">
+        <div class="lapptopp"><span>Subbass</span><span id="l-status">Ikke betalt</span></div>
+        <p class="lappnavn" id="l-navn">Mørketid Lydlag</p>
+        <p id="l-dato">Fredag, dørene åpner 22.00</p>
+        <dl id="l-linjer"><div><dt>2 billetter</dt><dd>440 kr</dd></div></dl>
+        <p class="lappsum"><span>Sum</span><b id="l-sum">440 kr</b></p>
+        <svg id="l-kode" viewBox="0 0 300 60" aria-hidden="true"></svg>
+        <div id="kvittering" hidden><p><b id="k-takk"></b></p><p>Dette er et konsept, så ingenting er sendt, lagret eller betalt.</p><button type="button" class="kn" id="igjen">Kjøp en til</button></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="regler" id="regler" aria-labelledby="h-regler">
+    <h2 id="h-regler" data-dunk="1">Husregler</h2>
+    <ul>
+      <li><h3 data-dunk=".6">Ta øreproppene</h3><p>De er gratis og ligger i en bolle i døra. Vi måler lyden hele natta og holder snittet under 99 desibel, men trykket kjenner du uansett.</p></li>
+      <li><h3 data-dunk=".6">Ikke len deg på anlegget</h3><p>Det lener seg tilbake.</p></li>
+      <li><h3 data-dunk=".6">Glass hører til i baren</h3><p>Et glass på en basskasse går av seg selv etter elleve sekunder. Vi har tatt tida. Vann er gratis, og koppene tåler å falle.</p></li>
+      <li><h3 data-dunk=".6">Ingen ønskelåter</h3><p>Heller ikke hvis du har bursdag. Særlig ikke hvis du har bursdag og en lapp.</p></li>
+      <li><h3 data-dunk=".6">Mobilen blir i lomma</h3><p>Du får et klistremerke over kameraet. Må du ringe, er trappa rolig og har grei dekning fra trinn 30.</p></li>
+      <li class="alvor"><h3>Si fra med en gang</h3><p>Er noen ubehagelige mot deg eller andre, snakk med baren eller folkene i gule vester. Du trenger ikke forklare så mye. Vi tar det derfra, og den som ødelegger må gå.</p></li>
+    </ul>
+  </section>
+
+  <section class="ned" id="ned" aria-labelledby="h-ned">
+    <div class="nedhode"><h2 id="h-ned" data-dunk="1">Slik finner du ned</h2><p>Det er ikke noe skilt. Tegningen er nesten i riktig skala.</p></div>
+    <svg class="snitt" viewBox="0 0 1200 700" role="img" aria-label="Snitt gjennom gården: port, bygård med en oransje dør, en lang trapp ned og et kjellerrom der høyttaleranlegget er så stort at det stikker ut gjennom veggen"><rect width="1200" height="700" fill="#f3ecd6"/><path d="M0 236H1200V700H0Z" fill="#16352c"/><ellipse cx="0" cy="262" rx="5" ry="3" fill="#0f2821"/><ellipse cx="197" cy="351" rx="17" ry="10" fill="#0f2821"/><ellipse cx="394" cy="440" rx="14" ry="8" fill="#0f2821"/><ellipse cx="591" cy="529" rx="10" ry="6" fill="#0f2821"/><ellipse cx="788" cy="618" rx="7" ry="4" fill="#0f2821"/><ellipse cx="985" cy="277" rx="19" ry="11" fill="#0f2821"/><ellipse cx="1182" cy="366" rx="15" ry="9" fill="#0f2821"/><ellipse cx="179" cy="455" rx="12" ry="7" fill="#0f2821"/><ellipse cx="376" cy="544" rx="8" ry="5" fill="#0f2821"/><ellipse cx="573" cy="633" rx="5" ry="3" fill="#0f2821"/><ellipse cx="770" cy="292" rx="17" ry="10" fill="#0f2821"/><ellipse cx="967" cy="381" rx="14" ry="8" fill="#0f2821"/><ellipse cx="1164" cy="470" rx="10" ry="6" fill="#0f2821"/><ellipse cx="161" cy="559" rx="7" ry="4" fill="#0f2821"/><ellipse cx="358" cy="648" rx="19" ry="11" fill="#0f2821"/><ellipse cx="555" cy="307" rx="15" ry="9" fill="#0f2821"/><ellipse cx="752" cy="396" rx="12" ry="7" fill="#0f2821"/><ellipse cx="949" cy="485" rx="8" ry="5" fill="#0f2821"/><ellipse cx="1146" cy="574" rx="5" ry="3" fill="#0f2821"/><ellipse cx="143" cy="663" rx="17" ry="10" fill="#0f2821"/><ellipse cx="340" cy="322" rx="14" ry="8" fill="#0f2821"/><ellipse cx="537" cy="411" rx="10" ry="6" fill="#0f2821"/><ellipse cx="734" cy="500" rx="7" ry="4" fill="#0f2821"/><ellipse cx="931" cy="589" rx="19" ry="11" fill="#0f2821"/><ellipse cx="1128" cy="678" rx="15" ry="9" fill="#0f2821"/><ellipse cx="125" cy="337" rx="12" ry="7" fill="#0f2821"/><ellipse cx="322" cy="426" rx="8" ry="5" fill="#0f2821"/><ellipse cx="519" cy="515" rx="5" ry="3" fill="#0f2821"/><ellipse cx="716" cy="604" rx="17" ry="10" fill="#0f2821"/><ellipse cx="913" cy="263" rx="14" ry="8" fill="#0f2821"/><ellipse cx="1110" cy="352" rx="10" ry="6" fill="#0f2821"/><ellipse cx="107" cy="441" rx="7" ry="4" fill="#0f2821"/><ellipse cx="304" cy="530" rx="19" ry="11" fill="#0f2821"/><ellipse cx="501" cy="619" rx="15" ry="9" fill="#0f2821"/><ellipse cx="698" cy="278" rx="12" ry="7" fill="#0f2821"/><ellipse cx="895" cy="367" rx="8" ry="5" fill="#0f2821"/><ellipse cx="1092" cy="456" rx="5" ry="3" fill="#0f2821"/><ellipse cx="89" cy="545" rx="17" ry="10" fill="#0f2821"/><ellipse cx="286" cy="634" rx="14" ry="8" fill="#0f2821"/><ellipse cx="483" cy="293" rx="10" ry="6" fill="#0f2821"/><ellipse cx="680" cy="382" rx="7" ry="4" fill="#0f2821"/><ellipse cx="877" cy="471" rx="19" ry="11" fill="#0f2821"/><ellipse cx="1074" cy="560" rx="15" ry="9" fill="#0f2821"/><ellipse cx="71" cy="649" rx="12" ry="7" fill="#0f2821"/><ellipse cx="268" cy="308" rx="8" ry="5" fill="#0f2821"/><ellipse cx="465" cy="397" rx="5" ry="3" fill="#0f2821"/><ellipse cx="662" cy="486" rx="17" ry="10" fill="#0f2821"/><ellipse cx="859" cy="575" rx="14" ry="8" fill="#0f2821"/><ellipse cx="1056" cy="664" rx="10" ry="6" fill="#0f2821"/><ellipse cx="53" cy="323" rx="7" ry="4" fill="#0f2821"/><ellipse cx="250" cy="412" rx="19" ry="11" fill="#0f2821"/><ellipse cx="447" cy="501" rx="15" ry="9" fill="#0f2821"/><ellipse cx="644" cy="590" rx="12" ry="7" fill="#0f2821"/><ellipse cx="841" cy="679" rx="8" ry="5" fill="#0f2821"/><ellipse cx="1038" cy="338" rx="5" ry="3" fill="#0f2821"/><ellipse cx="35" cy="427" rx="17" ry="10" fill="#0f2821"/><ellipse cx="232" cy="516" rx="14" ry="8" fill="#0f2821"/><ellipse cx="429" cy="605" rx="10" ry="6" fill="#0f2821"/><ellipse cx="626" cy="264" rx="7" ry="4" fill="#0f2821"/><ellipse cx="823" cy="353" rx="19" ry="11" fill="#0f2821"/><ellipse cx="1020" cy="442" rx="15" ry="9" fill="#0f2821"/><ellipse cx="17" cy="531" rx="12" ry="7" fill="#0f2821"/><ellipse cx="214" cy="620" rx="8" ry="5" fill="#0f2821"/><ellipse cx="411" cy="279" rx="5" ry="3" fill="#0f2821"/><ellipse cx="608" cy="368" rx="17" ry="10" fill="#0f2821"/><ellipse cx="805" cy="457" rx="14" ry="8" fill="#0f2821"/><ellipse cx="1002" cy="546" rx="10" ry="6" fill="#0f2821"/><ellipse cx="1199" cy="635" rx="7" ry="4" fill="#0f2821"/><ellipse cx="196" cy="294" rx="19" ry="11" fill="#0f2821"/><ellipse cx="393" cy="383" rx="15" ry="9" fill="#0f2821"/><path d="M250 236V60L390 14L530 60V236Z" fill="#a8cdb2"/><path d="M236 64L390 10L544 64" fill="none" stroke="#0b1f1a" stroke-width="10"/><rect x="274" y="78" width="36" height="34" fill="#0b1f1a"/><rect x="338" y="78" width="36" height="34" fill="#0b1f1a"/><rect x="402" y="78" width="36" height="34" fill="#f5ce6a"/><rect x="466" y="78" width="36" height="34" fill="#0b1f1a"/><rect x="274" y="128" width="36" height="34" fill="#0b1f1a"/><rect x="338" y="128" width="36" height="34" fill="#0b1f1a"/><rect x="402" y="128" width="36" height="34" fill="#0b1f1a"/><rect x="466" y="128" width="36" height="34" fill="#0b1f1a"/><rect x="274" y="178" width="36" height="34" fill="#0b1f1a"/><rect x="402" y="178" width="36" height="34" fill="#0b1f1a"/><rect x="466" y="178" width="36" height="34" fill="#0b1f1a"/><g fill="#0b1f1a"><circle cx="420" cy="93" r="5"/><path d="M412 112v-8q8-7 16 0v8z"/></g><rect x="336" y="176" width="40" height="60" fill="#ff5b33"/><circle cx="368" cy="208" r="3" fill="#0b1f1a"/><path d="M72 236V128h70v108h-12V140H84v96z" fill="#0b1f1a"/><circle cx="560" cy="202" r="5" fill="#0b1f1a"/><path d="M554 236V210h12V236" fill="#0b1f1a"/><circle cx="584" cy="202" r="5" fill="#0b1f1a"/><path d="M578 236V210h12V236" fill="#0b1f1a"/><circle cx="610" cy="202" r="5" fill="#0b1f1a"/><path d="M604 236V210h12V236" fill="#0b1f1a"/><path d="M690 236V150M690 150q0-16 18-16h14" stroke="#0b1f1a" stroke-width="6" fill="none"/><path d="M712 134h26l6 12h-38z" fill="#0b1f1a"/><path d="M336 236h54V250h9v8.6h9v8.6h9v8.6h9v8.6h9v8.6h9v8.6h9v8.6h9v8.6h9v8.6h9v8.6h9v8.6h9v8.6h9v8.6h9v8.6h9v8.6h9v8.6h9v8.6h9v8.6h9v8.6h9v8.6h9v8.6h9v8.6h9v8.6h9v8.6h9v8.6h9v8.6H1150V690H560V474H624L336 250Z" fill="#0b1f1a"/><path d="M330 236L624 508" stroke="#a8cdb2" stroke-width="0"/><rect x="566" y="474" width="582" height="212" fill="#0b1f1a"/><path d="M390 236V245.0H398.6V254.0H407.2V263.0H415.8V272.0H424.4V281.0H433.0V290.0H441.6V299.0H450.2V308.0H458.8V317.0H467.4V326.0H476.0V335.0H484.6V344.0H493.2V353.0H501.8V362.0H510.4V371.0H519.0V380.0H527.6V389.0H536.2V398.0H544.8V407.0H553.4V416.0H562.0V425.0H570.6V434.0H579.2V443.0H587.8V452.0H596.4V461.0H605.0V470.0H613.6V479.0H622.2" fill="none" stroke="#a8cdb2" stroke-width="4"/><path d="M1140 440H1200V700H1140Z" fill="#0f2821"/><path d="M1146 452l14 16-9 22 13 24-15 26 12 30-10 28 12 34-8 54H1200V440H1150z" fill="#0b1f1a"/><rect x="774" y="564" width="120" height="120" rx="5" fill="#a8cdb2"/><g transform="translate(834 624)"><g class="dk"><circle r="54" fill="#0b1f1a"/><circle r="43.2" fill="#ff5b33"/><circle r="17.8" fill="#f5ce6a"/></g></g><rect x="898" y="564" width="120" height="120" rx="5" fill="#a8cdb2"/><g transform="translate(958 624)"><g class="dk"><circle r="54" fill="#0b1f1a"/><circle r="43.2" fill="#ff5b33"/><circle r="17.8" fill="#f5ce6a"/></g></g><rect x="1022" y="564" width="120" height="120" rx="5" fill="#a8cdb2"/><g transform="translate(1082 624)"><g class="dk"><circle r="54" fill="#0b1f1a"/><circle r="43.2" fill="#ff5b33"/><circle r="17.8" fill="#f5ce6a"/></g></g><rect x="774" y="502" width="58" height="58" rx="5" fill="#a8cdb2"/><g transform="translate(803 531)"><g class="dk"><circle r="26" fill="#0b1f1a"/><circle r="20.8" fill="#ff5b33"/><circle r="8.6" fill="#f5ce6a"/></g></g><rect x="836" y="502" width="58" height="58" rx="5" fill="#a8cdb2"/><g transform="translate(865 531)"><g class="dk"><circle r="26" fill="#0b1f1a"/><circle r="20.8" fill="#ff5b33"/><circle r="8.6" fill="#f5ce6a"/></g></g><rect x="898" y="502" width="58" height="58" rx="5" fill="#a8cdb2"/><g transform="translate(927 531)"><g class="dk"><circle r="26" fill="#0b1f1a"/><circle r="20.8" fill="#ff5b33"/><circle r="8.6" fill="#f5ce6a"/></g></g><rect x="960" y="502" width="58" height="58" rx="5" fill="#a8cdb2"/><g transform="translate(989 531)"><g class="dk"><circle r="26" fill="#0b1f1a"/><circle r="20.8" fill="#ff5b33"/><circle r="8.6" fill="#f5ce6a"/></g></g><rect x="1022" y="502" width="58" height="58" rx="5" fill="#a8cdb2"/><g transform="translate(1051 531)"><g class="dk"><circle r="26" fill="#0b1f1a"/><circle r="20.8" fill="#ff5b33"/><circle r="8.6" fill="#f5ce6a"/></g></g><rect x="1084" y="502" width="58" height="58" rx="5" fill="#a8cdb2"/><g transform="translate(1113 531)"><g class="dk"><circle r="26" fill="#0b1f1a"/><circle r="20.8" fill="#ff5b33"/><circle r="8.6" fill="#f5ce6a"/></g></g><rect x="774" y="456" width="120" height="42" rx="5" fill="#a8cdb2"/><rect x="786" y="464" width="96" height="26" rx="8" fill="#0b1f1a"/><rect x="812" y="471" width="44" height="12" rx="4" fill="#f5ce6a"/><rect x="898" y="456" width="120" height="42" rx="5" fill="#a8cdb2"/><rect x="910" y="464" width="96" height="26" rx="8" fill="#0b1f1a"/><rect x="936" y="471" width="44" height="12" rx="4" fill="#f5ce6a"/><rect x="1022" y="456" width="120" height="42" rx="5" fill="#a8cdb2"/><rect x="1034" y="464" width="96" height="26" rx="8" fill="#0b1f1a"/><rect x="1060" y="471" width="44" height="12" rx="4" fill="#f5ce6a"/><rect x="1146" y="502" width="182" height="182" rx="5" fill="#a8cdb2"/><g transform="translate(1237 593)"><g class="dk"><circle r="82" fill="#0b1f1a"/><circle r="65.6" fill="#ff5b33"/><circle r="27.1" fill="#f5ce6a"/></g></g><circle cx="646" cy="652" r="5" fill="#f3ecd6"/><path d="M640 686V660h12V686" fill="#f3ecd6"/><path d="M641 662L636 646M651 662L656 646" stroke="#f3ecd6" stroke-width="3" stroke-linecap="round"/><circle cx="676" cy="652" r="5" fill="#f3ecd6"/><path d="M670 686V660h12V686" fill="#f3ecd6"/><circle cx="702" cy="652" r="5" fill="#f3ecd6"/><path d="M696 686V660h12V686" fill="#f3ecd6"/><path d="M697 662L692 646M707 662L712 646" stroke="#f3ecd6" stroke-width="3" stroke-linecap="round"/><circle cx="730" cy="652" r="5" fill="#f3ecd6"/><path d="M724 686V660h12V686" fill="#f3ecd6"/><circle cx="752" cy="652" r="5" fill="#f3ecd6"/><path d="M746 686V660h12V686" fill="#f3ecd6"/><path d="M747 662L742 646M757 662L762 646" stroke="#f3ecd6" stroke-width="3" stroke-linecap="round"/><circle cx="470" cy="283" r="5" fill="#f3ecd6"/><path d="M464 317V291h12V317" fill="#f3ecd6"/><g class="tall"><circle cx="107" cy="104" r="21" fill="#ff5b33" stroke="#0b1f1a" stroke-width="4"/><text x="107" y="113" text-anchor="middle" font-size="25" font-family="Gasoek" fill="#0b1f1a">1</text></g><g class="tall"><circle cx="318" cy="196" r="21" fill="#ff5b33" stroke="#0b1f1a" stroke-width="4"/><text x="318" y="205" text-anchor="middle" font-size="25" font-family="Gasoek" fill="#0b1f1a">2</text></g><g class="tall"><circle cx="548" cy="346" r="21" fill="#ff5b33" stroke="#0b1f1a" stroke-width="4"/><text x="548" y="355" text-anchor="middle" font-size="25" font-family="Gasoek" fill="#0b1f1a">3</text></g><g class="tall"><circle cx="606" cy="566" r="21" fill="#ff5b33" stroke="#0b1f1a" stroke-width="4"/><text x="606" y="575" text-anchor="middle" font-size="25" font-family="Gasoek" fill="#0b1f1a">4</text></g></svg>
+    <ol class="vei">
+      <li><b>Gå gjennom porten.</b> Den ser låst ut, men er bare treg. Dytt med skulderen.</li>
+      <li><b>Finn den oransje døra.</b> Legg hånda på håndtaket. Dirrer det, har vi åpent.</li>
+      <li><b>Gå 41 trinn ned.</b> Rekkverk på begge sider. Trappeheis til venstre, ring på, så kommer vi opp.</li>
+      <li><b>Følg gulvet.</b> Du er framme når du ikke hører hva du selv sier.</li>
+    </ol>
+    <div class="fakta">
+      <div><h3>Åpent</h3><p>Fredag og lørdag, 22 til 03. Siste inn er 01.30. Stille natt slutter 01, og da er det helt stille.</p></div>
+      <div><h3>Alder</h3><p>20 år. Vi trenger gyldig legitimasjon med bilde. Bilde av legitimasjonen er dessverre bare et bilde.</p></div>
+      <div><h3>Garderobe</h3><p>50 kr i døra, 40 kr på forhånd. Store sekker må inn, små vesker kan bli med. Glemte jakker venter i 30 dager, så gir vi dem bort til noen som fryser.</p></div>
+      <div><h3>Tilgjengelighet</h3><p>Trappeheis, HC-toalett nede og en plattform ved lydbordet med rygg mot vegg. Ledsager går gratis. Er du hørselshemmet, låner vi ut en vest som gir deg bassen rett i brystet.</p></div>
+    </div>
+  </section>
+
+  <section class="gulv" aria-labelledby="h-gulv">
+    <canvas id="gulvvegg" aria-hidden="true"></canvas>
+    <h2 id="h-gulv">Ses nede</h2>
+  </section>
+</main>
+
+<footer class="bunn">
+  <p><b>Subbass</b><br>I bakgården, under huset med ett lys på</p>
+  <p>hei@subbass.eksempel.no<br>00 00 00 00, helst før 22. Etterpå hører vi ikke telefonen.</p>
+  <p>Til naboene: Vi har skrudd ned.<br>Vi mener det hver gang.</p>
+</footer>
+
+<aside class="bv-end" aria-label="Om konseptet"><p><b>Vil du ha noe sånt til din bedrift?</b>Subbass finnes ikke, men siden gjør det. Vi lager gjerne en som passer deg.</p><div><a href="/#kontakt">Start et prosjekt</a><a href="/eksempler/drapestopp/">Neste: Dråpestopp</a></div></aside>
+</body>
+</html>
