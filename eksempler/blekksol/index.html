@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="nb">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Blekksøl · konsept av Bergverket</title>
+<meta name="description" content="Blekksøl er et tatoveringsstudio med tre tatoverere og åpent blekk. Bla i flash-arkene, prøv motivet på huden og velg time. Oppdiktet bedrift.">
+<meta name="robots" content="noindex, follow">
+<meta name="theme-color" content="#F2E9EA">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/oi.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/eksempler/lib/konsept.css">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js');if(/[?&]demo/.test(location.search))document.documentElement.classList.add('demo')</script>
+<script type="module" src="main.js" onerror="document.documentElement.classList.remove('js')"></script>
+</head>
+<body>
+<a class="hopp" href="#innhold">Hopp til innholdet</a>
+<div class="bv-bar"><p><b>Konsept av Bergverket.</b> Blekksøl er en oppdiktet bedrift.</p><a href="/eksempler/">Alle eksempler</a></div>
+<canvas id="blekk" aria-hidden="true"></canvas>
+
+<header class="topp">
+  <a class="merke" href="#hjem">Blekksøl</a>
+  <button class="menyknapp" type="button" aria-expanded="false" aria-controls="nav">Meny</button>
+  <nav id="nav" aria-label="Hovedmeny">
+    <a href="#flash">Flash</a>
+    <a href="#prov">Prøv på huden</a>
+    <a href="#folk">Tatovererne</a>
+    <a href="#priser">Priser</a>
+    <a href="#stell">Stell</a>
+    <a class="time" href="#time">Velg time</a>
+  </nav>
+</header>
+
+<main id="innhold">
+  <section class="hero" id="hjem" aria-labelledby="tittel">
+    <div class="scene"><img src="motiv/moll.svg" width="1000" height="1000" alt="Tegning av en møll med øyne på vingene"></div>
+    <div class="hero-tekst">
+      <p class="ingress">Tatoveringer for folk som har tenkt på det en stund.</p>
+      <p>Tre tatoverere, tolv ferdige tegninger og et kar med åpent blekk. Dra i det, så ser du.</p>
+      <a class="knapp" href="#flash">Bla i flash-arkene</a>
+    </div>
+    <div class="be" role="group" aria-label="Be blekket om et motiv">
+      <p>Be blekket om</p>
+      <ul>
+        <li><button type="button" data-be="moll" aria-pressed="true">en møll</button></li>
+        <li><button type="button" data-be="makrell" aria-pressed="false">en makrell</button></li>
+        <li><button type="button" data-be="hoggorm" aria-pressed="false">en hoggorm</button></li>
+        <li><button type="button" data-be="maake" aria-pressed="false">en måke med snus</button></li>
+        <li><button type="button" data-be="krabbe" aria-pressed="false">en krabbe</button></li>
+        <li><button type="button" class="pause" aria-pressed="false">å ligge stille</button></li>
+      </ul>
+    </div>
+    <h1 id="tittel"><span>Blekk</span><span>søl</span></h1>
+  </section>
+
+  <section class="flash" id="flash" aria-labelledby="flash-t">
+    <div class="seksjonstopp">
+      <h2 id="flash-t">Tre ark på veggen</h2>
+      <p>Flash er tegninger som er ferdige og klare til å settes. Hver av dem kan tas i den størrelsen du vil. Trykk på et motiv for å prøve det på huden.</p>
+    </div>
+    <div class="arkvelger" role="group" aria-label="Velg ark">
+      <button type="button" data-ark="0" aria-pressed="true">Runa</button><button type="button" data-ark="1" aria-pressed="false">Iben</button><button type="button" data-ark="2" aria-pressed="false">Tormod</button>
+      <button type="button" class="bla" data-bla="1">Bla om</button>
+    </div>
+    <div class="bunke">
+      <article class="ark ark-runa" id="ark-runa" aria-label="Flash-ark fra Runa">
+        <header><h3>Runa</h3><p>Tykk strek som tåler å bli gammel.</p></header>
+        <ul>
+        <li class="f-maake"><a href="#prov" data-motiv="maake"><img src="motiv/maake.svg" width="1000" height="1000" alt="" ><span class="lapp"><b>Måke med snus</b> <span>13 cm, 3 400 kr</span></span></a></li>
+        <li class="f-bolle"><a href="#prov" data-motiv="bolle"><img src="motiv/bolle.svg" width="1000" height="1000" alt="" ><span class="lapp"><b>Kniv i kanelbolle</b> <span>12 cm, 3 200 kr</span></span></a></li>
+        <li class="f-makrell"><a href="#prov" data-motiv="makrell"><img src="motiv/makrell.svg" width="1000" height="1000" alt="" ><span class="lapp"><b>Makrell</b> <span>12 cm, 2 900 kr</span></span></a></li>
+        <li class="f-fyrstikk"><a href="#prov" data-motiv="fyrstikk"><img src="motiv/fyrstikk.svg" width="1000" height="1000" alt="" ><span class="lapp"><b>Fyrstikk</b> <span>8 cm, 1 900 kr</span></span></a></li>
+        </ul>
+      </article>
+      <article class="ark ark-iben" id="ark-iben" aria-label="Flash-ark fra Iben">
+        <header><h3>Iben</h3><p>Fin nål, tynn strek og mye tålmodighet.</p></header>
+        <ul>
+        <li class="f-moll"><a href="#prov" data-motiv="moll"><img src="motiv/moll.svg" width="1000" height="1000" alt="" loading="lazy"><span class="lapp"><b>Møll</b> <span>14 cm, 4 200 kr</span></span></a></li>
+        <li class="f-nellik"><a href="#prov" data-motiv="nellik"><img src="motiv/nellik.svg" width="1000" height="1000" alt="" loading="lazy"><span class="lapp"><b>Nellik</b> <span>11 cm, 3 100 kr</span></span></a></li>
+        <li class="f-reke"><a href="#prov" data-motiv="reke"><img src="motiv/reke.svg" width="1000" height="1000" alt="" loading="lazy"><span class="lapp"><b>Reke</b> <span>9 cm, 2 600 kr</span></span></a></li>
+        <li class="f-paraply"><a href="#prov" data-motiv="paraply"><img src="motiv/paraply.svg" width="1000" height="1000" alt="" loading="lazy"><span class="lapp"><b>Vrengt paraply</b> <span>10 cm, 2 700 kr</span></span></a></li>
+        </ul>
+      </article>
+      <article class="ark ark-tormod" id="ark-tormod" aria-label="Flash-ark fra Tormod">
+        <header><h3>Tormod</h3><p>Prikk for prikk. Han teller ikke.</p></header>
+        <ul>
+        <li class="f-hoggorm"><a href="#prov" data-motiv="hoggorm"><img src="motiv/hoggorm.svg" width="1000" height="1000" alt="" loading="lazy"><span class="lapp"><b>Hoggorm</b> <span>13 cm, 3 900 kr</span></span></a></li>
+        <li class="f-krabbe"><a href="#prov" data-motiv="krabbe"><img src="motiv/krabbe.svg" width="1000" height="1000" alt="" loading="lazy"><span class="lapp"><b>Krabbe som ser deg</b> <span>12 cm, 3 800 kr</span></span></a></li>
+        <li class="f-nokkel"><a href="#prov" data-motiv="nokkel"><img src="motiv/nokkel.svg" width="1000" height="1000" alt="" loading="lazy"><span class="lapp"><b>Båtnøkkel med kork</b> <span>10 cm, 2 800 kr</span></span></a></li>
+        <li class="f-ostehovel"><a href="#prov" data-motiv="ostehovel"><img src="motiv/ostehovel.svg" width="1000" height="1000" alt="" loading="lazy"><span class="lapp"><b>Ostehøvel</b> <span>9 cm, 2 400 kr</span></span></a></li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <section class="prov" id="prov" aria-labelledby="prov-t">
+    <div class="seksjonstopp">
+      <h2 id="prov-t">Prøv den på huden</h2>
+      <p>Dra motivet dit du vil ha det. Det følger formen på armen, akkurat som blekk gjør. Med to fingre kan du skalere og rotere.</p>
+    </div>
+    <div class="benk">
+      <canvas id="hud" tabindex="0" role="img" aria-label="Tegnet underarm med motivet på. Flytt motivet med piltastene."></canvas>
+      <button type="button" class="hank" aria-hidden="true" tabindex="-1"><svg viewBox="0 0 24 24"><path d="M5 19 19 5M19 5h-7M19 5v7M5 19h7M5 19v-7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      <noscript><p class="nojs">Prøvebenken trenger JavaScript. Ta heller med et skjermbilde, så legger vi sjablongen på når du kommer.</p></noscript>
+    </div>
+    <div class="styring">
+      <fieldset class="motivrad"><legend>Motiv</legend><div>
+        <label title="Måke med snus"><input type="radio" name="motiv" value="maake"><img src="motiv/maake.svg" width="72" height="72" alt="Måke med snus" loading="lazy"></label><label title="Kniv i kanelbolle"><input type="radio" name="motiv" value="bolle"><img src="motiv/bolle.svg" width="72" height="72" alt="Kniv i kanelbolle" loading="lazy"></label><label title="Makrell"><input type="radio" name="motiv" value="makrell" checked><img src="motiv/makrell.svg" width="72" height="72" alt="Makrell" loading="lazy"></label><label title="Fyrstikk"><input type="radio" name="motiv" value="fyrstikk"><img src="motiv/fyrstikk.svg" width="72" height="72" alt="Fyrstikk" loading="lazy"></label><label title="Møll"><input type="radio" name="motiv" value="moll"><img src="motiv/moll.svg" width="72" height="72" alt="Møll" loading="lazy"></label><label title="Nellik"><input type="radio" name="motiv" value="nellik"><img src="motiv/nellik.svg" width="72" height="72" alt="Nellik" loading="lazy"></label><label title="Reke"><input type="radio" name="motiv" value="reke"><img src="motiv/reke.svg" width="72" height="72" alt="Reke" loading="lazy"></label><label title="Vrengt paraply"><input type="radio" name="motiv" value="paraply"><img src="motiv/paraply.svg" width="72" height="72" alt="Vrengt paraply" loading="lazy"></label><label title="Hoggorm"><input type="radio" name="motiv" value="hoggorm"><img src="motiv/hoggorm.svg" width="72" height="72" alt="Hoggorm" loading="lazy"></label><label title="Krabbe som ser deg"><input type="radio" name="motiv" value="krabbe"><img src="motiv/krabbe.svg" width="72" height="72" alt="Krabbe som ser deg" loading="lazy"></label><label title="Båtnøkkel med kork"><input type="radio" name="motiv" value="nokkel"><img src="motiv/nokkel.svg" width="72" height="72" alt="Båtnøkkel med kork" loading="lazy"></label><label title="Ostehøvel"><input type="radio" name="motiv" value="ostehovel"><img src="motiv/ostehovel.svg" width="72" height="72" alt="Ostehøvel" loading="lazy"></label>
+      </div></fieldset>
+      <div class="rad">
+        <fieldset class="del"><legend>Hvor</legend><label><input type="radio" name="del" value="arm" checked><span>Underarm</span></label><label><input type="radio" name="del" value="legg"><span>Legg</span></label></fieldset>
+        <fieldset class="toner"><legend>Din hudtone</legend><label><input type="radio" name="tone" value="#F6D8C6" aria-label="Veldig lys"><span style="--t:#F6D8C6"></span></label><label><input type="radio" name="tone" value="#E9BD9F" aria-label="Lys" checked><span style="--t:#E9BD9F"></span></label><label><input type="radio" name="tone" value="#D19C74" aria-label="Gyllen"><span style="--t:#D19C74"></span></label><label><input type="radio" name="tone" value="#AD7449" aria-label="Brun"><span style="--t:#AD7449"></span></label><label><input type="radio" name="tone" value="#7F4E32" aria-label="Mørk brun"><span style="--t:#7F4E32"></span></label><label><input type="radio" name="tone" value="#68402E" aria-label="Veldig mørk"><span style="--t:#68402E"></span></label></fieldset>
+      </div>
+      <div class="rad skyvere">
+        <label>Størrelse <output id="ut-cm">12 cm</output><input type="range" id="cm" min="5" max="18" step="0.5" value="12"></label>
+        <label>Vinkel <output id="ut-vri">0°</output><input type="range" id="vri" min="-180" max="180" step="1" value="0"></label>
+        <label>Alder <output id="ut-alder">helt ny</output><input type="range" id="alder" min="0" max="20" step="1" value="0"></label>
+      </div>
+      <div class="oppsum"><p aria-live="polite"><b id="valgt">Makrell</b><span id="valgt-info">av Runa, 12 cm på underarmen</span></p><p class="pris" id="valgt-pris">2 900 kr</p><a class="knapp mork" href="#time">Ta den med til timen</a></div>
+    </div>
+  </section>
+
+  <section class="folk" id="folk" aria-labelledby="folk-t">
+    <h2 id="folk-t">Tre hender, tre streker</h2>
+    <article class="runa"><h3>Runa</h3><div><p>Tegner som om alt skal ses fra andre siden av gata. Svarte flater, tykk kontur, ingen nøling. Startet Blekksøl i 2016 i et rom som var malerlager.</p><dl><div><dt>Setter</dt><dd>dyr, mat, våpen</dd></div><div><dt>Nåler</dt><dd>14 liner, 23 magnum</dd></div><div><dt>Jobber</dt><dd>tirsdag til torsdag</dd></div></dl></div></article>
+    <article class="iben"><h3>Iben</h3><div><p>Utdannet botaniker, og det merkes. Hun trekker en vingeåre i ett pust og sier fra før hun puster ut. Best på ting som vokser, kryper eller svømmer.</p><dl><div><dt>Setter</dt><dd>planter, insekter, skalldyr</dd></div><div><dt>Nåler</dt><dd>3 liner, 5 liner</dd></div><div><dt>Jobber</dt><dd>onsdag til fredag</dd></div></dl></div></article>
+    <article class="tormod"><h3>Tormod</h3><div><p>Skygger bare med prikker. Det tar lengre tid, gjør litt mindre vondt og holder seg pent i årevis. Snakker lite, hører på fotball på radio.</p><dl><div><dt>Setter</dt><dd>mønster, metall, slanger</dd></div><div><dt>Nåler</dt><dd>1 liner, håndstukket</dd></div><div><dt>Jobber</dt><dd>torsdag til lørdag</dd></div></dl></div></article>
+  </section>
+
+  <section class="priser" id="priser" aria-labelledby="priser-t">
+    <div>
+      <h2 id="priser-t">Hva det koster</h2>
+      <p>Du får prisen før vi begynner, og den endrer seg ikke underveis. Tar det lengre tid enn vi trodde, er det vår feil.</p>
+    </div>
+    <table>
+      <caption class="vh">Priser</caption>
+      <tbody>
+        <tr><th scope="row">Minstepris<small>nålene og en time på benken koster det samme uansett</small></th><td>1&nbsp;400 kr</td></tr>
+        <tr><th scope="row">Flash fra arkene<small>etter motiv og størrelse</small></th><td>fra 1&nbsp;900 kr</td></tr>
+        <tr><th scope="row">Egen tegning<small>vi tegner, du får se den to dager før</small></th><td>fra 3&nbsp;800 kr</td></tr>
+        <tr><th scope="row">Halv dag<small>tre timer med pause</small></th><td>5&nbsp;600 kr</td></tr>
+        <tr><th scope="row">Hel dag<small>seks timer, og vi spanderer lunsj</small></th><td>9&nbsp;800 kr</td></tr>
+        <tr><th scope="row">Oppfrisking<small>innen tre måneder, hvis en strek har sluppet</small></th><td>0 kr</td></tr>
+      </tbody>
+    </table>
+    <aside class="depositum"><p class="stor">500 kr</p><div><h3>Depositum</h3><p>Betales når du velger time, og trekkes fra prisen. Flytter du timen senest 48 timer før, følger pengene med. Kommer du ikke, går de til den som satt og ventet på deg.</p></div></aside>
+  </section>
+
+  <section class="gang" aria-labelledby="gang-t">
+    <h2 id="gang-t">Slik foregår det</h2>
+    <ol>
+      <li><h3>Du velger motiv og time</h3><p>Fra arket, eller med en egen idé. Er du usikker, skriv det. Vi er vant til usikre folk.</p></li>
+      <li><h3>Spis, og kom uthvilt</h3><p>Ordentlig frokost, ingen alkohol dagen før. Ta på noe som kan brettes opp.</p></li>
+      <li><h3>Vi legger sjablongen</h3><p>Du ser motivet på huden før vi starter. Vi flytter det så mange ganger du vil. Rekorden er elleve.</p></li>
+      <li><h3>Så begynner lyden</h3><p>Streken først, skyggen etterpå. Du kan be om pause når som helst uten å forklare deg.</p></li>
+      <li><h3>Folie, vann og hjem</h3><p>Vi pakker det inn, gir deg stellarket på papir og tar et bilde hvis du vil.</p></li>
+    </ol>
+  </section>
+
+  <section class="stell" id="stell" aria-labelledby="stell-t">
+    <div class="seksjonstopp">
+      <h2 id="stell-t">Stell etterpå</h2>
+      <p>En ny tatovering er et sår med gode intensjoner. Slik ser den ut mens den gror, og dette gjør du.</p>
+    </div>
+    <ol class="dager">
+      <li class="d0"><div class="flekk"><img src="motiv/fyrstikk.svg" width="300" height="300" alt="" loading="lazy"></div><h3>Samme kveld</h3><p>Folien av etter fire timer. Vask med hendene, lunkent vann og mild såpe uten parfyme. Klapp tørt med kjøkkenpapir.</p></li>
+      <li class="d1"><div class="flekk"><img src="motiv/fyrstikk.svg" width="300" height="300" alt="" loading="lazy"></div><h3>Dag 1 til 3</h3><p>Vask morgen og kveld. Et tynt lag salve, så tynt at det nesten ikke skinner. Rent sengetøy.</p></li>
+      <li class="d2"><div class="flekk"><img src="motiv/fyrstikk.svg" width="300" height="300" alt="" loading="lazy"></div><h3>Dag 4 til 14</h3><p>Den flasser og klør. Ikke klø. Ikke bad, badstue eller sol. Dusj er fint.</p></li>
+      <li class="d3"><div class="flekk"><img src="motiv/fyrstikk.svg" width="300" height="300" alt="" loading="lazy"></div><h3>Uke 4</h3><p>Huden har roet seg. Send oss gjerne et bilde. Har en strek sluppet, tar vi den gratis.</p></li>
+      <li class="d4"><div class="flekk"><img src="motiv/fyrstikk.svg" width="300" height="300" alt="" loading="lazy"></div><h3>År 10</h3><p>Litt bredere, litt grønnere. Slik blir alt svart blekk. Solkrem med faktor 50 bremser det.</p></li>
+    </ol>
+    <p class="lege">Blir huden varm, hoven eller gul, eller får du feber: ring legen først og oss etterpå.</p>
+  </section>
+
+  <section class="atten" aria-labelledby="atten-t">
+    <p class="tall" aria-hidden="true">18</p>
+    <div><h2 id="atten-t">Du må ha fylt 18</h2><p>Det gjelder også når mamma er med og synes det er greit. Ta med gyldig legitimasjon, vi spør alle, også han på 61.</p><p>Vi tatoverer ikke gravide, ammende eller folk som har drukket. Går du på blodfortynnende eller har en hudsykdom, snakk med legen før du velger time.</p></div>
+  </section>
+
+  <section class="bestill" id="time" aria-labelledby="time-t">
+    <div class="skjemaboks">
+      <h2 id="time-t">Velg time</h2>
+      <noscript><p>Skjemaet trenger JavaScript. Skriv til blekksol@eksempel.no, så finner vi en time.</p></noscript>
+      <form id="skjema" novalidate>
+        <div class="medbrakt">
+          <canvas id="snap" width="520" height="300" role="img" aria-label="Motivet slik du plasserte det"></canvas>
+          <div><p><b id="t-navn">Makrell</b><span id="t-info">12 cm på underarmen</span></p><p id="t-pris" class="pris">2 900 kr</p><a href="#prov">Endre motivet</a></div>
+        </div>
+        <fieldset class="dagvalg"><legend>Dager <span class="hos">Runa</span> har ledig</legend><div id="dager"></div></fieldset>
+        <fieldset class="tidvalg"><legend>Klokka</legend><div id="tider"></div></fieldset>
+        <div class="felt"><label for="navn">Navn</label><input id="navn" name="navn" autocomplete="name" required><p class="feil" id="navn-f"></p></div>
+        <div class="felt"><label for="epost">E-post</label><input id="epost" name="epost" type="email" autocomplete="email" required><p class="feil" id="epost-f"></p></div>
+        <div class="felt"><label for="fodt">Fødselsdato</label><input id="fodt" name="fodt" type="date" autocomplete="bday" required><p class="feil" id="fodt-f"></p></div>
+        <div class="felt bred"><label for="beskjed">Beskjed til <span class="hos">Runa</span> <small>valgfritt</small></label><textarea id="beskjed" name="beskjed" rows="3"></textarea></div>
+        <button class="knapp mork" type="submit">Betal depositum, 500 kr</button>
+        <p class="feil samlet" role="alert" id="samlet"></p>
+      </form>
+      <div id="kvittering" class="kvittering" tabindex="-1" hidden></div>
+    </div>
+  </section>
+</main>
+
+<footer class="bunn">
+  <div>
+    <p class="bunnmerke">Blekksøl</p>
+    <p>Inn i bakgården, opp trappa med det grønne rekkverket. Ring på, vi hører ikke banking når maskinene går.</p>
+  </div>
+  <dl>
+    <div><dt>Tirsdag til fredag</dt><dd>11 til 19</dd></div>
+    <div><dt>Lørdag</dt><dd>11 til 17</dd></div>
+    <div><dt>Søndag og mandag</dt><dd>stengt, vi gror</dd></div>
+  </dl>
+  <p>blekksol@eksempel.no<br>00 00 00 00<br>Ingen drop-in, unntatt første lørdag i måneden.</p>
+</footer>
+<aside class="bv-end" aria-label="Om konseptet"><p><b>Vil du ha noe sånt til din bedrift?</b>Blekksøl finnes ikke, men siden gjør det. Vi lager gjerne en som passer deg.</p><div><a href="/#kontakt">Start et prosjekt</a><a href="/eksempler/bilagsro/">Neste: Bilagsro</a></div></aside>
+</body>
+</html>

@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="nb">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Styrtregn · konsept av Bergverket</title>
+<meta name="description" content="Styrtregn lager regnjakker på Vestlandet. Skru opp været, se jakka ta imot, finn størrelsen din og bestill. Oppdiktet bedrift.">
+<meta name="robots" content="noindex, follow">
+<meta name="theme-color" content="#F4512C">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/league-gothic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/eksempler/lib/konsept.css">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js')</script>
+<script type="module" src="main.js" onerror="document.documentElement.classList.remove('js')"></script>
+</head>
+<body>
+<a class="hopp" href="#innhold">Hopp til innholdet</a>
+<div class="bv-bar"><p><b>Konsept av Bergverket.</b> Styrtregn er en oppdiktet bedrift.</p><a href="/eksempler/">Alle eksempler</a></div>
+
+<header class="topp">
+  <a class="logo" href="#hjem" aria-label="Styrtregn, til toppen"><svg viewBox="0 0 40 26" aria-hidden="true"><path d="M9 4 5 17M21 9l-4 13M33 4l-4 13"/></svg>Styrtregn</a>
+  <nav aria-label="Hovedmeny" id="nav">
+    <a href="#jakkene">Jakkene</a>
+    <a href="#soyle">Vannsøyle</a>
+    <a href="#storrelse">Størrelse</a>
+    <a href="#lapp">Reparasjon</a>
+    <a href="#butikk">Butikken</a>
+  </nav>
+  <button class="kurvknapp" type="button" id="aapnekurv">Kurv <span id="antall" aria-label="0 varer">0</span></button>
+  <button class="menyknapp" type="button" aria-expanded="false" aria-controls="nav">Meny</button>
+</header>
+
+<canvas id="vaer" aria-hidden="true"></canvas>
+<svg id="visker" viewBox="0 0 40 1000" aria-hidden="true"><path d="M17 1000 18 420h4l1 580z"/><rect x="13" y="0" width="7" height="880" rx="3"/><rect class="gummi" x="20" y="0" width="4" height="880" rx="2"/></svg>
+
+<main id="innhold">
+<section class="hero" id="hjem" aria-labelledby="tittel">
+  <div class="fallbilde" aria-hidden="true"><b>Styrt&shy;regn</b><img src="img/skur.webp" alt="" width="520" height="640"></div>
+  <h1 id="tittel" class="vh">Styrtregn, regnjakker fra Vestlandet</h1>
+  <div class="hero-v">
+    <p class="ingress">Regnjakker fra Vestlandet. Vi manglet aldri testforhold.</p>
+    <div class="knapper"><button class="knapp" type="button" id="herokjop">Kjøp <span id="heronavn">Skur</span><span class="hp">, <span id="heropris">2 690 kr</span></span></button><a class="lenke" href="#jakkene">Se alle tre</a></div>
+    <fieldset class="farger"><legend>Farge: <b class="fargenavn">Rim</b></legend><div class="prover" data-farger></div></fieldset>
+  </div>
+  <div class="spake" id="spake">
+    <div class="skive" id="skive">
+      <svg viewBox="0 0 360 214" aria-hidden="true">
+        <path class="spor" d="M40 190a140 140 0 0 1 280 0"/>
+        <path class="fylt" id="v-fylt" d="M40 190a140 140 0 0 1 280 0" pathLength="100" stroke-dasharray="25 200"/>
+        <g class="streker" id="v-streker"></g>
+        <g id="v-arm"><path class="stang" d="M174 196 176 84h8l2 112z"/><circle class="kule" cx="180" cy="62" r="29"/><path class="glans" d="M163 53a21 21 0 0 1 17-13"/></g>
+        <path class="fot" d="M136 214a44 44 0 0 1 88 0z"/>
+      </svg>
+      <input type="range" id="vaerspake" min="0" max="100" value="28" step="1" aria-label="Vær, fra yr til storm">
+    </div>
+    <div class="avles" aria-live="polite"><b id="v-navn">Regn</b><span id="v-tall">8 m/s, 3 mm i timen</span></div>
+    <div class="smaaknapper"><button type="button" id="viskknapp">Vindusvisker</button><button type="button" id="lydknapp" aria-pressed="false">Lyd av</button><button type="button" id="stansknapp" aria-pressed="false">Stans været</button></div>
+  </div>
+</section>
+
+<section class="jakkene" id="jakkene" aria-labelledby="h-jakker">
+  <div class="ramme">
+    <div class="hode"><h2 id="h-jakker">Tre jakker. Det holder.</h2>
+      <p>Én for når det nesten ikke regner, én for når det regner, og én for når de avlyser ferga. Alle sys i samme rom, av de samme fire folkene.</p>
+      <fieldset class="farger"><legend>Farge: <b class="fargenavn">Rim</b></legend><div class="prover" data-farger></div></fieldset></div>
+  </div>
+  <div class="knaggrekke" id="rekke">
+    <article class="vare yr" data-vare="yr">
+      <div class="heng"><img src="img/yr.webp" alt="Yr: kort anorakk med lomme på magen og halv glidelås" width="520" height="640" loading="lazy"></div>
+      <h3>Yr</h3><p class="pris">1 890 kr</p>
+      <p>Anorakk til å dra over hodet. Den er lett, pakker seg i sin egen lomme og passer til de dagene folk sier at det «bare er litt fuktig».</p>
+      <dl><div><dt>Vannsøyle</dt><dd>8 000 mm</dd></div><div><dt>Vekt i str. M</dt><dd>410 g</dd></div><div><dt>Lengde</dt><dd>68 cm</dd></div></dl>
+      <form class="velg"></form>
+    </article>
+    <article class="vare skur" data-vare="skur">
+      <div class="heng"><img src="img/skur.webp" alt="Skur: hoftelang jakke med glidelås, to klafflommer og snor i hetta" width="520" height="640" loading="lazy"></div>
+      <h3>Skur</h3><p class="pris">2 690 kr</p>
+      <p>Den du ender med å bruke fra september til juni. Glidelåsen går helt opp til haka, og snoren i livet holder vinden ute av ryggen.</p>
+      <dl><div><dt>Vannsøyle</dt><dd>15 000 mm</dd></div><div><dt>Vekt i str. M</dt><dd>720 g</dd></div><div><dt>Lengde</dt><dd>84 cm</dd></div></dl>
+      <form class="velg"></form>
+    </article>
+    <article class="vare styrt" data-vare="styrt">
+      <div class="heng"><img src="img/styrt.webp" alt="Styrt: lang frakk med trykknapper, klaff over glidelåsen og store lommer" width="520" height="640" loading="lazy"></div>
+      <h3>Styrt</h3><p class="pris">3 490 kr</p>
+      <p>Frakk ned til knærne. Klaff med ni trykknapper over glidelåsen, for den ene gangen glidelåsen ryker på hurtigbåtkaien. Buksene dine får det bedre.</p>
+      <dl><div><dt>Vannsøyle</dt><dd>20 000 mm</dd></div><div><dt>Vekt i str. M</dt><dd>1 080 g</dd></div><div><dt>Lengde</dt><dd>116 cm</dd></div></dl>
+      <form class="velg"></form>
+    </article>
+  </div>
+  <div class="ramme tilbehor">
+    <h3>Småting</h3>
+    <ul>
+      <li data-ting="sydvest"><div class="tb"><img src="img/sydvest.webp" alt="Sydvest med bred bakbrem" width="360" height="280" loading="lazy"></div><div><h4>Sydvest</h4><p>Lang bakbrem, så det renner utenfor nakken. Hakestropp følger med.</p><p class="pris">549 kr</p></div><button class="knapp liten" type="button">Legg i kurven</button></li>
+      <li data-ting="trekk"><div class="tb"><img src="img/trekk.webp" alt="Regntrekk til sekk" width="360" height="280" loading="lazy"></div><div><h4>Sekketrekk</h4><p>Strikk rundt kanten og stropp under. Passer sekker på 15 til 30 liter.</p><p class="pris">449 kr</p></div><button class="knapp liten" type="button">Legg i kurven</button></li>
+      <li data-ting="lapper"><div class="tb"><svg viewBox="0 0 180 140" role="img" aria-label="Fire reparasjonslapper og en tube lim"><g class="lp"><rect x="22" y="28" width="62" height="44" rx="9" transform="rotate(-9 53 50)"/><circle cx="116" cy="46" r="24"/><rect x="48" y="80" width="40" height="40" rx="8" transform="rotate(12 68 100)"/></g><g class="tube" transform="rotate(16 128 100)"><path d="M100 88h48l8 6v12l-8 6h-48z"/><path d="M92 84h8v32h-8z"/><path d="M156 96h9v8h-9z"/></g></svg></div><div><h4>Lappesaker</h4><p>Tolv lapper i jakkefargen din og en tube lim. Tørker på ti minutter, innendørs.</p><p class="pris">149 kr</p></div><button class="knapp liten" type="button">Legg i kurven</button></li>
+      <li class="paraply"><div class="tb"><svg viewBox="0 0 180 140" role="img" aria-label="Paraply som har vrengt seg"><path d="M90 74V126a9 9 0 0 1-18 0"/><path d="M90 74 34 30M90 74 62 18M90 74 116 16M90 74 148 34"/><path class="duk" d="M34 30Q42 44 62 18 82 40 116 16 122 42 148 34 122 60 90 74 58 62 34 30z"/></svg></div><div><h4>Paraply</h4><p>Selger vi ikke. Du vet hvorfor.</p></div></li>
+    </ul>
+  </div>
+</section>
+
+<section class="soyle" id="soyle" aria-labelledby="h-soyle">
+  <div class="ramme to">
+    <div class="tekst">
+      <h2 id="h-soyle">Hvor mye vann tåler den?</h2>
+      <p>Vannsøyle er enklere enn det høres ut. Du legger stoffet flatt, setter et rør oppå og fyller på med vann. Høyden på vannet når det første dryppet kommer gjennom, er tallet på lappen.</p>
+      <label for="meter">Fyll på vann: <b id="m-tall">10 000 mm</b></label>
+      <input type="range" id="meter" min="0.5" max="24" step="0.5" value="10">
+      <p class="som" id="m-som" aria-live="polite"></p>
+      <ul class="prove" id="prove"></ul>
+      <p class="fot">Regn i seg selv trykker nesten ikke. Det er sekkereimer, sykkelseter og våte benker som presser vannet gjennom.</p>
+    </div>
+    <div class="ror"><canvas id="rorlerret" role="img" aria-label="Et rør med vann oppå tre stoffprøver, ved siden av et menneske og et hus i samme målestokk"></canvas></div>
+  </div>
+</section>
+
+<section class="storrelse" id="storrelse" aria-labelledby="h-str">
+  <div class="ramme to">
+    <div>
+      <h2 id="h-str">Hvilken størrelse?</h2>
+      <form id="strskjema">
+        <label for="hoyde">Høyde <output id="o-hoyde">176 cm</output></label><input type="range" id="hoyde" min="148" max="204" value="176">
+        <label for="bryst">Rundt brystet <output id="o-bryst">98 cm</output></label><input type="range" id="bryst" min="74" max="136" value="98">
+        <fieldset><legend>Hva har du under?</legend><div class="valg"><label><input type="radio" name="under" value="0"><span>T-skjorte</span></label><label><input type="radio" name="under" value="4" checked><span>Ullgenser</span></label><label><input type="radio" name="under" value="10"><span>Boblejakke</span></label></div></fieldset>
+        <fieldset><legend>Hvordan vil du ha den?</legend><div class="valg"><label><input type="radio" name="passform" value="0" checked><span>Vanlig</span></label><label><input type="radio" name="passform" value="7"><span>Romslig</span></label></div></fieldset>
+        <fieldset><legend>Hvilken jakke?</legend><div class="valg"><label><input type="radio" name="jakke" value="yr"><span>Yr</span></label><label><input type="radio" name="jakke" value="skur" checked><span>Skur</span></label><label><input type="radio" name="jakke" value="styrt"><span>Styrt</span></label></div></fieldset>
+      </form>
+    </div>
+    <div class="svar">
+      <output class="bokstav" id="s-str" for="hoyde bryst">M</output>
+      <div aria-live="polite"><p id="s-hvorfor"></p><p class="maal" id="s-maal"></p></div>
+      <button class="knapp" type="button" id="s-kjop">Legg Skur i M i kurven</button>
+      <details><summary>Vis hele måltabellen</summary><div class="tabell"><table><thead><tr><th scope="col">Str.</th><th scope="col">Bryst</th><th scope="col">Høyde</th><th scope="col">Erme</th></tr></thead><tbody id="s-tabell"></tbody></table></div><p>Bryst og høyde er mål på kroppen, i cm. Erme er målt på jakka fra nakken til mansjetten.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="lapp" id="lapp" aria-labelledby="h-lapp">
+  <div class="ramme to">
+    <div class="tekst">
+      <h2 id="h-lapp">Hull? Send den hjem.</h2>
+      <p>Vi reparerer alle jakker vi har laget, uansett alder. Trykk på jakka der det er noe galt, så ser du prisen med én gang. Sømmer som sprekker de første fem årene er vår feil og koster ingenting.</p>
+      <form id="lappskjema" novalidate>
+        <fieldset><legend>Hva er galt?</legend><div class="valg" id="l-type"><label><input type="radio" name="skade" value="rift" checked><span>Rift, 190 kr</span></label><label><input type="radio" name="skade" value="las"><span>Glidelås, 450 kr</span></label><label><input type="radio" name="skade" value="som"><span>Søm, 0 kr</span></label><label><input type="radio" name="skade" value="knapp"><span>Trykknapp, 60 kr</span></label></div></fieldset>
+        <div class="rad"><div><label for="l-sted">Eller velg sted</label><select id="l-sted"><option value="122,90">Hetta</option><option value="122,175">Brystet</option><option value="66,215">Høyre erme</option><option value="236,215">Venstre erme</option><option value="112,300">Høyre lomme</option><option value="190,300">Venstre lomme</option><option value="151,350">Kanten nede</option></select></div><button class="knapp liten omriss" type="button" id="l-legg">Sett på merke</button></div>
+        <ul id="l-liste" class="skader"></ul>
+        <p class="sum"><span>Reparasjon og frakt hjem</span><b id="l-sum">0 kr</b></p>
+        <label for="l-epost">E-post, så sier vi fra når vi ser den</label><input id="l-epost" type="email" autocomplete="email" placeholder="navn@eksempel.no" aria-describedby="l-feil"><p class="feil" id="l-feil" role="alert"></p>
+        <button class="knapp" type="submit">Meld inn jakka</button>
+      </form>
+      <div id="l-kvitt" class="kvitt" tabindex="-1" hidden></div>
+    </div>
+    <div class="flat"><svg viewBox="0 0 302 400" id="flatjakke" role="img" aria-label="Tegning av jakka. Trykk der skaden er.">
+      <path class="stoff" d="M108 118C96 60 118 20 151 20s55 40 43 98c22 4 40 14 48 34l34 118c3 10-2 16-10 18l-26 5c-6 1-9-2-11-8l-19-66 6 146c0 8-3 11-10 11H96c-7 0-10-3-10-11l6-146-19 66c-2 6-5 9-11 8l-26-5c-8-2-13-8-10-18l34-118c8-20 26-30 48-34z"/>
+      <path class="hull" d="M124 78c0-28 10-42 27-42s27 14 27 42c0 18-10 32-27 32s-27-14-27-32z"/>
+      <path class="str" d="M108 118c20 10 66 10 86 0M92 178l-6-30M210 178l6-30M90 150c30 12 92 12 122 0M151 110v266M144 118v258M158 118v258M28 272l36 11M274 272l-36 11M86 366h130M131 24l-6 30M171 24l6 30"/>
+      <path class="str" d="M100 286h38v54h-38zM164 286h38v54h-38zM97 278h44v20H97zM161 278h44v20h-44zM137 112v34M165 112v40"/>
+      <g id="l-merker"></g></svg></div>
+  </div>
+</section>
+
+<section class="butikk" id="butikk" aria-labelledby="h-but">
+  <div class="ramme to">
+    <div><h2 id="h-but">Prøv den i dusjen</h2>
+      <p>Prøverommet vårt er en dusj. Du tar på deg jakka, vi skrur på vannet, og etter fem minutter vet du det du trenger å vite. Håndkle får du låne. Ta med ekstra sokker for sikkerhets skyld.</p>
+      <p>Butikken ligger i det gamle naustet innerst på kaien, samme sted som systua. Du hører symaskinene før du ser døra.</p></div>
+    <div><table class="tider"><caption>Åpningstider</caption><tbody><tr><th scope="row">Mandag til onsdag</th><td>10 til 17</td></tr><tr><th scope="row">Torsdag</th><td>10 til 19</td></tr><tr><th scope="row">Fredag</th><td>10 til 17</td></tr><tr><th scope="row">Lørdag</th><td>11 til 15</td></tr><tr><th scope="row">Søndag</th><td>Stengt. Vi er ute.</td></tr></tbody></table>
+      <p class="kontakt">Telefon 00 00 00 00<br>hei@styrtregn.eksempel.no</p>
+      <p class="smaatt">Fri frakt over 1 500 kr. 60 dagers åpent kjøp, også om du har brukt den i regn. Særlig om du har brukt den i regn.</p></div>
+  </div>
+</section>
+</main>
+
+<dialog id="kurv" aria-labelledby="k-tittel"><div class="k-topp"><h2 id="k-tittel" tabindex="-1">Kurven</h2><button type="button" class="lukk" aria-label="Lukk">Lukk</button></div><div id="k-innhold"></div></dialog>
+<p class="vh" aria-live="polite" id="si"></p>
+
+<aside class="bv-end" aria-label="Om konseptet"><p><b>Vil du ha noe sånt til din bedrift?</b>Styrtregn finnes ikke, men siden gjør det. Vi lager gjerne en som passer deg.</p><div><a href="/#kontakt">Start et prosjekt</a><a href="/eksempler/pannelugg/">Neste: Pannelugg</a></div></aside>
+</body>
+</html>

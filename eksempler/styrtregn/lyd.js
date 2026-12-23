@@ -1,0 +1,16 @@
+// Regnlyd laget på stedet: filtrert støy, tikkende dråper på hetta, vindkast og dempet torden.
+export class Lyd {
+  bytt(v) { if (!this.c) this.start(); this.paa = !this.paa; this.c.resume(); this.m.gain.setTargetAtTime(this.paa ? .55 : 0, this.c.currentTime, .25); this.sett(v); return this.paa; }
+  start() {
+    const c = this.c = new (window.AudioContext || window.webkitAudioContext)(), m = this.m = c.createGain(); m.gain.value = 0; const k = c.createDynamicsCompressor(); m.connect(k); k.connect(c.destination);
+    const n = c.sampleRate * 4, b = this.b = c.createBuffer(1, n, c.sampleRate), d = b.getChannelData(0); for (let i = 0; i < n; i++) d[i] = Math.random() * 2 - 1;
+    const kanal = (type, f, q) => { const s = c.createBufferSource(); s.buffer = b; s.loop = true; const fl = c.createBiquadFilter(); fl.type = type; fl.frequency.value = f; fl.Q.value = q; const g = c.createGain(); g.gain.value = 0; s.connect(fl); fl.connect(g); g.connect(m); s.start(0, Math.random() * 3); return { fl, g }; };
+    this.sus = kanal('highpass', 2600, .3); this.dur = kanal('lowpass', 520, .4); this.vind = kanal('bandpass', 320, 1.6);
+    setInterval(() => { if (!this.paa || document.hidden) return; const n = Math.round(1 + this.v * 9); for (let i = 0; i < n; i++) if (Math.random() < .3 + this.v * .5) this.drapp(Math.random() * .12); const t = c.currentTime; this.vind.fl.frequency.setTargetAtTime(220 + 380 * this.v * (.4 + Math.random()), t, .8); this.vind.g.gain.setTargetAtTime(this.v * this.v * (.25 + .5 * Math.random()), t, .7); }, 120);
+    document.addEventListener('visibilitychange', () => document.hidden ? c.suspend() : this.paa && c.resume());
+  }
+  drapp(t) { const c = this.c, o = c.createOscillator(), g = c.createGain(), s = c.currentTime + t, f = 700 + Math.random() * 1900; o.frequency.setValueAtTime(f, s); o.frequency.exponentialRampToValueAtTime(f * .55, s + .03); g.gain.setValueAtTime(0, s); g.gain.linearRampToValueAtTime(.02 + .05 * Math.random(), s + .002); g.gain.exponentialRampToValueAtTime(.0004, s + .04 + Math.random() * .03); o.connect(g); g.connect(this.m); o.start(s); o.stop(s + .09); }
+  sett(v) { this.v = v; if (!this.c) return; const t = this.c.currentTime; this.sus.g.gain.setTargetAtTime(.02 + .16 * v, t, .4); this.dur.g.gain.setTargetAtTime(.05 + .42 * v * v, t, .4); }
+  torden() { if (!this.paa) return; const c = this.c, s = c.createBufferSource(), f = c.createBiquadFilter(), g = c.createGain(), t = c.currentTime + 1.4; s.buffer = this.b; s.playbackRate.value = .5; f.type = 'lowpass'; f.frequency.setValueAtTime(160, t); f.frequency.linearRampToValueAtTime(50, t + 4); g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(.9, t + .5); g.gain.exponentialRampToValueAtTime(.001, t + 5); s.connect(f); f.connect(g); g.connect(this.m); s.start(t); s.stop(t + 5.2); }
+  visk() { if (!this.paa) return; const c = this.c, s = c.createBufferSource(), f = c.createBiquadFilter(), g = c.createGain(), t = c.currentTime; s.buffer = this.b; f.type = 'bandpass'; f.frequency.setValueAtTime(500, t); f.frequency.linearRampToValueAtTime(1300, t + .8); f.Q.value = 5; g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(.35, t + .3); g.gain.linearRampToValueAtTime(0, t + .95); s.connect(f); f.connect(g); g.connect(this.m); s.start(t); s.stop(t + 1); }
+}

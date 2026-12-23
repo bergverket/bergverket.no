@@ -18,3 +18,4 @@
 - Bedriftene er oppdiktede. Baren øverst og feltet nederst som sier det, skal stå. Sidene er `noindex` og skal ikke i sitemap.
 - Film og bilder til listen ligger i `assets/eksempler/`. Åpne en konseptside med `?demo` og kall `window.__demo(t)` (t fra 0 til 6) for å filme på nytt.
 - Biblioteker ligger i `eksempler/lib/` (GSAP og three.js), ikke fra CDN.
+- Ny konseptside: legg mappa i `eksempler/`, legg den til i `EKSEMPLER` med grupper (`gass`, `rolig`, `butikk`, `booking`, `tjeneste`), og kjør `lag_sider.py`. Den oppdaterer `/eksempler/`, forsiden, tjenestesidene og «Neste: …» nederst på hver side. Tallet «12» i menyen og «tolv» i teksten på forsiden og i `llms.txt` endres for hånd.

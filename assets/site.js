@@ -70,6 +70,19 @@
     filmer.forEach(function (v) { filmIo.observe(v); });
   }
 
+  // Knappene på /eksempler/. Den første og sjette vises stort, men bare når alle er med.
+  var valg = doc.querySelector('.ex-valg'), alle = [].slice.call(doc.querySelectorAll('.exs--alle .ex'));
+  if (valg && alle.length) {
+    var visGruppe = function (g) {
+      var synlige = alle.filter(function (li) { var med = !g || li.dataset.g.split(' ').indexOf(g) > -1; li.hidden = !med; return med; });
+      alle.forEach(function (li) { li.classList.remove('stor'); });
+      synlige.forEach(function (li, i) { li.classList.toggle('stor', i === 0 ? synlige.length % 2 === 1 || !g : !g && i === 5); });
+      [].forEach.call(valg.querySelectorAll('button'), function (b) { b.setAttribute('aria-pressed', String(b.dataset.vis === g)); });
+    };
+    valg.hidden = false; visGruppe('');
+    valg.addEventListener('click', function (e) { var b = e.target.closest('button'); if (b) visGruppe(b.dataset.vis); });
+  }
+
   // Kopier e-post
   var copyBtn = doc.getElementById('copyBtn'), msg = doc.getElementById('copyMsg'), mail = doc.getElementById('mail');
   if (copyBtn) copyBtn.addEventListener('click', function () {

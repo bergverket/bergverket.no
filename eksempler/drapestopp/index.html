@@ -1,0 +1,300 @@
+<!doctype html>
+<html lang="nb">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Dråpestopp · konsept av Bergverket</title>
+<meta name="description" content="Dråpestopp er fire rørleggere og to biler i Drammen. Se hva du gjør hvis det lekker nå, hvor stoppekrana er og hva det koster. Oppdiktet bedrift.">
+<meta name="robots" content="noindex, follow">
+<meta name="theme-color" content="#00693a">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/national-park.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/eksempler/lib/konsept.css">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js')</script>
+<script type="module" src="main.js" onerror="document.documentElement.classList.remove('js')"></script>
+</head>
+<body>
+<a class="hopp" href="#innhold">Hopp til innholdet</a>
+<div class="bv-bar"><p><b>Konsept av Bergverket.</b> Dråpestopp er en oppdiktet bedrift.</p><a href="/eksempler/">Alle eksempler</a></div>
+
+<header class="topp">
+  <a class="logo" href="#hjem" aria-label="Dråpestopp, til toppen">Dr<span class="aa">a</span>pestopp</a>
+  <nav aria-label="Hovedmeny">
+    <a href="#lekker">Lekkasje</a>
+    <a href="#pris">Priser</a>
+    <a href="#bad">Bad</a>
+    <a href="#folk">Folka</a>
+    <a href="#skriv">Skriv til oss</a>
+  </nav>
+  <a class="ring" href="#ring" data-ring><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 2.5 9.500 3l1.200 5-2.300 1.900a13 13 0 0 0 5.700 5.700L16 13.300l5 1.200.5 3.5c0 2-1.5 3.5-3.5 3.5C9.500 21.500 2.5 14.500 2.5 6 2.5 4 4 2.5 6 2.5z"/></svg><span class="vh">Ring </span>00 00 00 00</a>
+</header>
+
+<main id="innhold">
+
+<section class="hero" id="hjem" aria-labelledby="tittel">
+  <div class="kran" id="kran">
+    <svg viewBox="0 0 620 640" aria-hidden="true">
+      <path class="ror" d="M-3000 105H420A90 90 0 0 1 510 195V240"/>
+      <g class="hvit">
+        <rect x="396" y="46" width="30" height="118" rx="6"/>
+        <rect x="446" y="226" width="128" height="34" rx="6"/>
+        <rect x="-560" y="46" width="30" height="118" rx="6"/>
+        <path class="spalte" d="M158 32H342V178H158Z"/>
+        <rect x="170" y="38" width="160" height="134" rx="14"/>
+      </g>
+      <path class="pil" d="M112 208A170 170 0 0 0 190 268M190 268l-26 2M190 268l-13-23"/>
+      <g class="hendel"><path class="kant" d="M250 105H66"/><circle class="kant" cx="250" cy="105" r="49"/><path d="M250 105H66"/><circle cx="250" cy="105" r="40"/><circle class="bolt" cx="250" cy="105" r="13"/></g>
+      <ellipse class="dam" cx="510" cy="640" rx="86" ry="13"/>
+      <path class="drape" d="M510 258C516 278 534 290 534 306A24 24 0 0 1 486 306C486 290 504 278 510 258Z"/>
+    </svg>
+    <button type="button" id="steng" aria-pressed="false"><span>Steng krana</span></button>
+  </div>
+  <div class="hero-tekst">
+    <h1 id="tittel">Drypper det, kommer vi.</h1>
+    <p>Fire rørleggere og to biler i Drammen. Vi bytter pakninger, åpner sluk og bygger bad. Små jobber er også jobber.</p>
+    <div class="valg">
+      <a class="knapp gul" href="#lekker">Det lekker nå</a>
+      <a class="knapp" href="#skriv">Det haster ikke</a>
+    </div>
+  </div>
+  <p class="vh" role="status" id="kranstatus"></p>
+</section>
+
+<section class="na" id="lekker" aria-labelledby="na-t">
+  <h2 id="na-t">Lekker det nå? Gjør dette.</h2>
+  <ol>
+    <li>
+      <svg viewBox="0 0 160 160" aria-hidden="true"><path class="s" d="M0 92H160" stroke-width="34"/><rect x="48" y="62" width="64" height="60" rx="8"/><path class="g" d="M80 92V22" stroke-width="32"/><path class="s" d="M80 92V22" stroke-width="18"/><circle class="gf" cx="80" cy="92" r="6"/></svg>
+      <h3>Steng vannet</h3>
+      <div><p>Finn stoppekrana. Et ratt skrus med klokka til det stopper. En hendel vris til den står på tvers av røret. Åpne så den laveste krana i huset, så renner rørene tomme der og ikke i stua.</p><p><a href="#stoppekran">Hvor er stoppekrana?</a></p></div>
+    </li>
+    <li>
+      <svg viewBox="0 0 160 160" aria-hidden="true"><rect x="22" y="14" width="116" height="132" rx="10"/><rect class="gf" x="36" y="50" width="88" height="60" rx="4"/><path class="s" d="M52 62V98M80 62V98M108 62V98" stroke-width="14"/><path class="g" d="M80 82V92" stroke-width="6"/><path class="g" d="M36 30H84" stroke-width="7"/></svg>
+      <h3>Slå av strømmen</h3>
+      <div><p>Gjelder når det er vann ved kontakter, lamper eller elektrisk utstyr. Slå av kursen i sikringsskapet. Må du gå gjennom vann for å komme til skapet, lar du være og holder deg unna.</p><p>Er noen i fare, ring 110 før du ringer oss.</p></div>
+    </li>
+    <li>
+      <svg viewBox="0 0 160 160" aria-hidden="true"><path d="M42 14 66 18 74 52 58 65A88 88 0 0 0 96 102L109 86 142 94 146 118C146 134 136 146 120 146 62 146 14 98 14 40 14 24 26 14 42 14Z"/></svg>
+      <h3>Ring oss</h3>
+      <div><p><a class="nummer" href="#ring" data-ring>00 00 00 00</a></p><p>Vi svarer hele døgnet når det lekker. Mens du venter: ta bilder til forsikringen, flytt det som tåler lite, og tørk opp.</p></div>
+    </li>
+  </ol>
+  <div class="ellers">
+    <h3>Er det noe av dette?</h3>
+    <details><summary>Stoppekrana sitter fast</summary><p>Ikke bruk tang eller makt. Da kan den ryke, og så har du to lekkasjer. Sett en bøtte under og ring oss. Har huset en stoppekran ute, kan vi eller kommunen stenge den.</p></details>
+    <details><summary>Det er berederen som lekker</summary><p>Slå av sikringen til berederen først. Steng så kaldtvannet inn på den, eller hele stoppekrana. Vannet i tanken kan være 70 grader og mer, så ikke ta på det som renner ut.</p></details>
+    <details><summary>Det kommer opp av sluket</summary><p>Da er det avløpet som er tett. Slutt å bruke vann i hele huset, også vaskemaskin og toalett. Kommer det opp hos naboen også, er det trolig ledningen i gata. Ring kommunens vakt.</p></details>
+    <details><summary>Røret er frosset</summary><p>Steng stoppekrana, for røret kan ha sprukket uten at du ser det ennå. Åpne nærmeste kran og varm røret forsiktig med hårføner, fra krana og innover. Aldri åpen flamme. Lekker det når isen slipper, er vannet alt stengt.</p></details>
+  </div>
+</section>
+
+<section class="hvor" id="stoppekran" aria-labelledby="hvor-t">
+  <div class="hode">
+    <h2 id="hvor-t">Hvor er stoppekrana?</h2>
+    <p>Finn den før du trenger den, og vis den til alle som bor der. Steng og åpne den én gang i året, så setter den seg ikke fast.</p>
+  </div>
+  <div class="hus">
+    <article>
+      <svg viewBox="0 0 640 520" role="img" aria-label="Snitt av en enebolig med fire kraner: ute i bakken, der røret kommer inn i kjelleren, ved berederen og under kjøkkenbenken.">
+        <rect class="jord" x="-900" y="300" width="1541" height="230"/>
+        <path class="vegg" d="M120 300V178L330 40 540 178V300Z"/><rect class="vegg" x="136" y="298" width="388" height="126"/>
+        <path class="tak" d="M96 192 330 38 564 192"/>
+        <path class="strek" d="M128 188H532M120 300H540M330 188V300"/>
+        <path class="inv" d="M150 246H262V300H150ZM280 206h34v94h-34z"/><path class="lyslinje" d="M206 252V296M280 236h34"/><path class="strek tynn" d="M196 246V226Q196 218 206 218T216 226V230"/>
+        <path class="inv" d="M352 270h42v30h-42zM440 276h76v24h-76z"/><path class="inv" d="M352 246h12v26h-12z"/><path class="strek tynn" d="M508 276V214H484V222"/>
+        <rect class="inv" x="244" y="322" width="62" height="98" rx="12"/><rect class="inv" x="420" y="360" width="60" height="60" rx="4"/><circle class="lys" cx="450" cy="392" r="17"/>
+        <path class="vannute" d="M-900 484H641"/><path class="vannute smal" d="M62 484V396H136"/>
+        <path class="vanninne" d="M136 396H244M306 396H384V306M384 330H230V262M384 330H508"/>
+        <path class="skilt" d="M128 218H148V240H128Z"/>
+        <path class="strek tynn" d="M62 300V384" stroke-dasharray="1 9"/><rect class="lokk" x="44" y="290" width="36" height="12" rx="3"/>
+        <g class="mrk"><circle class="forst" cx="184" cy="396" r="27"/><text x="184" y="406">1</text><circle cx="275" cy="364" r="21"/><text x="275" y="373">2</text><circle cx="230" cy="272" r="21"/><text x="230" y="281">3</text><circle cx="62" cy="352" r="21"/><text x="62" y="361">4</text></g>
+      </svg>
+      <h3>Enebolig</h3>
+      <ol>
+        <li><b>Der røret kommer inn i huset.</b> Let her først. Ofte i kjelleren, på vaskerommet eller i en bod, på veggen mot gata.</li>
+        <li><b>Ved berederen.</b> Stenger bare varmtvannet.</li>
+        <li><b>Under kjøkkenbenken.</b> Stenger bare kjøkkenet, og det holder hvis det er der det lekker.</li>
+        <li><b>Ute i bakken.</b> Et lite skilt på husveggen kan vise hvor. Krever egen nøkkel, så den tar vi eller kommunen.</li>
+      </ol>
+    </article>
+    <article>
+      <svg viewBox="0 0 640 520" role="img" aria-label="Snitt av en blokk med fire kraner: i rørskapet på badet, i trappeoppgangen, under kjøkkenbenken og felleskrana i kjelleren.">
+        <rect class="jord" x="-1" y="300" width="1541" height="230"/>
+        <path class="vegg" d="M90 300V34H560V300Z"/><rect class="vegg" x="106" y="298" width="438" height="126"/>
+        <path class="tak" d="M78 34H572"/>
+        <path class="strek" d="M90 196H560M90 300H560M446 34V300M290 34V196"/>
+        <path class="inv" d="M112 138H236V194H112ZM240 84h32v110h-32z"/><path class="lyslinje" d="M174 144V190M240 118h32"/><path class="strek tynn" d="M156 138V118Q156 110 166 110T176 118V122"/>
+        <path class="inv" d="M304 164h40v30h-40zM304 140h12v26h-12z"/>
+        <rect class="skap" x="352" y="76" width="70" height="74" rx="4"/><path class="strek tynn" d="M366 92H408M372 92V136M387 92V136M402 92V136"/>
+        <path class="strek tynn" d="M456 300V282H472V264H488V246H504V228H520V210H536V196"/>
+        <path class="inv" d="M126 226h44v44h-44zM196 226h44v44h-44zM336 226h44v74h-44z"/>
+        <path class="vannute" d="M-6 484H1540"/><path class="vannute smal" d="M434 484V424"/>
+        <path class="vanninne" d="M434 424V56M434 112H422M387 150V180H196V164M387 180H344"/>
+        <path class="strek tynn" d="M130 424V360H230V424M130 392H230"/><circle class="strek tynn tom" cx="300" cy="396" r="24"/><circle class="strek tynn tom" cx="356" cy="396" r="24"/><path class="strek tynn" d="M300 396 320 364H346L356 396M314 364h12"/>
+        <g class="mrk"><circle class="forst" cx="387" cy="113" r="27"/><text x="387" y="123">1</text><circle cx="472" cy="84" r="21"/><text x="472" y="93">2</text><circle cx="196" cy="166" r="21"/><text x="196" y="175">3</text><circle cx="434" cy="362" r="21"/><text x="434" y="371">4</text></g>
+      </svg>
+      <h3>Leilighet</h3>
+      <ol>
+        <li><b>I rørskapet.</b> Let her først. Et metallskap i veggen på badet, i gangen eller i boden.</li>
+        <li><b>I trappeoppgangen.</b> Bak en luke ved døra di, hvis rørene går der.</li>
+        <li><b>Under kjøkkenbenken.</b> I eldre blokker kan det være den eneste du har. Ofte stenger den bare kjøkkenet.</li>
+        <li><b>I kjelleren.</b> Stenger hele oppgangen. Spør styret eller vaktmesteren hvem som har nøkkelen.</li>
+      </ol>
+    </article>
+  </div>
+</section>
+
+<section class="pris" id="pris" aria-labelledby="pris-t">
+  <h2 id="pris-t">Det vi gjør, og hva det koster</h2>
+  <table>
+    <caption class="vh">Fra-priser på vanlige jobber, med oppmøte og moms, hverdager 07 til 16</caption>
+    <thead class="vh"><tr><th scope="col">Jobb</th><th scope="col">Hva prisen dekker</th><th scope="col">Pris</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Kran som drypper</th><td>Oppmøte og 30 minutter. Pakningen koster sjelden over 100.</td><td>fra 1 390</td></tr>
+      <tr><th scope="row">Koble til oppvaskmaskin</th><td>Oppmøte og 30 minutter.</td><td>fra 1 390</td></tr>
+      <tr><th scope="row">Tett vask eller sluk</th><td>Oppmøte og 45 minutter.</td><td>fra 1 690</td></tr>
+      <tr><th scope="row">Bytte kjøkkenkran</th><td>Oppmøte og 1 time. Krana kjøper du selv, eller vi tar med en.</td><td>fra 1 990</td></tr>
+      <tr><th scope="row">Bytte toalett</th><td>Oppmøte og 1 ½ time. Toalettet kommer i tillegg.</td><td>fra 2 590</td></tr>
+      <tr><th scope="row">Frostfri utekran</th><td>Oppmøte, 2 timer og krana.</td><td>fra 3 900</td></tr>
+      <tr><th scope="row">Automatisk vannstopper</th><td>Oppmøte, 2 timer og utstyret. Spør om rabatt på forsikringen.</td><td>fra 6 400</td></tr>
+      <tr><th scope="row">Ny bereder, 200 liter</th><td>Berederen, jobben og bortkjøring av den gamle.</td><td>fra 14 900</td></tr>
+      <tr><th scope="row">Rørarbeid på nytt bad</th><td>Skriftlig pris etter befaring. Befaringen koster ingenting.</td><td>fra 68 000</td></tr>
+    </tbody>
+  </table>
+  <p class="fot">Kroner, med moms, på hverdager fra 07 til 16.</p>
+</section>
+
+<section class="regning" aria-labelledby="regn-t">
+  <div class="forklart">
+    <h2 id="regn-t">Slik blir regningen</h2>
+    <dl>
+      <dt>Oppmøte, 790 kr</dt><dd>Dekker bilen, kjøringen og verktøyet. Du betaler det én gang per jobb, også når vi må tilbake med en del vi glemte.</dd>
+      <dt>Timepris, 1 200 kr</dt><dd>Klokka går fra vi ringer på døra, ikke fra vi starter bilen. Vi regner minst 30 minutter, og deretter hvert påbegynte kvarter. Er lærlingen med, betaler du ikke for henne.</dd>
+      <dt>Deler</dt><dd>Står på egen linje, med navn og pris.</dd>
+      <dt>Hvis det tar lenger tid</dt><dd>Da sier vi fra før vi fortsetter. Har du fått et prisoverslag, kan regningen normalt ikke bli mer enn 15 prosent høyere. Det står i håndverkertjenesteloven.</dd>
+    </dl>
+    <p>Mye kan løses på telefonen. Det koster ingenting, og vi blir ikke sure.</p>
+  </div>
+  <div class="kvitt" id="regnestykke">
+    <p class="kv-hode"><b>Regn det ut</b></p>
+    <fieldset><legend class="vh">Når kommer vi?</legend>
+      <label><input type="radio" name="tid" value="dag" checked><span>Hverdag<small>07–16</small></span></label>
+      <label><input type="radio" name="tid" value="kveld"><span>Kveld, helg<small>til 23</small></span></label>
+      <label><input type="radio" name="tid" value="natt"><span>Natt<small>23–07</small></span></label>
+    </fieldset>
+    <div class="tidvalg"><button type="button" id="mindre" aria-label="15 minutter mindre">−</button><output id="varighet">45 min</output><button type="button" id="mer" aria-label="15 minutter mer">+</button></div>
+    <dl><div><dt>Oppmøte</dt><dd id="r-opp">790</dd></div><div><dt id="r-tekst">45 min à 1 200 per time</dt><dd id="r-tid">900</dd></div><div class="sum"><dt>Før deler</dt><dd id="r-sum" aria-live="polite">1 690 kr</dd></div></dl>
+  </div>
+</section>
+
+<section class="bad" id="bad" aria-labelledby="bad-t">
+  <div class="hode">
+    <h2 id="bad-t">Det viktigste på badet er det du ikke ser</h2>
+    <p>Et vanlig bad tar fem uker. Her er gulvet skåret tvers gjennom. Vi begynner nederst.</p>
+  </div>
+  <ol reversed>
+    <li class="l5"><b>Uke 5</b><div><h3>Montering</h3><p>Toalett, servant og dusj på plass. Vi spyler gulvet og ser at alt vannet finner sluket.</p></div></li>
+    <li class="l4"><b>Uke 4</b><div><h3>Fliser</h3><p>Mureren vi alltid bruker legger flisene. Du får én regning og én å ringe til, og det er oss.</p></div></li>
+    <li class="l3"><b>Uke 3</b><div><h3>Membran</h3><p>Det tette laget. Vi stenger sluket, setter vann på gulvet og lar det stå et døgn. Først da blir det fliser.</p></div></li>
+    <li class="l2"><b>Uke 2</b><div><h3>Støp og varme</h3><p>Gulvvarme i betong, med fall mot sluket. I dusjen er det minst 2 centimeter per meter.</p></div></li>
+    <li class="l1"><b>Uke 1</b><div><h3>Riving og rør</h3><p>Det gamle ut, nye rør og sluk inn. Vi trykktester og tar bilde av alt før det dekkes til. Bildene er dine.</p></div></li>
+  </ol>
+</section>
+
+<section class="folk" id="folk" aria-labelledby="folk-t">
+  <h2 id="folk-t">Fire folk, to biler</h2>
+  <div class="biler">
+    <article>
+      <svg viewBox="0 0 640 330" role="img" aria-label="Bil 1 med Torunn og Ida foran.">
+        <use href="#bil"/>
+        <g transform="translate(130 318)"><circle class="p k" cx="14" cy="-262" r="15"/><use href="#kropp"/><path class="k2" d="M-29 -224A29 29 0 0 1 29 -228Q6 -232 -4 -243 -12 -230 -29 -224Z"/><g class="gul"><path class="vk" d="M52 -112V-54"/><path d="M36 -140a18 18 0 0 0 32 0v26a18 18 0 0 1-32 0z"/></g></g>
+        <g transform="translate(520 318) scale(.9)"><path class="k3" d="M20 -238Q54 -232 46 -178"/><use href="#kropp"/><path class="k2" d="M-29 -222A29 29 0 0 1 29 -222Z"/><rect class="gulf" x="-31" y="-232" width="62" height="10" rx="5"/><circle class="gulf" cx="-8" cy="-227" r="11"/></g>
+      </svg>
+      <dl><div><dt>Torunn</dt><dd>Rørleggermester. Hører om det er pakningen før hun har satt fra seg veska.</dd></div><div><dt>Ida</dt><dd>Lærling, andre året. Har rekorden i å finne stoppekraner: elleve sekunder.</dd></div></dl>
+    </article>
+    <article>
+      <svg viewBox="0 0 640 330" role="img" aria-label="Bil 2 med Asle og Jamal foran.">
+        <use href="#bil"/>
+        <g transform="translate(130 318) scale(1.03)"><use href="#kropp"/><path class="k2" d="M-29 -212A29 29 0 0 0 29 -212Q14 -204 0 -208 -14 -204 -29 -212Z"/><path class="gulf" d="M-46 -222H28A28 28 0 0 0 -26 -230Z"/><g class="gulf"><rect x="40" y="-124" width="26" height="54" rx="5"/><rect x="44" y="-138" width="18" height="12" rx="3"/></g></g>
+        <g transform="translate(520 318)"><use href="#kropp"/><path class="k2" d="M-29 -220A29 29 0 0 1 29 -220Q22 -236 0 -234 -22 -236 -29 -220Z"/><path class="brille" d="M-22 -214h16v10h-16zM6 -214h16v10H6zM-6 -210H6"/><g class="gulf"><rect x="-72" y="-128" width="34" height="50" rx="5"/></g><circle class="k2" cx="-55" cy="-114" r="6"/></g>
+      </svg>
+      <dl><div><dt>Asle</dt><dd>Avløp og alt andre synes er ekkelt. Har med egen kaffe, så du slipper å koke.</dd></div><div><dt>Jamal</dt><dd>Bad og gulvvarme. Tar bilde av hvert rør og legger dem i riktig mappe.</dd></div></dl>
+    </article>
+  </div>
+  <svg width="0" height="0" class="defs" aria-hidden="true"><defs>
+    <g id="bil"><path class="p" d="M150 262V96Q150 70 176 70H398Q418 70 430 86L472 150 496 160Q508 166 508 180V262Q508 274 496 274H162Q150 274 150 262Z"/><path class="k2" d="M372 92H396Q408 92 414 101L442 146H372Z"/><path class="bs" d="M356 88V262M150 236H508"/><path class="gulf" d="M250 104C258 128 280 142 280 166A30 30 0 0 1 220 166C220 142 242 128 250 104Z"/><path class="gulf" d="M186 58H346V68H186Z"/><circle class="hj" cx="222" cy="274" r="40"/><circle class="hj" cx="436" cy="274" r="40"/><circle class="p" cx="222" cy="274" r="13"/><circle class="p" cx="436" cy="274" r="13"/></g>
+    <g id="kropp"><path class="kr" d="M-40 -146Q-40 -174 -14 -174H14Q40 -174 40 -146V-88Q40 -76 30 -76H26V-8Q26 0 14 0 3 0 3 -8V-70H-3V-8Q-3 0 -14 0 -26 0 -26 -8V-76H-30Q-40 -76 -40 -88Z"/><circle class="kr" cx="0" cy="-212" r="29"/><path class="bs" d="M-24 -134V-80M24 -134V-80"/></g>
+  </defs></svg>
+</section>
+
+<section class="omrade" aria-labelledby="omr-t">
+  <div class="tavle">
+    <h2 id="omr-t">Hit kjører vi</h2>
+    <ul>
+      <li><span>Drammen</span><b>0</b></li><li><span>Lierbyen</span><b>8</b></li><li><span>Mjøndalen</span><b>12</b></li><li><span>Hokksund</span><b>18</b></li><li><span>Svelvik</span><b>19</b></li><li><span>Sande</span><b>20</b></li>
+    </ul>
+  </div>
+  <p>Omtrent antall kilometer fra Drammen. Samme oppmøte til alle på skiltet. Bor du i Holmestrand eller Kongsberg, kommer vi gjerne, men da er oppmøtet 1 190 kr.</p>
+</section>
+
+<section class="ringoss" id="ring" aria-labelledby="ring-t">
+  <div>
+    <h2 id="ring-t">Ring</h2>
+    <p class="stort">00 00 00 00</p>
+    <p id="apent" class="apent"></p>
+  </div>
+  <table>
+    <caption>Når vi er på jobb</caption>
+    <thead><tr><td></td><th scope="col">Oppmøte</th><th scope="col">Per time</th></tr></thead>
+    <tbody>
+      <tr><th scope="row">Mandag til fredag <span>07–16</span></th><td>790</td><td>1 200</td></tr>
+      <tr><th scope="row">Kveldsvakt, og helg <span>til 23</span></th><td>1 490</td><td>1 800</td></tr>
+      <tr><th scope="row">Nattevakt <span>23–07</span></th><td>1 990</td><td>2 400</td></tr>
+    </tbody>
+  </table>
+  <p class="merk">Helligdager har samme pris som helg. Om natta rykker vi bare ut når det lekker og vannet ikke lar seg stenge. Får du stengt det, sov videre, så kommer vi til dagpris i morgen.</p>
+</section>
+
+<section class="skriv" id="skriv" aria-labelledby="skriv-t">
+  <div class="hode">
+    <h2 id="skriv-t">Beskriv problemet</h2>
+    <p>Skriv som du snakker. «Det gurgler når naboen dusjer» er en helt fin beskrivelse. Vi svarer samme dag på hverdager.</p>
+  </div>
+  <form id="skjema" novalidate>
+    <fieldset class="hva"><legend>Hva gjelder det?</legend>
+      <label><input type="radio" name="hva" value="Noe lekker" required><span>Noe lekker</span></label>
+      <label><input type="radio" name="hva" value="Noe er tett"><span>Noe er tett</span></label>
+      <label><input type="radio" name="hva" value="Noe skal byttes"><span>Noe skal byttes</span></label>
+      <label><input type="radio" name="hva" value="Nytt bad"><span>Nytt bad</span></label>
+      <label><input type="radio" name="hva" value="Vet ikke helt"><span>Vet ikke helt</span></label>
+    </fieldset>
+    <p class="haster" id="haster" hidden><b>Renner det nå, ikke skriv.</b> <a href="#lekker">Steng vannet</a> og ring 00 00 00 00.</p>
+    <label class="felt">Hva skjer, og hvor i huset?<textarea name="tekst" rows="4" required></textarea></label>
+    <label class="felt">Navn<input name="navn" autocomplete="name" required></label>
+    <label class="felt">Telefon<input name="tlf" type="tel" inputmode="tel" autocomplete="off" required></label>
+    <label class="felt">Hvor bor du?<select name="sted" required><option value="">Velg sted</option><option>Drammen</option><option>Lierbyen</option><option>Mjøndalen</option><option>Hokksund</option><option>Svelvik</option><option>Sande</option><option>Et annet sted</option></select></label>
+    <label class="felt">Når passer det?<select name="nar"><option>Så fort som mulig</option><option>En formiddag</option><option>En ettermiddag</option><option>Det haster ikke</option></select></label>
+    <div class="send"><button class="knapp" type="submit">Send til Dråpestopp</button><p id="feil" role="alert"></p></div>
+    <noscript><p>Skjemaet trenger JavaScript. Du kan også ringe.</p></noscript>
+  </form>
+  <div class="kvittering" id="kvittering" tabindex="-1" hidden>
+    <h3>Takk, <span data-k="navn"></span>. Nå er det vår tur.</h3>
+    <dl><div><dt>Gjelder</dt><dd data-k="hva"></dd></div><div><dt>Du skrev</dt><dd data-k="tekst"></dd></div><div><dt>Sted</dt><dd data-k="sted"></dd></div><div><dt>Passer</dt><dd data-k="nar"></dd></div><div><dt>Vi ringer</dt><dd data-k="tlf"></dd></div></dl>
+    <p><b>Dette er et konsept, så ingenting er sendt, lagret eller betalt.</b></p>
+    <button class="knapp" type="button" id="ny">Skriv en ny</button>
+  </div>
+</section>
+</main>
+
+<footer class="bunn">
+  <p class="logo">Dr<span class="aa" aria-hidden="true">a</span><span class="vh">å</span>pestopp</p>
+  <p>Telefon 00 00 00 00<br>hei@drapestopp.eksempel.no</p>
+  <p>Mandag til fredag 07–16<br>Vakt hele døgnet ved lekkasje</p>
+</footer>
+
+<dialog id="ringdialog" aria-labelledby="rd-t"><h2 id="rd-t">Her ville det ringt</h2><p>Dråpestopp er oppdiktet, og 00 00 00 00 går ikke til noen. Lekker det hos deg på ordentlig, ring en rørlegger der du bor. Rådene om stoppekrana kan du bruke.</p><form method="dialog"><button class="knapp">Lukk</button></form></dialog>
+
+<aside class="bv-end" aria-label="Om konseptet"><p><b>Vil du ha noe sånt til din bedrift?</b>Dråpestopp finnes ikke, men siden gjør det. Vi lager gjerne en som passer deg.</p><div><a href="/#kontakt">Start et prosjekt</a><a href="/eksempler/glovik/">Neste: Glovik</a></div></aside>
+</body>
+</html>
