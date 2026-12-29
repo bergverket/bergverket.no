@@ -17,6 +17,8 @@ UTENFOR_SITEMAP = {"404.html", GOOGLE}
 KJENT_UTEN_ARTIKKELLENKE = set()
 TEKST = {".html", ".css", ".js", ".json", ".txt", ".md", ".xml", ".py", ".svg", ".yml", ".yaml", ".webmanifest"}
 VALUTA = re.compile(r"\b\d[\d\s.]{0,8}\s*(?:kr|kroner|NOK)\b|\b\d+\s*,-", re.I)
+# «Fra»-prisene Fabian sa ja til på nettsiden 2026-12-29. Andre priser fra Bergverket stoppes.
+GODKJENTE_PRISER = {"9900", "19900", "34900"}
 CLAUDE = re.compile(r"(?i)\bclaude\b")
 HEMMELIGHETER = [
     ("privat nøkkel", re.compile(r"-----BEGIN (?:[A-Z0-9 ]+ )?PRIVATE KEY-----")),
@@ -385,6 +387,8 @@ def sjekk_forbudt(root):
         if CLAUDE.search(tekst):
             feil.append(f"{navn}: inneholder «Claude» i tekst om merkevaren")
         for m in VALUTA.finditer(tekst):
+            if re.sub(r"\D", "", m.group(0)) in GODKJENTE_PRISER:
+                continue
             start = max(0, m.start() - 80)
             slutt = min(len(tekst), m.end() + 80)
             if "Bergverket" in tekst[start:slutt]:
