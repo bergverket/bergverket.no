@@ -9,7 +9,7 @@
 
 ## Regler for artikler
 - Norsk, kort og konkret. Svar på noe kundene faktisk søker etter.
-- Ingen priser fra Bergverket. Ikke gjett fakta: skriv bare det som er sikkert, og lenk heller til kilden.
+- Priser fra Bergverket: bare de vedtatte «fra»-prisene (nettside 9 900, nettbutikk 19 900 / 34 900, eks. mva). Ingen andre tall. Ikke gjett fakta: skriv bare det som er sikkert, og lenk heller til kilden.
 - Ikke «Claude» i tekst om merkevaren. Lenk til minst én tjenesteside og én annen artikkel.
 - Ikke slett `googlecc4b3ce880b48861.html` i roten (Google Search Console).
 

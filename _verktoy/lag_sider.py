@@ -34,7 +34,7 @@ TJENESTER = [
 SIDER = [
  {
   "path": "/nettbutikk-shopify/",
-  "dato": "2026-12-02",
+  "dato": "2026-12-29",
   "kort": "Nettbutikk i Shopify",
   "title": "Nettbutikk i Shopify · Bergverket nettbyrå",
   "desc": "Vi lager nettbutikker i Shopify for små bedrifter i hele Norge: design, vareimport, Vipps og kort, frakt og vilkår på norsk. Første prat er uforpliktende.",
@@ -71,6 +71,7 @@ SIDER = [
 <p>Platesjappa On the Record i Trondheim ville selge brukte plater på nett ved siden av butikken. Vi bygde nettbutikken i Shopify fra bunnen, med eget tema, over 200 plater lagt inn fra bilder og regneark, og kortbetaling, frakt og vilkår på norsk. Butikken åpnet kvelden 1. desember 2026, med offisiell åpning 2. desember.</p>
 """,
   "faq": [
+   ("Hva koster en nettbutikk i Shopify hos Bergverket?", "Fra 19 900 kr eks. mva med ferdig tema, opptil omtrent 100 varer, betaling, frakt og vilkår. Et eget tema med vareimport starter på 34 900 kr. Shopify, apper og domene betaler du selv."),
    ("Hvor lang tid tar det å lage en nettbutikk?", "Det kommer an på hvor mange varer du har og hvor klart innholdet er. Du får en tidsplan sammen med tilbudet etter første prat."),
    ("Hvem eier nettbutikken?", "Du. Shopify-kontoen, domenet og alle kundene står i ditt navn. Vi får tilgang som medarbeidere, og du kan ta den fra oss når du vil."),
    ("Kan jeg legge inn varer selv etterpå?", "Ja. Du får opplæring, og Shopify er laget for at du skal kunne gjøre det fra mobilen. Vil du heller slippe, kan agentene våre legge inn nye varer fra bilder."),
@@ -79,6 +80,7 @@ SIDER = [
  },
  {
   "path": "/nettside/",
+  "dato": "2026-12-29",
   "kort": "Nettside",
   "title": "Ny nettside for bedriften · Bergverket nettbyrå",
   "desc": "Rask, mobilvennlig nettside som er lett å finne i Google og får folk til å ta kontakt. For små bedrifter i hele Norge. Bergverket, nettbyrå i Stavanger.",
@@ -107,7 +109,7 @@ SIDER = [
   "faq": [
    ("Kan jeg oppdatere nettsiden selv?", "Ja. Vi lager den slik at du kan endre tekst og bilder selv, eller sende oss en melding så gjør vi det."),
    ("Kan dere flytte en nettside jeg har fra før?", "Ja. Vi kan bygge en ny side og flytte domenet og innholdet, uten at du mister plasseringen i Google."),
-   ("Hva koster en nettside?", "Det kommer an på hvor mange sider og funksjoner du trenger. Etter første prat får du et tilbud med pris og plan."),
+   ("Hva koster en nettside?", "Fra 9 900 kr eks. mva for en nettside med én til fem sider. Flere sider og funksjoner koster mer. Du får et fast tilbud etter første prat."),
   ],
  },
  {
@@ -145,6 +147,7 @@ SIDER = [
  },
  {
   "path": "/nettbyra-stavanger/",
+  "dato": "2026-12-29",
   "kort": "Nettbyrå i Stavanger",
   "title": "Nettbyrå i Stavanger · Nettbutikk og nettside · Bergverket",
   "desc": "Bergverket er et nettbyrå i Stavanger som lager nettbutikker i Shopify og nettsider for små bedrifter i Stavanger, Sandnes og resten av Rogaland.",
@@ -171,13 +174,13 @@ SIDER = [
   "faq": [
    ("Kan vi møtes i Stavanger?", "Ja. Holder du til i Stavanger-området, møtes vi gjerne. Ellers tar vi første prat på video eller telefon."),
    ("Jobber dere bare med bedrifter i Stavanger?", "Nei. Vi jobber digitalt med bedrifter i hele Norge. Vår første nettbutikk laget vi for en platesjappe i Trondheim."),
-   ("Hva koster det?", "Det kommer an på hva du trenger. Etter første prat får du et tilbud med pris og plan, og vi starter ikke før du har sagt ja."),
+   ("Hva koster det?", "Nettside fra 9 900 kr og nettbutikk i Shopify fra 19 900 kr, eks. mva. Du får fast tilbud etter første prat, og vi starter ikke før du har sagt ja."),
   ],
  }
 
  ,{
   "path": "/nettbyra-sandnes/",
-  "dato": "2026-12-18",
+  "dato": "2026-12-29",
   "kort": "Nettbyrå i Sandnes",
   "title": "Nettbyrå i Sandnes · Nettbutikk og nettside · Bergverket",
   "desc": "Bergverket lager nettbutikker i Shopify og nettsider for små bedrifter i Sandnes, på Forus og Jæren. Vi holder til i Stavanger og møtes gjerne i Sandnes.",
@@ -207,7 +210,7 @@ SIDER = [
   "faq": [
    ("Kan dere komme til oss i Sandnes?", "Ja. Vi holder til i Stavanger og møtes gjerne i Sandnes, på Forus eller på Jæren. Første prat kan også tas på video eller telefon."),
    ("Lager dere nettbutikker for små bedrifter?", "Ja. Vi lager nettbutikker i Shopify for små butikker og bedrifter, også for deg som bare har noen titalls varer."),
-   ("Hva koster det?", "Det kommer an på hva du trenger. Etter første prat får du et tilbud med pris og plan, og vi starter ikke før du har sagt ja."),
+   ("Hva koster det?", "Nettside fra 9 900 kr og nettbutikk i Shopify fra 19 900 kr, eks. mva. Du får fast tilbud etter første prat, og vi starter ikke før du har sagt ja."),
   ],
  }
 
@@ -249,6 +252,16 @@ SIDER = [
 <h2>En butikk vi har laget</h2>
 <p>Platesjappa <a href="/arbeid/on-the-record/">On the Record</a> selger brukte plater i Trondheim. Vi bygde nettbutikken i Shopify og la inn over 200 plater fra bilder og regneark. Salg i sjappa og på nett går i samme system. Butikken åpnet i desember 2026, og du finner den på <a href="https://ontherecord.no" rel="noopener">ontherecord.no</a>.</p>
 
+<h2>Pris</h2>
+<table>
+<thead><tr><th scope="col">Nettbutikk</th><th scope="col">Pris eks. mva</th></tr></thead>
+<tbody>
+<tr><td>Ferdig tema, opptil omtrent 100 varer, betaling, frakt og vilkår</td><td>fra 19 900 kr</td></tr>
+<tr><td>Eget tema, import fra bilder eller regneark, og måling</td><td>fra 34 900 kr</td></tr>
+</tbody>
+</table>
+<p>Shopify, apper og domene betaler du selv, direkte til dem.</p>
+
 <h2>Slik kommer du i gang</h2>
 <ol>
 <li>Send noen linjer om hva du selger, og omtrent hvor mange varer du har.</li>
@@ -261,7 +274,7 @@ SIDER = [
    ("Hvem kan lage nettbutikk for en liten bedrift i Stavanger?", "Bergverket lager nettbutikker i Shopify for små bedrifter i Stavanger, Sandnes og resten av Rogaland. Du snakker med Fabian Berg og Viktor Mellberg fra første prat til butikken er åpen."),
    ("Kan kundene betale med Vipps?", "Ja. Vi kobler Vipps og kortbetaling til Shopify og tester begge før butikken åpner. Du inngår selv avtalen med Vipps, og vi hjelper deg med søknaden."),
    ("Kan nettbutikken bruke samme lager som butikken?", "Ja, når kassesystemet kan kobles til Shopify. Da trekkes varen fra lageret enten den selges over disk eller på nett. Vi sjekker kassen din før du får tilbud."),
-   ("Hva koster en nettbutikk i Stavanger?", "Det avhenger mest av antall varer, design og hva som skal kobles sammen. Du får en pris etter første prat. I tillegg betaler du abonnementet direkte til Shopify."),
+   ("Hva koster en nettbutikk i Stavanger?", "Fra 19 900 kr eks. mva med ferdig tema, opptil omtrent 100 varer, betaling, frakt og vilkår. Eget tema og import fra bilder eller regneark koster mer. Du får et fast tilbud etter første prat, og betaler abonnementet direkte til Shopify."),
    ("Kan vi møtes?", "Ja. Vi holder til i Stavanger og kommer gjerne til butikken din."),
   ],
  }
