@@ -44,19 +44,22 @@
 - [Eksempler](https://bergverket.no/eksempler/): tolv konseptsider for oppdiktede bedrifter (gokarthall med kjørbar 3D-bane, regnjakker, frisør, nattklubb, rørlegger, badstue med booking, tatoveringsstudio, regnskapskontor, nudelbar, snekker med 3D-konfigurator, kaffebutikk og blomsterbutikk). De er ikke kundeoppdrag.
 
 ## Mer
+- [Om Bergverket](https://bergverket.no/om/)
+- [Nettbutikk i Stavanger](https://bergverket.no/nettbutikk-stavanger/)
 - [Nettbyrå i Stavanger](https://bergverket.no/nettbyra-stavanger/)
 - [Nettbyrå i Sandnes](https://bergverket.no/nettbyra-sandnes/)
 - [Artikler](https://bergverket.no/artikler/)
 
 ## Artikler
+- [Trenger bedriften din nettside eller nettbutikk?](https://bergverket.no/artikler/trenger-bedriften-nettside/)
+- [Slik velger du nettbyrå til en liten bedrift](https://bergverket.no/artikler/velge-nettbyra/)
+- [Slik flytter du nettbutikken fra WooCommerce til Shopify](https://bergverket.no/artikler/fra-woocommerce-til-shopify/)
 - [Hva koster en nettbutikk i Shopify?](https://bergverket.no/artikler/hva-koster-en-nettbutikk/)
 - [Slik blir bedriften din funnet på Google, gratis](https://bergverket.no/artikler/bli-funnet-pa-google/)
 - [Shopify eller WooCommerce for en liten nettbutikk?](https://bergverket.no/artikler/shopify-eller-woocommerce/)
 - [Sjekkliste før du åpner nettbutikken](https://bergverket.no/artikler/sjekkliste-for-nettbutikk-for-apning/)
 - [Produkttekster som selger, og blir funnet på Google](https://bergverket.no/artikler/produkttekster-som-selger/)
-- [Om oss](https://bergverket.no/#oss)
 - [Spørsmål og svar](https://bergverket.no/#sporsmal)
 - [Personvern](https://bergverket.no/personvern.html)
 
-Sist oppdatert: 2026-12-22
-- [Slik flytter du nettbutikken fra WooCommerce til Shopify](https://bergverket.no/artikler/fra-woocommerce-til-shopify/)
+Sist oppdatert: 2026-12-29

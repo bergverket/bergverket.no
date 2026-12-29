@@ -1,0 +1,21 @@
+name: Meld sider til IndexNow
+
+on:
+  push:
+    branches: [main]
+    paths: [sitemap.xml]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  meld:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - name: Vent til GitHub Pages har publisert
+        run: sleep 150
+      - run: python3 _verktoy/indexnow.py ${{ github.event_name == 'workflow_dispatch' && '--alle' || '' }}

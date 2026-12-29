@@ -26,6 +26,7 @@ TJENESTER = [
     ("/nettbutikk-shopify/", "Nettbutikk i Shopify"),
     ("/nettside/", "Nettside for bedrifter"),
     ("/automatisering/", "Automatisering med AI-agenter"),
+    ("/nettbutikk-stavanger/", "Nettbutikk i Stavanger"),
     ("/nettbyra-stavanger/", "Nettbyrå i Stavanger"),
     ("/nettbyra-sandnes/", "Nettbyrå i Sandnes"),
 ]
@@ -165,7 +166,7 @@ SIDER = [
 <p>Vi lager nettbutikker og nettsider for butikker, håndverkere, frisører, kafeer og andre små bedrifter i Stavanger, <a href="/nettbyra-sandnes/">Sandnes</a> og resten av Rogaland, og for bedrifter i hele Norge. Du snakker med de samme to folka fra første prat til butikken eller nettsiden er oppe.</p>
 
 <h2>Hvem vi er</h2>
-<p>Bergverket er startet av Fabian Berg og Viktor Mellberg. Fabian studerer innovasjon, markedsføring og ledelse ved NLA Høgskolen, og Viktor studerer ved Universitetet i Stavanger. Vi driver byrået ved siden av studiene, med god tid til hver kunde. <a href="/#oss">Les mer om oss</a>.</p>
+<p>Bergverket er startet av Fabian Berg og Viktor Mellberg. Fabian studerer innovasjon, markedsføring og ledelse ved NLA Høgskolen, og Viktor studerer ved Universitetet i Stavanger. Vi driver byrået ved siden av studiene, med god tid til hver kunde. <a href="/om/">Les mer om oss</a>.</p>
 """,
   "faq": [
    ("Kan vi møtes i Stavanger?", "Ja. Holder du til i Stavanger-området, møtes vi gjerne. Ellers tar vi første prat på video eller telefon."),
@@ -210,6 +211,104 @@ SIDER = [
   ],
  }
 
+ ,{
+  "path": "/nettbutikk-stavanger/",
+  "dato": "2026-12-29",
+  "kort": "Nettbutikk i Stavanger",
+  "title": "Nettbutikk i Stavanger · Shopify med Vipps · Bergverket",
+  "desc": "Trenger du nettbutikk i Stavanger? Bergverket lager nettbutikker i Shopify for små butikker, med Vipps, frakt, kasse og lager koblet sammen. Du eier alt selv.",
+  "eyebrow": "Stavanger",
+  "h1": "Nettbutikk i Stavanger",
+  "lead": "Bergverket er et nettbyrå i Stavanger som lager nettbutikker i Shopify for små butikker og bedrifter. Vi setter opp betaling med Vipps og kort, frakt og vilkår, legger inn varene og lærer deg å drive butikken.",
+  "service": "Nettbutikk i Stavanger",
+  "body": """
+<h2>Hvem dette passer for</h2>
+<ul class="ticks">
+<li>Du har en fysisk butikk i Stavanger-området og vil selge til resten av landet</li>
+<li>Du starter fra null og vil ha noen til å sette opp alt første gang</li>
+<li>Du har mange varer og ikke tid til å legge dem inn én og én</li>
+<li>Du har en nettbutikk i WooCommerce eller et annet system og vil over til Shopify</li>
+</ul>
+<p>Vi bygger i Shopify. Vil du ha WooCommerce, eller trenger du en stor løsning med mange fagsystemer koblet på, bør du velge et byrå som jobber mest med det. Er du usikker på plattform, les <a href="/artikler/shopify-eller-woocommerce/">Shopify eller WooCommerce for en liten nettbutikk?</a></p>
+
+<h2>Dette er med</h2>
+<table>
+<thead><tr><th scope="col">Del</th><th scope="col">Hva vi gjør</th></tr></thead>
+<tbody>
+<tr><td>Design</td><td>Tema tilpasset butikken din, laget for mobil først</td></tr>
+<tr><td>Varer</td><td>Import fra regneark, bilder eller kassesystem, med tekst og kategori</td></tr>
+<tr><td>Betaling</td><td>Vipps og kort, koblet og testet før åpning</td></tr>
+<tr><td>Frakt</td><td>Fraktpriser og avtale med for eksempel PostNord eller Posten, og henting i butikken</td></tr>
+<tr><td>Kasse og lager</td><td>Salg i butikken og på nett i samme system, der kassen støtter det</td></tr>
+<tr><td>Vilkår</td><td>Salgsbetingelser, angrerett og e-poster til kundene på norsk</td></tr>
+<tr><td>Google</td><td>Titler, beskrivelser og Search Console, så varene kan bli funnet</td></tr>
+<tr><td>Opplæring</td><td>Du lærer å legge inn varer, sende ordre og endre forsiden selv</td></tr>
+</tbody>
+</table>
+
+<h2>En butikk vi har laget</h2>
+<p>Platesjappa <a href="/arbeid/on-the-record/">On the Record</a> selger brukte plater i Trondheim. Vi bygde nettbutikken i Shopify og la inn over 200 plater fra bilder og regneark. Salg i sjappa og på nett går i samme system. Butikken åpnet i desember 2026, og du finner den på <a href="https://ontherecord.no" rel="noopener">ontherecord.no</a>.</p>
+
+<h2>Slik kommer du i gang</h2>
+<ol>
+<li>Send noen linjer om hva du selger, og omtrent hvor mange varer du har.</li>
+<li>Vi tar en prat, hos deg i Stavanger eller på video.</li>
+<li>Du får et tilbud med pris og tidsplan. Vi begynner når du har sagt ja.</li>
+</ol>
+<p>Shopify-kontoen og domenet står i ditt navn hele tiden, så du kan bytte byrå eller drive butikken selv når du vil.</p>
+""",
+  "faq": [
+   ("Hvem kan lage nettbutikk for en liten bedrift i Stavanger?", "Bergverket lager nettbutikker i Shopify for små bedrifter i Stavanger, Sandnes og resten av Rogaland. Du snakker med Fabian Berg og Viktor Mellberg fra første prat til butikken er åpen."),
+   ("Kan kundene betale med Vipps?", "Ja. Vi kobler Vipps og kortbetaling til Shopify og tester begge før butikken åpner. Du inngår selv avtalen med Vipps, og vi hjelper deg med søknaden."),
+   ("Kan nettbutikken bruke samme lager som butikken?", "Ja, når kassesystemet kan kobles til Shopify. Da trekkes varen fra lageret enten den selges over disk eller på nett. Vi sjekker kassen din før du får tilbud."),
+   ("Hva koster en nettbutikk i Stavanger?", "Det avhenger mest av antall varer, design og hva som skal kobles sammen. Du får en pris etter første prat. I tillegg betaler du abonnementet direkte til Shopify."),
+   ("Kan vi møtes?", "Ja. Vi holder til i Stavanger og kommer gjerne til butikken din."),
+  ],
+ }
+
+ ,{
+  "path": "/om/",
+  "dato": "2026-12-29",
+  "kort": "Om Bergverket",
+  "title": "Om Bergverket · Nettbyrå i Stavanger, startet i 2026",
+  "desc": "Bergverket er et nettbyrå i Stavanger, startet i 2026 av Fabian Berg og Viktor Mellberg. Her er hva vi lager, hvem vi er og hvor navnet kommer fra.",
+  "eyebrow": "Om oss",
+  "h1": "Hva er Bergverket?",
+  "om": True,
+  "lead": "Bergverket er et nettbyrå i Stavanger som lager nettsider, nettbutikker, booking og smarte verktøy for bedrifter i hele Norge. Fabian Berg og Viktor Mellberg startet det i 2026.",
+  "body": """
+<h2>Kort om Bergverket</h2>
+<table>
+<tbody>
+<tr><th scope="row">Navn</th><td>Bergverket</td></tr>
+<tr><th scope="row">Hva</th><td>Nettbyrå</td></tr>
+<tr><th scope="row">Startet</th><td>2026</td></tr>
+<tr><th scope="row">Grunnleggere</th><td>Fabian Berg og Viktor Mellberg</td></tr>
+<tr><th scope="row">Sted</th><td>Stavanger. Tar oppdrag i hele Norge</td></tr>
+<tr><th scope="row">Lager</th><td><a href="/nettside/">Nettsider</a>, <a href="/nettbutikk-shopify/">nettbutikker i Shopify</a>, booking, egne verktøy og <a href="/automatisering/">automatisering med AI-agenter</a></td></tr>
+<tr><th scope="row">Nettside</th><td>bergverket.no</td></tr>
+<tr><th scope="row">E-post</th><td><a href="mailto:hei@bergverket.no">hei@bergverket.no</a></td></tr>
+</tbody>
+</table>
+
+<h2>Hvem står bak?</h2>
+<p><strong>Fabian Berg</strong> har ansvar for butikkoppsett, markedsføring og oppfølging av kundene. Han studerer innovasjon, markedsføring og ledelse ved NLA Høgskolen og er skiftleder i dagligvarebransjen. Han bygde nettbutikken til <a href="/arbeid/on-the-record/">On the Record</a>.</p>
+<p><strong>Viktor Mellberg</strong> har ansvar for teknologi og automatisering. Han studerer biologisk kjemi ved Universitetet i Stavanger.</p>
+<p>Vi driver byrået ved siden av studiene. Kundene snakker direkte med oss to.</p>
+
+<h2>Hvor kommer navnet fra?</h2>
+<p>Vi heter Berg og Mellberg, og et bergverk er en gruve. Derfor Bergverket. Vi driver ikke med gruvedrift, og vi har ingenting med romanen «Bergverket» av Ingvild Schade å gjøre.</p>
+
+<h2>Hva har Bergverket laget?</h2>
+<p>Den første nettbutikken vår åpnet i desember 2026, for platesjappa <a href="/arbeid/on-the-record/">On the Record i Trondheim</a>. Vi har også laget <a href="/eksempler/">tolv eksempelsider</a> for oppdiktede bedrifter, så du kan prøve hva som er mulig før du bestiller noe.</p>
+""",
+  "faq": [
+   ("Er Bergverket et gruveselskap?", "Nei. Bergverket på bergverket.no er et nettbyrå i Stavanger som lager nettsider og nettbutikker."),
+   ("Hvor holder Bergverket til?", "I Stavanger. Vi jobber digitalt med bedrifter i hele Norge og møter gjerne kunder i Stavanger-området."),
+   ("Hvordan kontakter jeg Bergverket?", "Send e-post til hei@bergverket.no eller bruk skjemaet på forsiden. Første prat er uforpliktende."),
+  ],
+ }
+
 ]
 
 # Samme dato: behold rekkefølgen sidene ble publisert i. glob() er ikke stabil,
@@ -221,6 +320,8 @@ PUBLISERT_REKKEFOLGE = [
     "/artikler/shopify-eller-woocommerce/",
     "/artikler/produkttekster-som-selger/",
     "/artikler/fra-woocommerce-til-shopify/",
+    "/artikler/trenger-bedriften-nettside/",
+    "/artikler/velge-nettbyra/",
 ]
 
 def _artikkel_nokkel(a):
@@ -334,6 +435,7 @@ FORSIDE_EKSEMPLER = ["svidd-gummi", "styrtregn", "blekksol", "pannelugg", "subba
 SIDE_EKSEMPLER = {
     "/nettbutikk-shopify/": ["styrtregn", "nattbrent", "villvikke"],
     "/nettside/": ["drapestopp", "svidd-gummi", "pannelugg"],
+    "/nettbutikk-stavanger/": ["nattbrent", "slurpen", "styrtregn"],
     "/nettbyra-stavanger/": ["glovik", "bilagsro", "subbass"],
     "/nettbyra-sandnes/": ["tapp-og-not", "blekksol", "slurpen"],
 }
@@ -414,7 +516,7 @@ def footer():
       <div>
         <h2 class="foot-h">Sider</h2>
         <ul>
-          <li><a href="/#oss">Om oss</a></li>
+          <li><a href="/om/">Om Bergverket</a></li>
           <li><a href="/#tjenester">Tjenester</a></li>
           <li><a href="/#slik">Slik jobber vi</a></li>
           <li><a href="/arbeid/on-the-record/">Arbeid</a></li>
@@ -497,6 +599,10 @@ def aside_links(current):
     return "\n".join(f'          <li><a href="{p}"{cur if p == current else ""}>{esc(t)}</a></li>' for p, t in TJENESTER)
 
 ORG = {"@type": "ProfessionalService", "@id": BASE + "/#org", "name": "Bergverket", "url": BASE + "/",
+       "alternateName": "Bergverket nettbyrå", "foundingDate": "2026",
+       "description": "Bergverket er et nettbyrå i Stavanger som lager nettsider, nettbutikker, booking og smarte verktøy for bedrifter i hele Norge.",
+       "disambiguatingDescription": "Norsk nettbyrå på bergverket.no. Ikke et gruveselskap.",
+       "founder": [{"@type": "Person", "@id": BASE + "/#fabian", "name": "Fabian Berg"}, {"@type": "Person", "@id": BASE + "/#viktor", "name": "Viktor Mellberg"}],
        "logo": BASE + "/icon-512.png", "email": "hei@bergverket.no", "hasMap": "https://maps.google.com/?cid=9282270826489433244",
        "address": {"@type": "PostalAddress", "addressLocality": "Stavanger", "addressRegion": "Rogaland", "addressCountry": "NO"},
        "sameAs": ["https://www.instagram.com/bergverket.no/", "https://www.facebook.com/bergverket.no", "https://maps.google.com/?cid=9282270826489433244"]}
@@ -510,9 +616,10 @@ def page(s):
     elif s["path"].startswith("/arbeid/"):
         crumbs = [("Bergverket", BASE + "/"), ("Arbeid", BASE + "/#arbeid"), (s["kort"], url)]
     graph = [
-        {"@type": "WebPage" if not s.get("article") else "Article", "@id": url + "#side", "url": url,
+        {"@type": "Article" if s.get("article") else "AboutPage" if s.get("om") else "WebPage", "@id": url + "#side", "url": url,
          ("name" if not s.get("article") else "headline"): s["h1"], "description": s["desc"], "inLanguage": "nb-NO",
          "isPartOf": {"@id": BASE + "/#website"}, "dateModified": dato,
+         **({"mainEntity": {"@id": BASE + "/#org"}} if s.get("om") else {}),
          **({"datePublished": dato, "author": {"@id": BASE + "/#org"}, "publisher": {"@id": BASE + "/#org"}, "image": BASE + "/assets/og-2.jpg", "mainEntityOfPage": url, "about": {"@id": BASE + "/#org"}} if s.get("article") else {"about": {"@id": BASE + "/#org"}})},
         ORG,
         {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": n, "item": u} for i, (n, u) in enumerate(crumbs)]},
@@ -706,7 +813,7 @@ for navn in ("404.html", "personvern.html"):
             open(p, "w", encoding="utf-8").write(ny)
 
 dato_for_sti = {s["path"]: s.get("dato", DATO) for s in SIDER}
-urls = [("/", "2026-12-29"), ("/personvern.html", DATO)] + [(p, dato_for_sti.get(p, DATO)) for p, _ in TJENESTER] + [(c["path"], c.get("dato", DATO)) for c in CASES] + [("/eksempler/", "2026-12-23")] + [("/artikler/", max([DATO] + [a["dato"] for a in ART_SIDER]))] + [(a["path"], a["dato"]) for a in ART_SIDER]
+urls = [("/", "2026-12-29"), ("/personvern.html", DATO)] + [(p, dato_for_sti.get(p, DATO)) for p, _ in TJENESTER] + [("/om/", dato_for_sti["/om/"])] + [(c["path"], c.get("dato", DATO)) for c in CASES] + [("/eksempler/", "2026-12-23")] + [("/artikler/", max([DATO] + [a["dato"] for a in ART_SIDER]))] + [(a["path"], a["dato"]) for a in ART_SIDER]
 sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(
     f"  <url><loc>{BASE}{u}</loc><lastmod>{d}</lastmod></url>\n" for u, d in urls) + "</urlset>\n"
 open(os.path.join(ROOT, "sitemap.xml"), "w", encoding="utf-8").write(sm)

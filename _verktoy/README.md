@@ -19,3 +19,8 @@
 - Film og bilder til listen ligger i `assets/eksempler/`. Åpne en konseptside med `?demo` og kall `window.__demo(t)` (t fra 0 til 6) for å filme på nytt.
 - Biblioteker ligger i `eksempler/lib/` (GSAP og three.js), ikke fra CDN.
 - Ny konseptside: legg mappa i `eksempler/`, legg den til i `EKSEMPLER` med grupper (`gass`, `rolig`, `butikk`, `booking`, `tjeneste`), og kjør `lag_sider.py`. Den oppdaterer `/eksempler/`, forsiden, tjenestesidene og «Neste: …» nederst på hver side. Tallet «12» i menyen og «tolv» i teksten på forsiden og i `llms.txt` endres for hånd.
+
+## AI-søk
+- `/om/` er fasitsiden om hvem Bergverket er. Endres tjenester, sted eller folk, oppdater den, `ORG` i `lag_sider.py`, JSON-LD i `index.html` og `llms.txt` samtidig.
+- `indexnow.py` melder nye og endrede sider til Bing etter hver merge (etter `lastmod` i sitemap). Ikke slett nøkkelfila `<32 tegn>.txt` i roten.
+- Endre `dato` bare når innholdet faktisk er endret.
