@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>AI-agenter og automatisering for nettbutikk · Bergverket</title>
+<title>AI-agenter og automatisering for små bedrifter · Bergverket</title>
 <meta name="description" content="AI-agenter som skriver produkttekster, legger inn varer, sjekker butikken og sender ukesrapport. Et menneske godkjenner alt. Bergverket, nettbyrå i Stavanger.">
 <link rel="canonical" href="https://bergverket.no/automatisering/">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
@@ -40,7 +40,7 @@
    "isPartOf": {
     "@id": "https://bergverket.no/#website"
    },
-   "dateModified": "2026-11-30",
+   "dateModified": "2026-12-29",
    "about": {
     "@id": "https://bergverket.no/#org"
    }
@@ -130,7 +130,7 @@
      "name": "Hva er en AI-agent?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Et program som bruker kunstig intelligens til å gjøre en bestemt oppgave, for eksempel å skrive produkttekster eller sjekke butikken for feil. Hos oss er agentene satt opp for akkurat din butikk."
+      "text": "Et program som bruker kunstig intelligens til å gjøre en bestemt oppgave, for eksempel å skrive produkttekster eller sjekke butikken for feil. Hos oss er agentene satt opp for akkurat din bedrift."
      }
     },
     {
@@ -138,7 +138,7 @@
      "name": "Fungerer det med butikken jeg har i dag?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Agentene er laget for Shopify. Har du en annen plattform, ser vi på hva som er mulig i første prat."
+      "text": "Vi har laget agentene for Shopify. Har du en annen plattform eller bare en nettside, ser vi på hva som er mulig i første prat."
      }
     },
     {
@@ -147,6 +147,22 @@
      "acceptedAnswer": {
       "@type": "Answer",
       "text": "Nei. Agentene får en beskrivelse av tonen din og varene dine, og vi går over tekstene før de publiseres."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Hva om agenten gjør en feil?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Da stopper den i kontrollen, fordi et menneske godkjenner før noe publiseres eller sendes. Vi retter oppskriften, så den samme feilen ikke kommer igjen."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Hva koster en AI-agent?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Det kommer an på oppgaven og hvor ofte den skal kjøre. Du får et fast tilbud etter første prat, der faste kostnader står for seg."
      }
     }
    ]
@@ -193,26 +209,53 @@
   <div class="wrap sub__grid">
     <article class="prose">
 <h2>Hva agentene kan gjøre</h2>
+<table>
+<thead><tr><th scope="col">Oppgave</th><th scope="col">Agenten gjør</th><th scope="col">Du gjør</th></tr></thead>
+<tbody>
+<tr><td>Nye varer</td><td>Leser bilder eller regneark og lager tittel, tekst, kategori og SEO</td><td>Ser over og publiserer</td></tr>
+<tr><td>Sjekk av butikken</td><td>Finner varer uten bilde, tomme kategorier og døde lenker</td><td>Velger hva som skal rettes</td></tr>
+<tr><td>Lager</td><td>Sier fra når noe holder på å gå tomt</td><td>Bestiller mer</td></tr>
+<tr><td>Ukesrapport</td><td>Samler salg, besøk og mest solgte varer i én e-post</td><td>Leser den og bestemmer hva du vil gjøre</td></tr>
+<tr><td>Nyhetsbrev og innlegg</td><td>Skriver utkast ut fra det som er nytt</td><td>Retter og sender</td></tr>
+</tbody>
+</table>
+
+<h2>Slik så det ut for On the Record</h2>
+<p>Platesjappa <a href="/arbeid/on-the-record/">On the Record i Trondheim</a> skulle ha over 200 brukte plater på nett, og nesten alle var enkelteksemplarer. Det gikk slik:</p>
+<ol>
+<li>Platene kom i bunker, med bilder og opplysninger fra sjappa.</li>
+<li>Agenter leste artist, tittel og format, og skrev produkttekst, kategori og søketittel.</li>
+<li>Vi gikk gjennom hver bunke og rettet feil.</li>
+<li>Først da ble platene synlige i butikken.</li>
+</ol>
+<p>Kontrollen kan ikke hoppes over. En agent kan lese feil av et bilde, og da er det bedre at vi ser det enn at kunden gjør det.</p>
+
+<h2>Når det lønner seg</h2>
 <ul class="ticks">
-<li>Skrive produkttekster og SEO-titler fra bilder og stikkord</li>
-<li>Legge inn nye varer fra bilder eller regneark, klare til godkjenning</li>
-<li>Sjekke butikken for varer uten bilde, tomme kategorier og døde lenker</li>
-<li>Varsle om lav beholdning</li>
-<li>Sende ukesrapport med salg, besøk og mest solgte varer</li>
-<li>Lage utkast til nyhetsbrev og innlegg i sosiale medier</li>
+<li>Oppgaven kommer igjen hver uke eller hver gang du får nye varer</li>
+<li>Den følger omtrent samme oppskrift hver gang</li>
+<li>Det er raskere å se over et utkast enn å lage det selv</li>
+<li>Opplysningene finnes digitalt, for eksempel i butikken, et regneark eller en innboks</li>
 </ul>
+<p>Gjør du noe to ganger i året, er det som regel raskere å gjøre det for hånd. Trenger du heller en kalkulator eller en oversikt, se <a href="/egne-verktoy/">egne verktøy</a>.</p>
 
 <h2>Et menneske sier alltid ja</h2>
-<p>Agentene publiserer eller sender ingenting på egen hånd. De lager utkast og lister, og du eller vi godkjenner før noe går ut. Agentene kan skrus av og på når du vil.</p>
+<p>Agentene publiserer eller sender ingenting på egen hånd. De lager utkast og lister, og du eller vi godkjenner før noe går ut. Før vi starter, avtaler vi hva hver agent får lese, hva den får endre og hvem som godkjenner. Du kan skru dem av når du vil.</p>
 
-<h2>Hvorfor det lønner seg</h2>
-<p>Små bedrifter har sjelden tid til å skrive tekster til hver vare eller sjekke butikken hver uke. Med agenter blir det gjort fast, ikke bare når noen husker det. Det gir mer igjen for pengene enn å betale timepris for det samme arbeidet.</p>
-<p>Vi brukte agenter da vi la inn over 200 plater i nettbutikken til On the Record i Trondheim: tekst, kategori og SEO ble laget fra bilder, og så sjekket vi alt før det ble publisert.</p>
+<h2>Slik kommer du i gang</h2>
+<ol>
+<li>Skriv ned det du gjør om igjen hver uke, og omtrent hvor lang tid det tar.</li>
+<li>Vi velger én oppgave sammen, helst den som tar mest tid og er lettest å kontrollere.</li>
+<li>Agenten kjører på noen få eksempler, og du ser hva som må justeres.</li>
+<li>Fungerer det, setter vi den opp fast. Så tar vi eventuelt neste oppgave.</li>
+</ol>
 <h2>Spørsmål</h2>
 <div class="faq">
-<details><summary>Hva er en AI-agent?</summary><div class="a"><p>Et program som bruker kunstig intelligens til å gjøre en bestemt oppgave, for eksempel å skrive produkttekster eller sjekke butikken for feil. Hos oss er agentene satt opp for akkurat din butikk.</p></div></details>
-<details><summary>Fungerer det med butikken jeg har i dag?</summary><div class="a"><p>Agentene er laget for Shopify. Har du en annen plattform, ser vi på hva som er mulig i første prat.</p></div></details>
+<details><summary>Hva er en AI-agent?</summary><div class="a"><p>Et program som bruker kunstig intelligens til å gjøre en bestemt oppgave, for eksempel å skrive produkttekster eller sjekke butikken for feil. Hos oss er agentene satt opp for akkurat din bedrift.</p></div></details>
+<details><summary>Fungerer det med butikken jeg har i dag?</summary><div class="a"><p>Vi har laget agentene for Shopify. Har du en annen plattform eller bare en nettside, ser vi på hva som er mulig i første prat.</p></div></details>
 <details><summary>Blir tekstene like for alle?</summary><div class="a"><p>Nei. Agentene får en beskrivelse av tonen din og varene dine, og vi går over tekstene før de publiseres.</p></div></details>
+<details><summary>Hva om agenten gjør en feil?</summary><div class="a"><p>Da stopper den i kontrollen, fordi et menneske godkjenner før noe publiseres eller sendes. Vi retter oppskriften, så den samme feilen ikke kommer igjen.</p></div></details>
+<details><summary>Hva koster en AI-agent?</summary><div class="a"><p>Det kommer an på oppgaven og hvor ofte den skal kjøre. Du får et fast tilbud etter første prat, der faste kostnader står for seg.</p></div></details>
 </div>
     </article>
     <aside class="sub__aside" aria-label="Kontakt">
@@ -229,9 +272,12 @@
       <div class="aside-card aside-card--plain">
         <div class="depth">Tjenester</div>
         <ul>
-          <li><a href="/nettbutikk-shopify/">Nettbutikk i Shopify</a></li>
           <li><a href="/nettside/">Nettside for bedrifter</a></li>
+          <li><a href="/nettbutikk-shopify/">Nettbutikk i Shopify</a></li>
+          <li><a href="/booking/">Booking og bestilling</a></li>
+          <li><a href="/egne-verktoy/">Egne verktøy</a></li>
           <li><a href="/automatisering/" aria-current="page">Automatisering med AI-agenter</a></li>
+          <li><a href="/synlighet/">Synlighet i Google og AI-søk</a></li>
           <li><a href="/nettbutikk-stavanger/">Nettbutikk i Stavanger</a></li>
           <li><a href="/nettbyra-stavanger/">Nettbyrå i Stavanger</a></li>
           <li><a href="/nettbyra-sandnes/">Nettbyrå i Sandnes</a></li>
@@ -255,12 +301,12 @@
   <div class="wrap">
     <h2>Mer fra Bergverket</h2>
     <ul class="rel stagger">
-<li><a href="/nettbutikk-shopify/"><span class="rel__k">Les mer</span>Nettbutikk i Shopify</a></li>
 <li><a href="/nettside/"><span class="rel__k">Les mer</span>Nettside for bedrifter</a></li>
-<li><a href="/nettbutikk-stavanger/"><span class="rel__k">Les mer</span>Nettbutikk i Stavanger</a></li>
-<li><a href="/nettbyra-stavanger/"><span class="rel__k">Les mer</span>Nettbyrå i Stavanger</a></li>
-<li><a href="/nettbyra-sandnes/"><span class="rel__k">Les mer</span>Nettbyrå i Sandnes</a></li>
+<li><a href="/nettbutikk-shopify/"><span class="rel__k">Les mer</span>Nettbutikk i Shopify</a></li>
+<li><a href="/booking/"><span class="rel__k">Les mer</span>Booking og bestilling</a></li>
 <li><a href="/artikler/trenger-bedriften-nettside/"><span class="rel__k">Artikkel</span>Trenger bedriften nettside?</a></li>
+<li><a href="/artikler/velge-nettbyra/"><span class="rel__k">Artikkel</span>Slik velger du nettbyrå</a></li>
+<li><a href="/artikler/"><span class="rel__k">Les mer</span>Alle artikler</a></li>
     </ul>
   </div>
 </nav>
@@ -288,9 +334,12 @@
       <div>
         <h2 class="foot-h">Tjenester</h2>
         <ul>
-          <li><a href="/nettbutikk-shopify/">Nettbutikk i Shopify</a></li>
           <li><a href="/nettside/">Nettside for bedrifter</a></li>
+          <li><a href="/nettbutikk-shopify/">Nettbutikk i Shopify</a></li>
+          <li><a href="/booking/">Booking og bestilling</a></li>
+          <li><a href="/egne-verktoy/">Egne verktøy</a></li>
           <li><a href="/automatisering/">Automatisering med AI-agenter</a></li>
+          <li><a href="/synlighet/">Synlighet i Google og AI-søk</a></li>
           <li><a href="/nettbutikk-stavanger/">Nettbutikk i Stavanger</a></li>
           <li><a href="/nettbyra-stavanger/">Nettbyrå i Stavanger</a></li>
           <li><a href="/nettbyra-sandnes/">Nettbyrå i Sandnes</a></li>

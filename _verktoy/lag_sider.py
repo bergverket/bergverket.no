@@ -23,9 +23,12 @@ DATO = "2026-11-30"
 LOGO = '<svg viewBox="0 0 32 32" aria-hidden="true"><path d="M1.5 28.5 12 8.5l5.2 9.6 4-6.1 9.3 16.5Z" fill="currentColor"/><path d="M11.2 15h1.6v8.6h-1.6Z" fill="#101315"/><path d="m12 21.3 3 3-3 3-3-3Z" fill="#e57a41"/></svg>'
 
 TJENESTER = [
-    ("/nettbutikk-shopify/", "Nettbutikk i Shopify"),
     ("/nettside/", "Nettside for bedrifter"),
+    ("/nettbutikk-shopify/", "Nettbutikk i Shopify"),
+    ("/booking/", "Booking og bestilling"),
+    ("/egne-verktoy/", "Egne verktøy"),
     ("/automatisering/", "Automatisering med AI-agenter"),
+    ("/synlighet/", "Synlighet i Google og AI-søk"),
     ("/nettbutikk-stavanger/", "Nettbutikk i Stavanger"),
     ("/nettbyra-stavanger/", "Nettbyrå i Stavanger"),
     ("/nettbyra-sandnes/", "Nettbyrå i Sandnes"),
@@ -54,9 +57,36 @@ SIDER = [
 <li>Opplæring, så du kan legge inn varer og håndtere ordre selv</li>
 </ul>
 
-<h2>Hvorfor Shopify?</h2>
-<p>Shopify tar seg av servere, sikkerhet, oppdateringer og betaling. Du betaler et fast månedsbeløp til Shopify og slipper å tenke på drift. Det er enkelt å bruke fra mobilen, og det fungerer med norske betalings- og fraktløsninger.</p>
-<p>Har du en butikk på en annen plattform i dag, kan vi flytte varene over. Har du allerede Shopify, kan vi forbedre det du har.</p>
+<h2>Hva koster en nettbutikk i Shopify?</h2>
+<table>
+<thead><tr><th scope="col">Nettbutikk</th><th scope="col">Pris eks. mva</th></tr></thead>
+<tbody>
+<tr><td>Ferdig tema, opptil omtrent 100 varer, betaling, frakt og vilkår</td><td>fra 19 900 kr</td></tr>
+<tr><td>Eget tema, import fra bilder eller regneark, og måling</td><td>fra 34 900 kr</td></tr>
+</tbody>
+</table>
+<p>I tillegg betaler du Shopify direkte hver måned. Den minste planen holder for de fleste små butikker. Priser og gebyrer på planene står i <a href="/artikler/hva-koster-en-nettbutikk/">Hva koster en nettbutikk i Shopify?</a></p>
+
+<h2>Passer Shopify for deg?</h2>
+<table>
+<thead><tr><th scope="col">Shopify passer når</th><th scope="col">Se på noe annet når</th></tr></thead>
+<tbody>
+<tr><td>Du selger fysiske varer og vil styre butikken selv, også fra mobilen</td><td>Du selger mest tjenester. Da holder det ofte med <a href="/nettside/">nettside</a> og <a href="/booking/">booking</a></td></tr>
+<tr><td>Du har butikklokale og vil ha samme lager på nett og i kassen</td><td>Du er bundet til et kassesystem som ikke kan kobles til</td></tr>
+<tr><td>Du vil slippe servere, oppdateringer og sikkerhet</td><td>Du vil ha full kontroll over koden og egen server. Da er WooCommerce mer aktuelt</td></tr>
+</tbody>
+</table>
+<p>Vi har skrevet mer om valget i <a href="/artikler/shopify-eller-woocommerce/">Shopify eller WooCommerce for en liten nettbutikk?</a></p>
+
+<h2>Vipps, kort og frakt</h2>
+<p><strong>Kort</strong> går gjennom Shopify Payments. <strong>Vipps</strong> kobles på med appen fra Vipps MobilePay. Du søker om avtalen i eget navn, og vi legger inn betalingsmåten og tester den før åpning. Shopify tar et eget transaksjonsgebyr når kunden betaler utenom Shopify Payments, og det gjelder også Vipps. Regn det med når du setter prisene.</p>
+<p><strong>Frakt</strong> setter vi opp med faste priser, gratis frakt over en grense eller henting i butikken. Sender du mye, kan en avtale med Posten eller PostNord kobles på.</p>
+
+<h2>Ferdig tema eller eget?</h2>
+<p>Et ferdig tema med dine farger, bilder og skrifter er nok for mange, og du kommer rimeligere i gang. Eget tema er verdt pengene når varene må vises på en bestemt måte. On the Record selger brukte plater der det ofte finnes bare én av hver, så der viser hvert kort format, pris og at eksemplaret er unikt.</p>
+
+<h2>Flytte fra en annen plattform</h2>
+<p>Vi flytter varer, kategorier og kunder, og sender gamle adresser videre til de nye, så lenker i Google og på andre sider fortsatt virker. Passordene til kundene kan ikke flyttes, så de må logge inn på nytt. Hele rekkefølgen står i <a href="/artikler/fra-woocommerce-til-shopify/">Slik flytter du nettbutikken fra WooCommerce til Shopify</a>.</p>
 
 <h2>Slik foregår det</h2>
 <ol>
@@ -75,6 +105,9 @@ SIDER = [
    ("Hvor lang tid tar det å lage en nettbutikk?", "Det kommer an på hvor mange varer du har og hvor klart innholdet er. Du får en tidsplan sammen med tilbudet etter første prat."),
    ("Hvem eier nettbutikken?", "Du. Shopify-kontoen, domenet og alle kundene står i ditt navn. Vi får tilgang som medarbeidere, og du kan ta den fra oss når du vil."),
    ("Kan jeg legge inn varer selv etterpå?", "Ja. Du får opplæring, og Shopify er laget for at du skal kunne gjøre det fra mobilen. Vil du heller slippe, kan agentene våre legge inn nye varer fra bilder."),
+   ("Fungerer Vipps og Klarna i Shopify?", "Ja. Begge kan kobles til som betalingsmåter. Du inngår avtalene selv, og vi setter dem opp og tester før åpning."),
+   ("Hvilken Shopify-plan bør jeg velge?", "Start med Basic. Du kan bytte plan senere uten å bygge butikken på nytt. En større plan lønner seg først når lavere gebyrer sparer deg for mer enn prisforskjellen."),
+   ("Kan dere forbedre en Shopify-butikk jeg har?", "Ja. Vi ser på butikken først, og du får en liste over hva vi ville gjort og hva det koster."),
    ("Lager dere nettbutikker for hele Norge?", "Ja. Vi holder til i Stavanger, men jobber digitalt med bedrifter i hele landet."),
   ],
  },
@@ -100,22 +133,65 @@ SIDER = [
 <li>Domene og e-post satt opp, eller flyttet fra der du har det i dag</li>
 </ul>
 
+<h2>Hva koster en nettside?</h2>
+<table>
+<thead><tr><th scope="col">Hva</th><th scope="col">Pris eks. mva</th></tr></thead>
+<tbody>
+<tr><td>Nettside med én til fem sider</td><td>fra 9 900 kr</td></tr>
+<tr><td>Flere sider, <a href="/booking/">booking</a> eller <a href="/egne-verktoy/">egne verktøy</a></td><td>Fast tilbud etter første prat</td></tr>
+</tbody>
+</table>
+<p>Etterpå betaler du for domenet, og for e-post hvis du vil ha adresser som post@dinbedrift.no. Vil du at vi skal ta endringer og sjekker fast, kan vi avtale drift. Alt som koster penger hver måned eller hvert år, står i tilbudet før du sier ja.</p>
+
+<h2>Hvilke sider trenger en liten bedrift?</h2>
+<table>
+<thead><tr><th scope="col">Side</th><th scope="col">Hva den skal svare på</th></tr></thead>
+<tbody>
+<tr><td>Forside</td><td>Hva gjør dere, for hvem, og hvor? Hvordan tar jeg kontakt?</td></tr>
+<tr><td>Én side per tjeneste</td><td>Hva får jeg, hva koster det omtrent, og hvordan foregår det?</td></tr>
+<tr><td>Om oss</td><td>Hvem er dere, og hvem møter jeg?</td></tr>
+<tr><td>Arbeid</td><td>Har dere gjort dette før? Kan jeg se bilder?</td></tr>
+<tr><td>Kontakt</td><td>Telefon, e-post, adresse, åpningstider og skjema</td></tr>
+</tbody>
+</table>
+<p>Driver du alene med én tjeneste, kan alt få plass på én side. Rørleggeren, frisøren og regnskapskontoret i <a href="/eksempler/">eksemplene våre</a> er bygget ganske ulikt fordi kundene deres kommer for ulike ting. Bedriftene er oppdiktede, men du kan klikke rundt.</p>
+
+<h2>Slik foregår det</h2>
+<ol>
+<li><strong>Første prat.</strong> Du forteller hva kundene spør om, og hva du vil at de skal gjøre på siden. Du får et fast tilbud.</li>
+<li><strong>Innhold.</strong> Du sender det du har av bilder, tekst og logo. Vi skriver utkast til resten, og du retter.</li>
+<li><strong>Bygging.</strong> Du får en lenke du kan åpne på mobilen og kommentere underveis.</li>
+<li><strong>Åpning.</strong> Vi tester skjemaer og lenker, kobler domenet og melder siden til Google.</li>
+<li><strong>Etterpå.</strong> Du får opplæring, og kan endre selv eller sende oss en melding.</li>
+</ol>
+
+<h2>Har du en gammel nettside?</h2>
+<p>Da ser vi først på hvilke sider folk finner i Google i dag. De beholder vi eller sender videre til den nye adressen, så gamle lenker fortsatt virker. Plasseringen kan svinge en stund etter en flytting, også når alt er gjort riktig. Derfor følger vi med i Search Console etterpå.</p>
+<p>Er siden du har grei nok, kan det holde å rette tekster, bilder og fart. Det sier vi fra om.</p>
+
+<h2>Kravet om universell utforming</h2>
+<p>Nettsider fra private bedrifter skal følge 35 punkter i standarden WCAG 2.0, ifølge <a href="https://www.uutilsynet.no/regelverk/kva-seier-forskrifta/153" rel="noopener">Tilsynet for universell utforming av ikt</a>. I praksis betyr det blant annet at teksten må ha nok kontrast, bilder må ha beskrivelse, og alt må kunne brukes med tastatur. Vi bygger etter kravene fra starten, siden det er tungvint å rette etterpå.</p>
+
 <h2>Lett å finne i Google</h2>
-<p>En nettside hjelper bare hvis folk finner den. Vi setter opp Google Search Console, Google-bedriftsprofilen og strukturerte data, så Google forstår hvem du er, hva du gjør og hvor du holder til. Vi skriver tekstene slik at de svarer på det kundene faktisk søker etter.</p>
+<p>Vi setter opp Google Search Console, bedriftsprofilen og strukturerte data, så Google forstår hvem du er, hva du gjør og hvor du holder til. Mer om det på siden om <a href="/synlighet/">synlighet i Google og AI-søk</a>.</p>
 
 <h2>Nettside eller nettbutikk?</h2>
-<p>Skal du selge varer direkte på nett, trenger du en <a href="/nettbutikk-shopify/">nettbutikk</a>. Skal folk finne deg, lese om tjenestene og ta kontakt, holder det med en nettside. Er du usikker, finner vi ut av det i første prat.</p>
+<p>Skal du selge varer direkte på nett, trenger du en <a href="/nettbutikk-shopify/">nettbutikk</a>. Skal folk finne deg, lese om tjenestene og ta kontakt, holder det med en nettside. Les <a href="/artikler/trenger-bedriften-nettside/">Trenger bedriften din nettside eller nettbutikk?</a> hvis du er usikker.</p>
 """,
   "faq": [
+   ("Hva koster en nettside for en liten bedrift?", "Hos Bergverket fra 9 900 kr eks. mva for en nettside med én til fem sider. Flere sider og funksjoner koster mer. Du får et fast tilbud etter første prat."),
+   ("Hva koster det å ha nettsiden etterpå?", "Du betaler for domenet, og for e-post hvis du vil ha det på eget domene. En fast avtale om drift er valgfri. Faste kostnader står i tilbudet."),
    ("Kan jeg oppdatere nettsiden selv?", "Ja. Vi lager den slik at du kan endre tekst og bilder selv, eller sende oss en melding så gjør vi det."),
-   ("Kan dere flytte en nettside jeg har fra før?", "Ja. Vi kan bygge en ny side og flytte domenet og innholdet, uten at du mister plasseringen i Google."),
-   ("Hva koster en nettside?", "Fra 9 900 kr eks. mva for en nettside med én til fem sider. Flere sider og funksjoner koster mer. Du får et fast tilbud etter første prat."),
+   ("Kan dere flytte en nettside jeg har fra før?", "Ja. Vi flytter domenet og innholdet, og sender gamle adresser videre til de nye. Plasseringen i Google kan svinge litt etter flyttingen, og vi følger med i Search Console."),
+   ("Hvem eier nettsiden?", "Du. Domenet, innholdet og kontoene står i ditt navn."),
+   ("Hvor lang tid tar det?", "Det avhenger mest av hvor raskt tekst og bilder er klare. Du får en tidsplan sammen med tilbudet."),
   ],
  },
  {
   "path": "/automatisering/",
+  "dato": "2026-12-29",
   "kort": "Automatisering",
-  "title": "AI-agenter og automatisering for nettbutikk · Bergverket",
+  "title": "AI-agenter og automatisering for små bedrifter · Bergverket",
   "desc": "AI-agenter som skriver produkttekster, legger inn varer, sjekker butikken og sender ukesrapport. Et menneske godkjenner alt. Bergverket, nettbyrå i Stavanger.",
   "eyebrow": "Tjeneste",
   "h1": "Agenter som tar de faste oppgavene",
@@ -123,26 +199,53 @@ SIDER = [
   "service": "Automatisering med AI-agenter",
   "body": """
 <h2>Hva agentene kan gjøre</h2>
+<table>
+<thead><tr><th scope="col">Oppgave</th><th scope="col">Agenten gjør</th><th scope="col">Du gjør</th></tr></thead>
+<tbody>
+<tr><td>Nye varer</td><td>Leser bilder eller regneark og lager tittel, tekst, kategori og SEO</td><td>Ser over og publiserer</td></tr>
+<tr><td>Sjekk av butikken</td><td>Finner varer uten bilde, tomme kategorier og døde lenker</td><td>Velger hva som skal rettes</td></tr>
+<tr><td>Lager</td><td>Sier fra når noe holder på å gå tomt</td><td>Bestiller mer</td></tr>
+<tr><td>Ukesrapport</td><td>Samler salg, besøk og mest solgte varer i én e-post</td><td>Leser den og bestemmer hva du vil gjøre</td></tr>
+<tr><td>Nyhetsbrev og innlegg</td><td>Skriver utkast ut fra det som er nytt</td><td>Retter og sender</td></tr>
+</tbody>
+</table>
+
+<h2>Slik så det ut for On the Record</h2>
+<p>Platesjappa <a href="/arbeid/on-the-record/">On the Record i Trondheim</a> skulle ha over 200 brukte plater på nett, og nesten alle var enkelteksemplarer. Det gikk slik:</p>
+<ol>
+<li>Platene kom i bunker, med bilder og opplysninger fra sjappa.</li>
+<li>Agenter leste artist, tittel og format, og skrev produkttekst, kategori og søketittel.</li>
+<li>Vi gikk gjennom hver bunke og rettet feil.</li>
+<li>Først da ble platene synlige i butikken.</li>
+</ol>
+<p>Kontrollen kan ikke hoppes over. En agent kan lese feil av et bilde, og da er det bedre at vi ser det enn at kunden gjør det.</p>
+
+<h2>Når det lønner seg</h2>
 <ul class="ticks">
-<li>Skrive produkttekster og SEO-titler fra bilder og stikkord</li>
-<li>Legge inn nye varer fra bilder eller regneark, klare til godkjenning</li>
-<li>Sjekke butikken for varer uten bilde, tomme kategorier og døde lenker</li>
-<li>Varsle om lav beholdning</li>
-<li>Sende ukesrapport med salg, besøk og mest solgte varer</li>
-<li>Lage utkast til nyhetsbrev og innlegg i sosiale medier</li>
+<li>Oppgaven kommer igjen hver uke eller hver gang du får nye varer</li>
+<li>Den følger omtrent samme oppskrift hver gang</li>
+<li>Det er raskere å se over et utkast enn å lage det selv</li>
+<li>Opplysningene finnes digitalt, for eksempel i butikken, et regneark eller en innboks</li>
 </ul>
+<p>Gjør du noe to ganger i året, er det som regel raskere å gjøre det for hånd. Trenger du heller en kalkulator eller en oversikt, se <a href="/egne-verktoy/">egne verktøy</a>.</p>
 
 <h2>Et menneske sier alltid ja</h2>
-<p>Agentene publiserer eller sender ingenting på egen hånd. De lager utkast og lister, og du eller vi godkjenner før noe går ut. Agentene kan skrus av og på når du vil.</p>
+<p>Agentene publiserer eller sender ingenting på egen hånd. De lager utkast og lister, og du eller vi godkjenner før noe går ut. Før vi starter, avtaler vi hva hver agent får lese, hva den får endre og hvem som godkjenner. Du kan skru dem av når du vil.</p>
 
-<h2>Hvorfor det lønner seg</h2>
-<p>Små bedrifter har sjelden tid til å skrive tekster til hver vare eller sjekke butikken hver uke. Med agenter blir det gjort fast, ikke bare når noen husker det. Det gir mer igjen for pengene enn å betale timepris for det samme arbeidet.</p>
-<p>Vi brukte agenter da vi la inn over 200 plater i nettbutikken til On the Record i Trondheim: tekst, kategori og SEO ble laget fra bilder, og så sjekket vi alt før det ble publisert.</p>
+<h2>Slik kommer du i gang</h2>
+<ol>
+<li>Skriv ned det du gjør om igjen hver uke, og omtrent hvor lang tid det tar.</li>
+<li>Vi velger én oppgave sammen, helst den som tar mest tid og er lettest å kontrollere.</li>
+<li>Agenten kjører på noen få eksempler, og du ser hva som må justeres.</li>
+<li>Fungerer det, setter vi den opp fast. Så tar vi eventuelt neste oppgave.</li>
+</ol>
 """,
   "faq": [
-   ("Hva er en AI-agent?", "Et program som bruker kunstig intelligens til å gjøre en bestemt oppgave, for eksempel å skrive produkttekster eller sjekke butikken for feil. Hos oss er agentene satt opp for akkurat din butikk."),
-   ("Fungerer det med butikken jeg har i dag?", "Agentene er laget for Shopify. Har du en annen plattform, ser vi på hva som er mulig i første prat."),
+   ("Hva er en AI-agent?", "Et program som bruker kunstig intelligens til å gjøre en bestemt oppgave, for eksempel å skrive produkttekster eller sjekke butikken for feil. Hos oss er agentene satt opp for akkurat din bedrift."),
+   ("Fungerer det med butikken jeg har i dag?", "Vi har laget agentene for Shopify. Har du en annen plattform eller bare en nettside, ser vi på hva som er mulig i første prat."),
    ("Blir tekstene like for alle?", "Nei. Agentene får en beskrivelse av tonen din og varene dine, og vi går over tekstene før de publiseres."),
+   ("Hva om agenten gjør en feil?", "Da stopper den i kontrollen, fordi et menneske godkjenner før noe publiseres eller sendes. Vi retter oppskriften, så den samme feilen ikke kommer igjen."),
+   ("Hva koster en AI-agent?", "Det kommer an på oppgaven og hvor ofte den skal kjøre. Du får et fast tilbud etter første prat, der faste kostnader står for seg."),
   ],
  },
  {
@@ -161,12 +264,34 @@ SIDER = [
 <li><a href="/nettbutikk-shopify/">Nettbutikk i Shopify</a>: klar til å selge, med Vipps, kort, frakt og vilkår på norsk</li>
 <li><a href="/nettside/">Nettside</a>: rask, mobilvennlig og lett å finne i Google</li>
 <li><a href="/automatisering/">Automatisering med AI-agenter</a>: produkttekster, vareimport og ukesrapporter</li>
-<li><a href="/#tjenester">Booking og egne verktøy</a>: timebestilling, billetter, kalkulatorer og konfiguratorer</li>
-<li>Synlighet: Google-bedriftsprofil, Search Console, Facebook og Instagram koblet på</li>
+<li><a href="/booking/">Booking</a>: timer, bord, billetter og utleie</li>
+<li><a href="/egne-verktoy/">Egne verktøy</a>: kalkulatorer, konfiguratorer og interne oversikter</li>
+<li><a href="/synlighet/">Synlighet i Google og AI-søk</a>: bedriftsprofil, Search Console og sider som svarer på det kundene spør om</li>
 </ul>
 
 <h2>For bedrifter i Stavanger og Rogaland</h2>
 <p>Vi lager nettbutikker og nettsider for butikker, håndverkere, frisører, kafeer og andre små bedrifter i Stavanger, <a href="/nettbyra-sandnes/">Sandnes</a> og resten av Rogaland, og for bedrifter i hele Norge. Du snakker med de samme to folka fra første prat til butikken eller nettsiden er oppe.</p>
+
+<h2>Hva koster det?</h2>
+<table>
+<thead><tr><th scope="col">Hva</th><th scope="col">Pris eks. mva</th></tr></thead>
+<tbody>
+<tr><td>Nettside med én til fem sider</td><td>fra 9 900 kr</td></tr>
+<tr><td>Nettbutikk i Shopify med ferdig tema</td><td>fra 19 900 kr</td></tr>
+<tr><td>Nettbutikk med eget tema og vareimport</td><td>fra 34 900 kr</td></tr>
+<tr><td>Booking, egne verktøy, automatisering og synlighet</td><td>Fast tilbud etter første prat</td></tr>
+</tbody>
+</table>
+
+<h2>Når vi passer, og når vi ikke gjør det</h2>
+<p>Vi passer for deg som vil snakke direkte med dem som gjør jobben, og som trenger en nettside, en liten nettbutikk eller et verktøy. Trenger du et stort team, reklamefilm eller vakt døgnet rundt, bør du velge et større byrå. Sammenlign gjerne flere. Vi har laget en liste over <a href="/artikler/velge-nettbyra/">hva du bør spørre et nettbyrå om</a>.</p>
+
+<h2>Slik starter vi</h2>
+<ol>
+<li>Du sender noen linjer om bedriften og hva du vil få til.</li>
+<li>Vi møtes i Stavanger eller tar det på video. Praten er uforpliktende.</li>
+<li>Du får et tilbud med fast pris og tidsplan, og bestemmer deg i ro og mak.</li>
+</ol>
 
 <h2>Hvem vi er</h2>
 <p>Bergverket er startet av Fabian Berg og Viktor Mellberg. Fabian studerer innovasjon, markedsføring og ledelse ved NLA Høgskolen, og Viktor studerer ved Universitetet i Stavanger. Vi driver byrået ved siden av studiene, med god tid til hver kunde. <a href="/om/">Les mer om oss</a>.</p>
@@ -193,7 +318,7 @@ SIDER = [
 <ul class="ticks">
 <li><a href="/nettbutikk-shopify/">Nettbutikk i Shopify</a> for deg som vil selge på nett ved siden av butikken i Sandnes</li>
 <li><a href="/nettside/">Nettside</a> som viser hva du gjør, og som folk finner når de søker etter tjenesten din i Sandnes</li>
-<li><a href="/#tjenester">Booking og egne verktøy</a>, som timebestilling, kalkulatorer og konfiguratorer</li>
+<li><a href="/booking/">Booking</a> av timer, bord, billetter og utleie, og <a href="/egne-verktoy/">egne verktøy</a> som kalkulatorer og konfiguratorer</li>
 <li>Google-bedriftsprofil som er fylt ut, med riktig område, åpningstider og bilder</li>
 <li><a href="/automatisering/">AI-agenter</a> som skriver produkttekster, legger inn varer og sender ukesrapport, med et menneske som godkjenner alt</li>
 </ul>
@@ -298,7 +423,7 @@ SIDER = [
 <tr><th scope="row">Startet</th><td>2026</td></tr>
 <tr><th scope="row">Grunnleggere</th><td>Fabian Berg og Viktor Mellberg</td></tr>
 <tr><th scope="row">Sted</th><td>Stavanger. Tar oppdrag i hele Norge</td></tr>
-<tr><th scope="row">Lager</th><td><a href="/nettside/">Nettsider</a>, <a href="/nettbutikk-shopify/">nettbutikker i Shopify</a>, booking, egne verktøy og <a href="/automatisering/">automatisering med AI-agenter</a></td></tr>
+<tr><th scope="row">Lager</th><td><a href="/nettside/">Nettsider</a>, <a href="/nettbutikk-shopify/">nettbutikker i Shopify</a>, <a href="/booking/">booking</a>, <a href="/egne-verktoy/">egne verktøy</a> og <a href="/automatisering/">automatisering med AI-agenter</a></td></tr>
 <tr><th scope="row">Nettside</th><td>bergverket.no</td></tr>
 <tr><th scope="row">E-post</th><td><a href="mailto:hei@bergverket.no">hei@bergverket.no</a></td></tr>
 </tbody>
@@ -322,6 +447,207 @@ SIDER = [
   ],
  }
 
+ ,{
+  "path": "/booking/",
+  "dato": "2026-12-29",
+  "kort": "Booking",
+  "title": "Nettside med booking for små bedrifter · Bergverket",
+  "desc": "Vi lager booking på nettsiden din: timer, bord, billetter og utleie. Se hva som må avklares, prøv eksempler og få fast pris. Nettbyrå i Stavanger.",
+  "eyebrow": "Tjeneste",
+  "h1": "Booking og bestilling på nett",
+  "lead": "Vi lager nettsider der kundene kan bestille time, bord, billett eller leie selv, også når du har stengt. Bestillingen ligger på din egen side, med dine farger og priser.",
+  "service": "Booking og bestilling på nett",
+  "body": """
+<h2>Hva kan bookes?</h2>
+<table>
+<thead><tr><th scope="col">Type</th><th scope="col">Passer for</th><th scope="col">Det kunden velger</th></tr></thead>
+<tbody>
+<tr><td>Time</td><td>Frisør, klinikk, verksted, rådgiver</td><td>Behandling, person, dag og klokkeslett</td></tr>
+<tr><td>Bord</td><td>Restaurant og kafé</td><td>Antall, dag og tid</td></tr>
+<tr><td>Billett</td><td>Konsert, kurs og arrangement</td><td>Arrangement, billettype og antall</td></tr>
+<tr><td>Plass</td><td>Badstue, gokart, gruppetimer</td><td>Tidspunkt, og hvor mange som kommer</td></tr>
+<tr><td>Utleie</td><td>Lokale, hytte, utstyr</td><td>Fra og til, og hva som skal være med</td></tr>
+</tbody>
+</table>
+
+<h2>Prøv tre eksempler</h2>
+<p>Bedriftene er oppdiktede, men bestillingen kan du klikke deg gjennom. Ingenting blir sendt.</p>
+<ul class="ticks">
+<li><a href="/eksempler/pannelugg/">Pannelugg</a>: frisør der du bestiller ved å fylle ut én setning</li>
+<li><a href="/eksempler/glovik/">Glovik</a>: badstue der du drar gjennom døgnet og ser hvilke timer som er ledige</li>
+<li><a href="/eksempler/subbass/">Subbass</a>: nattklubb med billetter til natta</li>
+</ul>
+
+<h2>Ferdig system eller eget?</h2>
+<table>
+<thead><tr><th scope="col"></th><th scope="col">Ferdig bookingsystem på siden</th><th scope="col">Booking laget for deg</th></tr></thead>
+<tbody>
+<tr><th scope="row">Passer når</th><td>Du har vanlige timer, og kanskje et system du liker fra før</td><td>Bestillingen din er uvanlig, eller skal være en del av opplevelsen</td></tr>
+<tr><th scope="row">Fordel</th><td>Raskt i gang. Kalender, påminnelser og kasse følger ofte med</td><td>Du bestemmer hvert steg, og kunden blir på din side</td></tr>
+<tr><th scope="row">Ulempe</th><td>Fast månedspris til leverandøren, og mindre frihet i utseendet</td><td>Koster mer å lage, og må vedlikeholdes</td></tr>
+</tbody>
+</table>
+<p>For en vanlig salong eller klinikk anbefaler vi som regel å beholde eller velge et ferdig system og bygge en god side rundt det. Eget lønner seg når de ferdige ikke får til det du trenger.</p>
+
+<h2>Dette må avklares før vi bygger</h2>
+<ol>
+<li>Hvor lang er hver time, og trenger du tid mellom kundene?</li>
+<li>Hvem kan ta hva, og når jobber de?</li>
+<li>Skal kunden betale når de bestiller, betale depositum eller betale på stedet?</li>
+<li>Hvor sent kan de avbestille, og hva koster det å ikke møte?</li>
+<li>Hvor vil du se bestillingene: e-post, kalender eller i systemet?</li>
+<li>Tar du fortsatt imot på telefon? Da må de timene inn samme sted, ellers blir noe dobbeltbooket.</li>
+</ol>
+
+<h2>Dette er med</h2>
+<ul class="ticks">
+<li>Bestilling som er lett å bruke med tommelen på mobilen</li>
+<li>Bekreftelse til kunden og beskjed til deg på e-post</li>
+<li>Priser, varighet og regler for avbestilling synlig før kunden bestiller</li>
+<li>Test av hele løpet, også når to vil ha samme time</li>
+<li>Personvern: vi ber bare om opplysninger du trenger for å gjennomføre timen</li>
+</ul>
+
+<h2>Hva koster det?</h2>
+<p>En <a href="/nettside/">nettside</a> med én til fem sider koster fra 9 900 kr eks. mva. Booking kommer i tillegg og prises etter hva den skal gjøre. Du får et fast tilbud etter første prat. Bruker du et ferdig system, betaler du abonnementet direkte til dem. Betaling på nett og påminnelser på SMS har egne gebyrer hos leverandørene.</p>
+""",
+  "faq": [
+   ("Kan jeg beholde bookingsystemet jeg har?", "Som regel ja. Mange systemer har en lenke eller en modul som kan legges på nettsiden. Vi sjekker ditt før du får tilbud."),
+   ("Kan kundene betale når de bestiller?", "Ja, med kort eller Vipps. Du inngår avtalen med betalingsleverandøren i eget navn, og vi kobler den til og tester."),
+   ("Hvordan unngår jeg dobbeltbooking?", "Alle timer må ligge ett sted, også de du tar på telefon. Når noen bestiller, blir tiden sperret for andre."),
+   ("Hva koster en nettside med booking?", "Nettside hos Bergverket koster fra 9 900 kr eks. mva. Booking prises i tillegg etter hva den skal gjøre, og du får et fast tilbud etter første prat."),
+   ("Har dere laget booking for kunder?", "Ikke ennå. De tre eksemplene på siden er konsepter for oppdiktede bedrifter, laget så du kan prøve før du bestemmer deg."),
+  ],
+ }
+
+ ,{
+  "path": "/egne-verktoy/",
+  "dato": "2026-12-29",
+  "kort": "Egne verktøy",
+  "title": "Priskalkulator, konfigurator og egne verktøy · Bergverket",
+  "desc": "Vi lager priskalkulatorer, konfiguratorer, interne oversikter og koblinger mellom systemer for små bedrifter. Prøv eksempler og se når det lønner seg.",
+  "eyebrow": "Tjeneste",
+  "h1": "Egne verktøy for bedriften din",
+  "lead": "Når det du trenger ikke finnes ferdig, lager vi det: en priskalkulator på nettsiden, en konfigurator der kunden setter sammen produktet, eller en oversikt som samler tallene dine.",
+  "service": "Egne digitale verktøy",
+  "body": """
+<h2>Fire ting vi lager</h2>
+<h3>Priskalkulator</h3>
+<p>Kunden svarer på noen spørsmål og ser omtrent hva det koster. Du slipper å svare på samme prisspørsmål om igjen, og de som tar kontakt, vet hva de går til. Regnskapskontoret <a href="/eksempler/bilagsro/">Bilagsro</a> er et eksempel på det.</p>
+<h3>Konfigurator</h3>
+<p>Kunden setter sammen produktet selv og ser det endre seg. Hos <a href="/eksempler/tapp-og-not/">Tapp &amp; Not</a> velger du størrelse, tak og kledning på et anneks i 3D og sender skissen med forespørselen. Hos <a href="/eksempler/slurpen/">Slurpen</a> bygger du en nudelbolle og ser prisen med en gang.</p>
+<h3>Intern oversikt</h3>
+<p>Én side med det du ellers leter etter flere steder: ordre, oppdrag, frister eller salg. Vi bruker en slik selv for å holde styr på kunder og oppgaver.</p>
+<h3>Kobling mellom systemer</h3>
+<p>Skjemaet på nettsiden kan havne rett i regnearket eller systemet du jobber i, i stedet for at noen skriver det av. Det krever at systemene har en åpen kobling (API) eller kan eksportere filer. Det sjekker vi først.</p>
+<p>Bilagsro, Tapp &amp; Not og Slurpen er oppdiktede bedrifter. Vi laget dem for å vise hva som er mulig.</p>
+
+<h2>Når lønner det seg?</h2>
+<table>
+<thead><tr><th scope="col">Lag eget når</th><th scope="col">Bruk noe ferdig når</th></tr></thead>
+<tbody>
+<tr><td>Du svarer på det samme spørsmålet mange ganger i uka</td><td>Et regneark gjør jobben, og bare du bruker det</td></tr>
+<tr><td>Prisen følger faste regler, som areal, antall eller tid</td><td>Hver jobb må vurderes på stedet</td></tr>
+<tr><td>Kunden må se produktet for å bestemme seg</td><td>Du selger standardvarer. Da er en <a href="/nettbutikk-shopify/">nettbutikk</a> bedre</td></tr>
+<tr><td>Noen skriver de samme tallene inn to steder</td><td>Systemene dine har en ferdig kobling du kan slå på</td></tr>
+</tbody>
+</table>
+<p>En enkel test: gang tiden oppgaven tar med hvor ofte du gjør den i løpet av et år. Bruker du et kvarter fem ganger i uka, blir det rundt 60 timer i året.</p>
+
+<h2>Slik lager vi det</h2>
+<ol>
+<li><strong>Én oppgave.</strong> Du viser oss hvordan du gjør det i dag, gjerne med regnearket åpent.</li>
+<li><strong>Første versjon.</strong> Vi lager det minste som er nyttig, så du kan prøve det på ordentlige eksempler.</li>
+<li><strong>Kontroll.</strong> Vi sammenligner svarene med dine egne regnestykker, også de rare tilfellene.</li>
+<li><strong>I bruk.</strong> Verktøyet legges på nettsiden eller bak innlogging.</li>
+<li><strong>Endringer.</strong> Priser og regler endrer seg. Vi avtaler hva du kan endre selv.</li>
+</ol>
+
+<h2>Dette bør du ha klart til første prat</h2>
+<ul class="ticks">
+<li>Hva verktøyet skal svare på, i én setning</li>
+<li>Tre ekte eksempler med riktig svar</li>
+<li>Prislisten eller regnearket du bruker nå</li>
+<li>Hvem som skal bruke det: kundene, du eller de ansatte</li>
+</ul>
+
+<h2>Hva koster det?</h2>
+<p>Et verktøy med få valg er en liten jobb. En konfigurator i 3D eller kobling mot flere systemer er en større. Du får et fast tilbud når vi vet hva det skal gjøre. Skal oppgaven heller gjøres for deg hver uke, se på <a href="/automatisering/">automatisering med AI-agenter</a>.</p>
+""",
+  "faq": [
+   ("Kan dere lage en priskalkulator til nettsiden min?", "Ja. Vi trenger prislisten eller regnestykket du bruker i dag, og noen ekte eksempler å teste mot. Kalkulatoren kan vise en omtrentlig pris og sende valgene videre som en forespørsel."),
+   ("Må jeg ha nettside hos dere?", "Nei. Kalkulatorer og skjemaer kan ofte legges inn på en nettside du har fra før. Vi sjekker om siden din tillater det."),
+   ("Blir prisen i kalkulatoren bindende?", "Det bestemmer du. Vi skriver tydelig på siden om prisen er et anslag eller et tilbud."),
+   ("Hvem eier verktøyet?", "Du eier det vi lager for deg, og kontoene står i ditt navn."),
+   ("Har dere laget slike verktøy for kunder?", "Ikke som egne oppdrag ennå. Eksemplene på siden er konsepter for oppdiktede bedrifter, og den interne oversikten bruker vi selv."),
+  ],
+ }
+
+ ,{
+  "path": "/synlighet/",
+  "dato": "2026-12-29",
+  "kort": "Synlighet",
+  "title": "Bli funnet i Google og AI-søk som ChatGPT · Bergverket",
+  "desc": "Vi hjelper små bedrifter å bli funnet i Google, på kartet og i AI-svar. Se hva som virker, hva du kan droppe, og hva ingen kan love. Nettbyrå i Stavanger.",
+  "eyebrow": "Tjeneste",
+  "h1": "Bli funnet i Google og AI-søk",
+  "lead": "Vi hjelper små bedrifter å bli funnet når folk søker i Google, på kartet eller spør en AI som ChatGPT. Det meste er godt håndverk på din egen side, og resten er hva andre sier om deg.",
+  "service": "SEO og synlighet i AI-søk",
+  "body": """
+<h2>Tre steder kunden leter</h2>
+<table>
+<thead><tr><th scope="col">Hvor</th><th scope="col">Hva som avgjør</th><th scope="col">Hva vi gjør</th></tr></thead>
+<tbody>
+<tr><td>Vanlige treff i Google</td><td>Om siden svarer på søket, kan leses av Google og blir lenket til</td><td>Én side per tjeneste, titler, fart, sitemap og Search Console</td></tr>
+<tr><td>Kartet</td><td>Relevans, avstand og hvor kjent bedriften er</td><td>Fyller ut Google-bedriftsprofilen og viser deg hvordan du ber om anmeldelser</td></tr>
+<tr><td>AI-svar</td><td>Hvilke sider AI-en finner når den søker, og om flere kilder sier det samme</td><td>Tydelige fakta, svar på spørsmål kundene stiller, og like opplysninger overalt</td></tr>
+</tbody>
+</table>
+<p>Raden om kartet bygger på <a href="https://support.google.com/business/answer/7091?hl=no" rel="noopener">Googles egen forklaring</a>. Der står det også at du ikke kan betale for bedre plassering i de lokale treffene.</p>
+
+<h2>Det vi ser når vi spør AI om lokale bedrifter</h2>
+<p>I desember 2026 spurte vi Google og ChatGPT om hvem som kan lage nettside og nettbutikk i Stavanger. Vi leste hvilke bedrifter som ble anbefalt, og hvilke sider svarene lenket til. Bedriftene som kom med, hadde ofte dette til felles:</p>
+<ul class="ticks">
+<li>En egen side om akkurat den tjenesten det ble spurt om</li>
+<li>Stedet skrevet tydelig i teksten</li>
+<li>En Google-bedriftsprofil med anmeldelser</li>
+<li>Pris, adresse og kontaktinfo som var lett å finne</li>
+</ul>
+<p>Det var en liten test i én bransje, og svarene skifter fra gang til gang. Den viser hva som gikk igjen, og beviser ikke hva som var årsaken. <a href="/artikler/bli-anbefalt-av-ai/">Slik tester du din egen bedrift</a>.</p>
+
+<h2>Dette gjør vi</h2>
+<ol>
+<li><strong>Måler.</strong> Vi skriver ned søkene og spørsmålene kundene dine bruker, og sjekker hvor du dukker opp nå.</li>
+<li><strong>Rydder.</strong> Vi retter feil som hindrer Google og AI-søk i å lese siden, og sørger for at navn, sted og tjenester står likt overalt.</li>
+<li><strong>Skriver.</strong> Tjenester som mangler egen side, får det. Vi bruker det du kan: priser, vanlige feil, bilder og svar du gir på telefonen.</li>
+<li><strong>Bygger tillit.</strong> Du får en enkel måte å be fornøyde kunder om en ærlig anmeldelse på. Vi finner foreninger, leverandører og kataloger som naturlig kan nevne deg.</li>
+<li><strong>Måler igjen.</strong> Samme spørsmål, samme sted, så vi ser om noe har endret seg.</li>
+</ol>
+
+<h2>Dette kan du droppe</h2>
+<table>
+<thead><tr><th scope="col">Tilbudet du får</th><th scope="col">Hvorfor vi lar være</th></tr></thead>
+<tbody>
+<tr><td>Garantert førsteplass</td><td>Ingen kan love det. Google gir ingen garanti for at en side blir vist</td></tr>
+<tr><td>Spesialfil eller egen kode for AI i Google</td><td>Google skriver at <a href="https://developers.google.com/search/docs/fundamentals/ai-optimization-guide" rel="noopener">det ikke trengs</a></td></tr>
+<tr><td>Hundre nesten like sider, én per by</td><td>Leserne får ingenting ut av dem, og Google regner masseprodusert innhold som spam</td></tr>
+<tr><td>Kjøpte anmeldelser</td><td>Det er å lure kundene, og Google kan fjerne dem</td></tr>
+</tbody>
+</table>
+
+<h2>Hvor lang tid tar det?</h2>
+<p>Tekniske feil kan rettes med en gang. En ny side må først oppdages av Google, og det kan ta dager eller uker. Brede søk med mange konkurrenter tar lengst tid. Søk på navnet ditt og tjeneste pluss sted er et bedre sted å begynne.</p>
+<p>Vil du starte selv, har vi skrevet ned det gratis arbeidet i <a href="/artikler/bli-funnet-pa-google/">Slik blir bedriften din funnet på Google</a>. Grunnarbeidet er med når vi lager <a href="/nettside/">nettside</a> eller <a href="/nettbutikk-shopify/">nettbutikk</a>.</p>
+""",
+  "faq": [
+   ("Hvordan blir bedriften min anbefalt av ChatGPT?", "Siden må være åpen for søkeroboten OAI-SearchBot, si tydelig hva du gjør og hvor, og helst bli bekreftet av andre kilder, som bedriftsprofilen og omtaler. Ingen kan garantere en plass i svaret."),
+   ("Er AI-søk noe annet enn SEO?", "Mye er det samme. Google sier at vanlig SEO fortsatt gjelder for AI-svarene deres. Forskjellen er at spørsmålene er lengre, og at svaret ofte settes sammen av flere kilder."),
+   ("Kan dere garantere førsteplass i Google?", "Nei, og det kan ingen andre heller. Vi kan rette feil, lage bedre sider og vise deg tallene før og etter."),
+   ("Må jeg betale for annonser?", "Nei. Vanlige treff, bedriftsprofilen og Search Console er gratis. Annonser kan gi trafikk mens du venter på at sidene skal bli funnet."),
+   ("Kan dere hjelpe med en nettside noen andre har laget?", "Ja, hvis vi får tilgang til å endre den. Vi ser på siden først, så får du en liste over det viktigste og et fast tilbud."),
+  ],
+ }
+
 ]
 
 # Samme dato: behold rekkefølgen sidene ble publisert i. glob() er ikke stabil,
@@ -335,6 +661,7 @@ PUBLISERT_REKKEFOLGE = [
     "/artikler/fra-woocommerce-til-shopify/",
     "/artikler/trenger-bedriften-nettside/",
     "/artikler/velge-nettbyra/",
+    "/artikler/bli-anbefalt-av-ai/",
 ]
 
 def _artikkel_nokkel(a):
@@ -446,6 +773,8 @@ ANTALL = TALLORD.get(len(EKSEMPLER), str(len(EKSEMPLER)))
 FORSIDE_EKSEMPLER = ["svidd-gummi", "styrtregn", "blekksol", "pannelugg", "subbass", "drapestopp"]
 # Hvilke tre eksempler som vises på tjenestesidene
 SIDE_EKSEMPLER = {
+    "/booking/": ["pannelugg", "glovik", "subbass"],
+    "/egne-verktoy/": ["tapp-og-not", "slurpen", "bilagsro"],
     "/nettbutikk-shopify/": ["styrtregn", "nattbrent", "villvikke"],
     "/nettside/": ["drapestopp", "svidd-gummi", "pannelugg"],
     "/nettbutikk-stavanger/": ["nattbrent", "slurpen", "styrtregn"],
@@ -503,7 +832,7 @@ def stemple_neste():
 def esc(s): return html.escape(s, quote=True)
 
 def related(current):
-    items = [(p, t) for p, t in TJENESTER + ARTIKLER[:4] + [("/artikler/", "Alle artikler")] if p != current]
+    items = [(p, t) for p, t in [t for t in TJENESTER[:6] if t[0] != current][:3] + [a for a in ARTIKLER if a[0] != current][:2] + [("/artikler/", "Alle artikler")]]
     cards = "\n".join(f'<li><a href="{p}"><span class="rel__k">{"Artikkel" if p.startswith("/artikler/") and p != "/artikler/" else "Les mer"}</span>{esc(t)}</a></li>' for p, t in items[:6])
     return f'''<nav class="related light-2" aria-label="Mer fra Bergverket">
   <div class="wrap">
@@ -631,7 +960,7 @@ def page(s):
     graph = [
         {"@type": "Article" if s.get("article") else "AboutPage" if s.get("om") else "WebPage", "@id": url + "#side", "url": url,
          ("name" if not s.get("article") else "headline"): s["h1"], "description": s["desc"], "inLanguage": "nb-NO",
-         "isPartOf": {"@id": BASE + "/#website"}, "dateModified": dato,
+         "isPartOf": {"@id": BASE + "/#website"}, "dateModified": s.get("oppdatert", dato),
          **({"mainEntity": {"@id": BASE + "/#org"}} if s.get("om") else {}),
          **({"datePublished": dato, "author": {"@id": BASE + "/#org"}, "publisher": {"@id": BASE + "/#org"}, "image": BASE + "/assets/og-2.jpg", "mainEntityOfPage": url, "about": {"@id": BASE + "/#org"}} if s.get("article") else {"about": {"@id": BASE + "/#org"}})},
         ORG,
@@ -651,6 +980,9 @@ def page(s):
     if s.get("faq"):
         faq_html = '<h2>Spørsmål</h2>\n<div class="faq">\n' + "\n".join(
             f'<details><summary>{esc(q)}</summary><div class="a"><p>{esc(a)}</p></div></details>' for q, a in s["faq"]) + "\n</div>"
+    # Hold tall som «9 900 kr» samlet på én linje
+    fast = lambda t: re.sub(r"(?<=\d) (?=\d{3}\b)|(?<=\d) (?=kr\b)", "\u00a0", t)
+    faq_html = fast(faq_html)
     og_type = "article" if s.get("article") else "website"
     if s.get("hero_media"):
         hero_class = " sub-hero--case"
@@ -663,7 +995,7 @@ def page(s):
     innhold = f'''<div class="sub light">
   <div class="wrap sub__grid">
     <article class="prose">
-{s["body"].strip()}
+{fast(s["body"].strip())}
 {faq_html}
     </article>
     <aside class="sub__aside" aria-label="Kontakt">
@@ -731,7 +1063,7 @@ def page(s):
     <nav class="crumbs" aria-label="Brødsmuler">{crumb_html}</nav>
     <div class="depth">{esc(s["eyebrow"])}</div>
     <h1>{esc(s["h1"])}</h1>
-    <p class="lead">{esc(s["lead"])}</p>{(chr(10) + '    <p class="updated">Publisert ' + dato + "</p>") if s.get("article") else ""}
+    <p class="lead">{esc(s["lead"])}</p>{(chr(10) + '    <p class="updated">Publisert ' + dato + (", oppdatert " + s["oppdatert"] if s.get("oppdatert") else "") + "</p>") if s.get("article") else ""}
     {ctas}{s.get('hero_media', '')}
   </div>
 </section>
@@ -826,7 +1158,7 @@ for navn in ("404.html", "personvern.html"):
             open(p, "w", encoding="utf-8").write(ny)
 
 dato_for_sti = {s["path"]: s.get("dato", DATO) for s in SIDER}
-urls = [("/", "2026-12-29"), ("/personvern.html", DATO)] + [(p, dato_for_sti.get(p, DATO)) for p, _ in TJENESTER] + [("/om/", dato_for_sti["/om/"])] + [(c["path"], c.get("dato", DATO)) for c in CASES] + [("/eksempler/", "2026-12-23")] + [("/artikler/", max([DATO] + [a["dato"] for a in ART_SIDER]))] + [(a["path"], a["dato"]) for a in ART_SIDER]
+urls = [("/", "2026-12-29"), ("/personvern.html", DATO)] + [(p, dato_for_sti.get(p, DATO)) for p, _ in TJENESTER] + [("/om/", dato_for_sti["/om/"])] + [(c["path"], c.get("dato", DATO)) for c in CASES] + [("/eksempler/", "2026-12-23")] + [("/artikler/", max([DATO] + [a["dato"] for a in ART_SIDER]))] + [(a["path"], a.get("oppdatert", a["dato"])) for a in ART_SIDER]
 sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(
     f"  <url><loc>{BASE}{u}</loc><lastmod>{d}</lastmod></url>\n" for u, d in urls) + "</urlset>\n"
 open(os.path.join(ROOT, "sitemap.xml"), "w", encoding="utf-8").write(sm)

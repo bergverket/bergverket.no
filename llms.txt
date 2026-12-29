@@ -28,10 +28,10 @@
 ## Tjenester
 - [Nettbutikk i Shopify](https://bergverket.no/nettbutikk-shopify/): oppsett, tema og design, import av varer fra regneark, bilder eller kassesystem, betaling, frakt, vilkår og e-poster på norsk, og opplæring.
 - [Nettside](https://bergverket.no/nettside/): rask, mobilvennlig nettside som er lett å finne i Google og lett å oppdatere.
-- [Booking og bestilling](https://bergverket.no/#tjenester): timebestilling, bord, billetter og utleie på nett.
-- [Egne verktøy](https://bergverket.no/#tjenester): priskalkulatorer, konfiguratorer, interne oversikter og koblinger mellom systemer.
+- [Booking og bestilling](https://bergverket.no/booking/): timebestilling, bord, billetter og utleie på nett.
+- [Egne verktøy](https://bergverket.no/egne-verktoy/): priskalkulatorer, konfiguratorer, interne oversikter og koblinger mellom systemer.
 - [Automatisering med AI-agenter](https://bergverket.no/automatisering/): hver kunde får egne agenter som skriver produkttekster, legger inn nye varer fra bilder, sjekker butikken for feil og døde lenker og sender ukesrapport. Et menneske godkjenner alt før det publiseres eller sendes.
-- [Synlighet og drift](https://bergverket.no/#tjenester): SEO på sider og produkter, Google, Facebook og Instagram, måling og løpende forbedringer.
+- [Synlighet i Google og AI-søk](https://bergverket.no/synlighet/): SEO på sider og produkter, Google, Facebook og Instagram, måling og løpende forbedringer.
 
 ## Slik jobber vi
 - [Arbeidsprosess](https://bergverket.no/#slik): 1) første prat og tilbud, 2) plan og innhold, 3) bygging, 4) åpning med testing og opplæring, 5) drift med agenter og ukesrapport.
@@ -51,6 +51,7 @@
 - [Artikler](https://bergverket.no/artikler/)
 
 ## Artikler
+- [Slik blir bedriften din anbefalt av ChatGPT og Google AI](https://bergverket.no/artikler/bli-anbefalt-av-ai/)
 - [Trenger bedriften din nettside eller nettbutikk?](https://bergverket.no/artikler/trenger-bedriften-nettside/)
 - [Slik velger du nettbyrå til en liten bedrift](https://bergverket.no/artikler/velge-nettbyra/)
 - [Slik flytter du nettbutikken fra WooCommerce til Shopify](https://bergverket.no/artikler/fra-woocommerce-til-shopify/)
