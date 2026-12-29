@@ -55,6 +55,24 @@
   function onScroll() { if (!ticking) { ticking = true; requestAnimationFrame(update); } }
   if (layers.length) { window.addEventListener('scroll', onScroll, { passive: true }); window.addEventListener('resize', onScroll); update(); }
 
+  // Toppen: velg et lag, så går heisen dit og eksemplet vises over
+  var kutt = doc.getElementById('kutt');
+  if (kutt) {
+    var lag = [].slice.call(kutt.querySelectorAll('button')), heis = kutt.parentNode.querySelector('.cage');
+    var flytt = function (b) { heis.style.setProperty('--heis', (b.parentNode.offsetTop + b.offsetHeight / 2 - 9) + 'px'); };
+    var velg = function (b) {
+      lag.forEach(function (x) {
+        var pa = x === b;
+        x.setAttribute('aria-pressed', String(pa));
+        doc.getElementById(x.getAttribute('aria-controls')).hidden = !pa;
+      });
+      flytt(b);
+    };
+    kutt.addEventListener('click', function (e) { var b = e.target.closest('button'); if (b) velg(b); });
+    window.addEventListener('resize', function () { flytt(kutt.querySelector('[aria-pressed="true"]')); });
+    velg(lag[0]);
+  }
+
   // Eksempelfilmene hentes og spilles bare når de er på skjermen
   var filmer = [].slice.call(doc.querySelectorAll('.ex__film video'));
   var spar = navigator.connection && navigator.connection.saveData;

@@ -149,7 +149,7 @@ SIDER = [
   "desc": "Bergverket er et nettbyrå i Stavanger som lager nettbutikker i Shopify og nettsider for små bedrifter i Stavanger, Sandnes og resten av Rogaland.",
   "eyebrow": "Stavanger",
   "h1": "Nettbyrå i Stavanger",
-  "lead": "Vi er to gründere i Stavanger som lager nettbutikker i Shopify og nettsider for små bedrifter. Holder du til i Stavanger-området, kan vi gjerne møtes over en kaffe.",
+  "lead": "Vi er to gründere i Stavanger som lager nettsider, nettbutikker, booking og egne verktøy for små bedrifter. Holder du til i Stavanger-området, kan vi gjerne møtes over en kaffe.",
   "service": "Nettbutikk og nettside i Stavanger",
   "body": """
 <h2>Hva vi lager</h2>
@@ -157,7 +157,8 @@ SIDER = [
 <li><a href="/nettbutikk-shopify/">Nettbutikk i Shopify</a>: klar til å selge, med Vipps, kort, frakt og vilkår på norsk</li>
 <li><a href="/nettside/">Nettside</a>: rask, mobilvennlig og lett å finne i Google</li>
 <li><a href="/automatisering/">Automatisering med AI-agenter</a>: produkttekster, vareimport og ukesrapporter</li>
-<li>Synlighet: Google-bedriftsprofil, Search Console, Facebook og Instagram koblet til butikken</li>
+<li><a href="/#tjenester">Booking og egne verktøy</a>: timebestilling, billetter, kalkulatorer og konfiguratorer</li>
+<li>Synlighet: Google-bedriftsprofil, Search Console, Facebook og Instagram koblet på</li>
 </ul>
 
 <h2>For bedrifter i Stavanger og Rogaland</h2>
@@ -181,13 +182,14 @@ SIDER = [
   "desc": "Bergverket lager nettbutikker i Shopify og nettsider for små bedrifter i Sandnes, på Forus og Jæren. Vi holder til i Stavanger og møtes gjerne i Sandnes.",
   "eyebrow": "Sandnes",
   "h1": "Nettbyrå for bedrifter i Sandnes",
-  "lead": "Vi lager nettbutikker i Shopify og nettsider for butikker, håndverkere og andre små bedrifter i Sandnes og på Jæren. Vi holder til i Stavanger, så det er kort vei til et møte.",
+  "lead": "Vi lager nettsider, nettbutikker, booking og egne verktøy for butikker, håndverkere og andre små bedrifter i Sandnes og på Jæren. Vi holder til i Stavanger, så det er kort vei til et møte.",
   "service": "Nettbutikk og nettside i Sandnes",
   "body": """
 <h2>Hva vi kan hjelpe med</h2>
 <ul class="ticks">
 <li><a href="/nettbutikk-shopify/">Nettbutikk i Shopify</a> for deg som vil selge på nett ved siden av butikken i Sandnes</li>
 <li><a href="/nettside/">Nettside</a> som viser hva du gjør, og som folk finner når de søker etter tjenesten din i Sandnes</li>
+<li><a href="/#tjenester">Booking og egne verktøy</a>, som timebestilling, kalkulatorer og konfiguratorer</li>
 <li>Google-bedriftsprofil som er fylt ut, med riktig område, åpningstider og bilder</li>
 <li><a href="/automatisering/">AI-agenter</a> som skriver produkttekster, legger inn varer og sender ukesrapport, med et menneske som godkjenner alt</li>
 </ul>
@@ -203,7 +205,7 @@ SIDER = [
 """,
   "faq": [
    ("Kan dere komme til oss i Sandnes?", "Ja. Vi holder til i Stavanger og møtes gjerne i Sandnes, på Forus eller på Jæren. Første prat kan også tas på video eller telefon."),
-   ("Lager dere nettbutikker for små bedrifter?", "Ja, det er det vi gjør mest. Vi lager nettbutikker i Shopify for små butikker og bedrifter, også for deg som bare har noen titalls varer."),
+   ("Lager dere nettbutikker for små bedrifter?", "Ja. Vi lager nettbutikker i Shopify for små butikker og bedrifter, også for deg som bare har noen titalls varer."),
    ("Hva koster det?", "Det kommer an på hva du trenger. Etter første prat får du et tilbud med pris og plan, og vi starter ikke før du har sagt ja."),
   ],
  }
@@ -407,7 +409,7 @@ def footer():
           {LOGO.replace('#101315', '#0a0c0e')}
           Bergverket
         </a>
-        <p>Nettbyrå i Stavanger for nettbutikker i Shopify, nettsider og automatisering med AI-agenter. For bedrifter i hele Norge. To berg, ett verk.</p>
+        <p>Nettbyrå i Stavanger. Nettsider, nettbutikker, booking, egne verktøy og automatisering for bedrifter i hele Norge. To berg, ett verk.</p>
       </div>
       <div>
         <h2 class="foot-h">Sider</h2>
@@ -511,7 +513,7 @@ def page(s):
         {"@type": "WebPage" if not s.get("article") else "Article", "@id": url + "#side", "url": url,
          ("name" if not s.get("article") else "headline"): s["h1"], "description": s["desc"], "inLanguage": "nb-NO",
          "isPartOf": {"@id": BASE + "/#website"}, "dateModified": dato,
-         **({"datePublished": dato, "author": {"@id": BASE + "/#org"}, "publisher": {"@id": BASE + "/#org"}, "image": BASE + "/assets/og.jpg", "mainEntityOfPage": url, "about": {"@id": BASE + "/#org"}} if s.get("article") else {"about": {"@id": BASE + "/#org"}})},
+         **({"datePublished": dato, "author": {"@id": BASE + "/#org"}, "publisher": {"@id": BASE + "/#org"}, "image": BASE + "/assets/og-2.jpg", "mainEntityOfPage": url, "about": {"@id": BASE + "/#org"}} if s.get("article") else {"about": {"@id": BASE + "/#org"}})},
         ORG,
         {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": n, "item": u} for i, (n, u) in enumerate(crumbs)]},
     ]
@@ -585,7 +587,7 @@ def page(s):
 <meta property="og:title" content="{esc(s["h1"])} · Bergverket">
 <meta property="og:description" content="{esc(s["desc"])}">
 <meta property="og:url" content="{url}">
-<meta property="og:image" content="{BASE}{s.get('og', '/assets/og.jpg')}">
+<meta property="og:image" content="{BASE}{s.get('og', '/assets/og-2.jpg')}">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
@@ -704,7 +706,7 @@ for navn in ("404.html", "personvern.html"):
             open(p, "w", encoding="utf-8").write(ny)
 
 dato_for_sti = {s["path"]: s.get("dato", DATO) for s in SIDER}
-urls = [("/", "2026-12-02"), ("/personvern.html", DATO)] + [(p, dato_for_sti.get(p, DATO)) for p, _ in TJENESTER] + [(c["path"], c.get("dato", DATO)) for c in CASES] + [("/eksempler/", "2026-12-23")] + [("/artikler/", max([DATO] + [a["dato"] for a in ART_SIDER]))] + [(a["path"], a["dato"]) for a in ART_SIDER]
+urls = [("/", "2026-12-29"), ("/personvern.html", DATO)] + [(p, dato_for_sti.get(p, DATO)) for p, _ in TJENESTER] + [(c["path"], c.get("dato", DATO)) for c in CASES] + [("/eksempler/", "2026-12-23")] + [("/artikler/", max([DATO] + [a["dato"] for a in ART_SIDER]))] + [(a["path"], a["dato"]) for a in ART_SIDER]
 sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(
     f"  <url><loc>{BASE}{u}</loc><lastmod>{d}</lastmod></url>\n" for u, d in urls) + "</urlset>\n"
 open(os.path.join(ROOT, "sitemap.xml"), "w", encoding="utf-8").write(sm)
