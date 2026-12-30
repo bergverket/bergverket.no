@@ -707,8 +707,9 @@ h3, .case h3 { font-weight: 700; }
 h2, h3 { font-family: var(--body); text-transform: none; text-wrap: balance; }
 h2 { font-weight: 500; font-size: clamp(32px, 4vw, 48px); line-height: 1.08; letter-spacing: -.02em; }
 h3 { font-weight: 600; font-size: 20px; line-height: 1.25; letter-spacing: -.005em; }
-h1 { font-weight: 700; text-transform: none; font-size: clamp(56px, 7.4vw, 112px); line-height: .9; letter-spacing: -.005em; }
+h1 { font-weight: 700; text-transform: none; font-size: clamp(56px, 7.4vw, 112px); line-height: 1.02; letter-spacing: -.005em; }
 .sub-hero h1 { font-weight: 700; text-transform: none; }
+.sub-hero:not(.sub-hero--art, .sub-hero--liste) h1 { line-height: 1.1; }
 .person h3, .svc h3 { font-size: clamp(22px, 2vw, 26px); }
 .sc__title h3, .case h3 { font-family: var(--body); font-weight: 500; text-transform: none; font-size: clamp(40px, 5vw, 64px); line-height: 1; letter-spacing: -.025em; }
 .sc__list b, .cut b { font-family: var(--body); font-weight: 600; text-transform: none; letter-spacing: 0; font-size: 17px; }
