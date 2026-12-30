@@ -45,6 +45,7 @@
 
 ## Mer
 - [Om Bergverket](https://bergverket.no/om/)
+- [Nettside i Stavanger](https://bergverket.no/nettside-stavanger/)
 - [Nettbutikk i Stavanger](https://bergverket.no/nettbutikk-stavanger/)
 - [Nettbyrå i Stavanger](https://bergverket.no/nettbyra-stavanger/)
 - [Nettbyrå i Sandnes](https://bergverket.no/nettbyra-sandnes/)

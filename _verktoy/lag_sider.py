@@ -29,6 +29,7 @@ TJENESTER = [
     ("/egne-verktoy/", "Egne verktøy"),
     ("/automatisering/", "Automatisering med AI-agenter"),
     ("/synlighet/", "Synlighet i Google og AI-søk"),
+    ("/nettside-stavanger/", "Nettside i Stavanger"),
     ("/nettbutikk-stavanger/", "Nettbutikk i Stavanger"),
     ("/nettbyra-stavanger/", "Nettbyrå i Stavanger"),
     ("/nettbyra-sandnes/", "Nettbyrå i Sandnes"),
@@ -173,6 +174,7 @@ SIDER = [
 <p>Nettsider fra private bedrifter skal følge 35 punkter i standarden WCAG 2.0, ifølge <a href="https://www.uutilsynet.no/regelverk/kva-seier-forskrifta/153" rel="noopener">Tilsynet for universell utforming av ikt</a>. I praksis betyr det blant annet at teksten må ha nok kontrast, bilder må ha beskrivelse, og alt må kunne brukes med tastatur. Vi bygger etter kravene fra starten, siden det er tungvint å rette etterpå.</p>
 
 <h2>Lett å finne i Google</h2>
+<p>Holder du til i Stavanger-området? Se <a href="/nettside-stavanger/">nettside i Stavanger</a>, med eksempler på hvordan folk søker lokalt.</p>
 <p>Vi setter opp Google Search Console, bedriftsprofilen og strukturerte data, så Google forstår hvem du er, hva du gjør og hvor du holder til. Mer om det på siden om <a href="/synlighet/">synlighet i Google og AI-søk</a>.</p>
 
 <h2>Nettside eller nettbutikk?</h2>
@@ -262,7 +264,7 @@ SIDER = [
 <h2>Hva vi lager</h2>
 <ul class="ticks">
 <li><a href="/nettbutikk-shopify/">Nettbutikk i Shopify</a>: klar til å selge, med Vipps, kort, frakt og vilkår på norsk</li>
-<li><a href="/nettside/">Nettside</a>: rask, mobilvennlig og lett å finne i Google</li>
+<li><a href="/nettside-stavanger/">Nettside</a>: rask, mobilvennlig og lett å finne i Google</li>
 <li><a href="/automatisering/">Automatisering med AI-agenter</a>: produkttekster, vareimport og ukesrapporter</li>
 <li><a href="/booking/">Booking</a>: timer, bord, billetter og utleie</li>
 <li><a href="/egne-verktoy/">Egne verktøy</a>: kalkulatorer, konfiguratorer og interne oversikter</li>
@@ -336,6 +338,80 @@ SIDER = [
    ("Kan dere komme til oss i Sandnes?", "Ja. Vi holder til i Stavanger og møtes gjerne i Sandnes, på Forus eller på Jæren. Første prat kan også tas på video eller telefon."),
    ("Lager dere nettbutikker for små bedrifter?", "Ja. Vi lager nettbutikker i Shopify for små butikker og bedrifter, også for deg som bare har noen titalls varer."),
    ("Hva koster det?", "Nettside fra 9 900 kr og nettbutikk i Shopify fra 19 900 kr, eks. mva. Du får fast tilbud etter første prat, og vi starter ikke før du har sagt ja."),
+  ],
+ }
+
+ ,{
+  "path": "/nettside-stavanger/",
+  "dato": "2026-12-30",
+  "kort": "Nettside i Stavanger",
+  "title": "Nettside i Stavanger fra 9 900 kr · Bergverket",
+  "desc": "Trenger bedriften nettside i Stavanger? Bergverket lager nettsider for små bedrifter fra 9 900 kr eks. mva. Fast pris, du eier alt, og vi kan møtes.",
+  "eyebrow": "Stavanger",
+  "h1": "Nettside for bedrifter i Stavanger",
+  "lead": "Bergverket er et nettbyrå i Stavanger som lager nettsider for små bedrifter, fra 9 900 kr eks. mva. Vi skriver tekstene sammen med deg, setter opp siden så den kan bli funnet i Google, og lærer deg å endre den selv.",
+  "service": "Nettside i Stavanger",
+  "body": """
+<h2>Hvem vi lager nettsider for</h2>
+<ul class="ticks">
+<li>Håndverkere som vil ha forespørsler med bilder og adresse, ikke bare «ring meg»</li>
+<li>Frisører, klinikker og andre som lever av timebestilling, med <a href="/booking/">booking</a> på siden</li>
+<li>Kafeer og butikker som må vise åpningstider, meny og hvor de er</li>
+<li>Regnskapsførere, rådgivere og andre der kunden vil vite hvem de møter</li>
+<li>Nye firma som trenger en ryddig side å vise til</li>
+</ul>
+<p>Skal du selge varer på nett, se heller <a href="/nettbutikk-stavanger/">nettbutikk i Stavanger</a>.</p>
+
+<h2>Hva koster en nettside i Stavanger?</h2>
+<table>
+<thead><tr><th scope="col">Hva</th><th scope="col">Pris eks. mva</th></tr></thead>
+<tbody>
+<tr><td>Nettside med én til fem sider: design, tekst sammen med deg, kontaktskjema og oppsett for Google</td><td>fra 9 900 kr</td></tr>
+<tr><td>Flere sider, booking eller <a href="/egne-verktoy/">egne verktøy</a> som priskalkulator</td><td>Fast tilbud etter første prat</td></tr>
+</tbody>
+</table>
+<p>Domene og e-post betaler du selv, direkte til leverandøren. En avtale om drift er valgfri.</p>
+
+<h2>Spør alle byråene om dette</h2>
+<p>Hent gjerne inn flere tilbud. Disse spørsmålene gjør dem lettere å sammenligne, og her er svarene våre.</p>
+<table>
+<thead><tr><th scope="col">Spørsmål</th><th scope="col">Hos oss</th></tr></thead>
+<tbody>
+<tr><td>Er prisen fast?</td><td>Ja. Tilbudet sier hva som er med, og hva som koster noe hver måned eller hvert år</td></tr>
+<tr><td>Hvem eier siden og domenet?</td><td>Du. Domenet, innholdet og kontoene står i ditt navn</td></tr>
+<tr><td>Hvem skriver tekstene?</td><td>Vi skriver utkast etter praten med deg, og du retter</td></tr>
+<tr><td>Hvem gjør jobben?</td><td>Fabian Berg og Viktor Mellberg, de samme to som du møter</td></tr>
+<tr><td>Kan jeg endre siden selv?</td><td>Ja. Du får opplæring, eller sender oss en melding</td></tr>
+<tr><td>Hva har dere laget før?</td><td>Nettbutikken til <a href="/arbeid/on-the-record/">On the Record</a>, denne siden og <a href="/eksempler/">tolv eksempler</a> for oppdiktede bedrifter. Vi startet i 2026, så listen er kort</td></tr>
+</tbody>
+</table>
+
+<h2>Slik søker folk etter bedrifter i Stavanger</h2>
+<p>Mange skriver tjenesten og stedet, som «rørlegger Stavanger» eller «frisør Hillevåg». Da må begge deler stå på siden din. Vi gjør det slik:</p>
+<ul class="ticks">
+<li>Hver viktig tjeneste får sin egen side, med hva kunden får og hva det koster fra</li>
+<li>Stedene du faktisk tar oppdrag i, står i vanlig tekst: for eksempel Madla, Hundvåg, Sola og Sandnes</li>
+<li>Google-bedriftsprofilen har samme navn, telefonnummer og åpningstider som nettsiden</li>
+<li>Bilder fra egne jobber får en tekst som sier hva som ble gjort, og hvor</li>
+</ul>
+<p>Én side per bydel med nesten lik tekst lager vi ikke. Google regner mange slike sider som spam, og kundene har ingen nytte av dem.</p>
+<p>Vi har prøvd rådet på oss selv. 29. desember 2026 nevnte ikke AI-svaret i Google oss da vi søkte etter noen som kan lage nettbutikk i Stavanger. Samme dag la vi ut en egen side om det. Dagen etter sto vi i svaret, og ett av søkene lenket til den nye siden. Én test beviser ikke årsaken, og svarene skifter. Slik tester du <a href="/artikler/bli-anbefalt-av-ai/">din egen bedrift</a>.</p>
+
+<h2>Dette kan du finne fram før første prat</h2>
+<ol>
+<li>De fem spørsmålene kundene stiller oftest på telefon eller e-post.</li>
+<li>Tjenestene du helst vil ha mer av, og omtrent hva de koster.</li>
+<li>Bilder fra jobber, lokalet eller folkene. Mobilbilder i godt dagslys duger.</li>
+<li>Logo, og innloggingen til domenet hvis du har et fra før. Passord skal du ikke sende oss.</li>
+</ol>
+<p>Mangler du noe av dette, tar vi det sammen. Vi kan møtes hos deg i Stavanger eller snakke på video. Alt som følger med, og hvordan vi jobber, står på siden om <a href="/nettside/">nettside for bedrifter</a>.</p>
+""",
+  "faq": [
+   ("Hvem kan lage nettside til bedriften min i Stavanger?", "Bergverket lager nettsider for små bedrifter i Stavanger, Sandnes, Sola og resten av Rogaland, fra 9 900 kr eks. mva. Du snakker med Fabian Berg og Viktor Mellberg hele veien. Trenger du et stort team eller en stor løsning, passer et større byrå bedre."),
+   ("Hva koster en nettside i Stavanger?", "Hos Bergverket fra 9 900 kr eks. mva for én til fem sider. Du får et fast tilbud etter første prat. Domene og e-post kommer i tillegg."),
+   ("Hvor lang tid tar det å lage nettsiden?", "Det avhenger mest av hvor raskt tekst og bilder er klare. Du får en tidsplan sammen med tilbudet."),
+   ("Kan dere fornye nettsiden vi har?", "Ja. Vi ser først på hvilke sider folk finner i Google i dag, og tar vare på dem. Holder det å rette tekster, bilder og fart, sier vi det."),
+   ("Kan vi møtes?", "Ja. Vi holder til i Stavanger og kommer gjerne til deg. Første prat er uforpliktende."),
   ],
  }
 
@@ -777,6 +853,7 @@ SIDE_EKSEMPLER = {
     "/egne-verktoy/": ["tapp-og-not", "slurpen", "bilagsro"],
     "/nettbutikk-shopify/": ["styrtregn", "nattbrent", "villvikke"],
     "/nettside/": ["drapestopp", "svidd-gummi", "pannelugg"],
+    "/nettside-stavanger/": ["drapestopp", "bilagsro", "blekksol"],
     "/nettbutikk-stavanger/": ["nattbrent", "slurpen", "styrtregn"],
     "/nettbyra-stavanger/": ["glovik", "bilagsro", "subbass"],
     "/nettbyra-sandnes/": ["tapp-og-not", "blekksol", "slurpen"],
