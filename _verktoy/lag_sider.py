@@ -382,7 +382,7 @@ SIDER = [
 <tr><td>Hvem skriver tekstene?</td><td>Vi skriver utkast etter praten med deg, og du retter</td></tr>
 <tr><td>Hvem gjør jobben?</td><td>Fabian Berg og Viktor Mellberg, de samme to som du møter</td></tr>
 <tr><td>Kan jeg endre siden selv?</td><td>Ja. Du får opplæring, eller sender oss en melding</td></tr>
-<tr><td>Hva har dere laget før?</td><td>Nettbutikken til <a href="/arbeid/on-the-record/">On the Record</a>, denne siden og <a href="/eksempler/">tolv eksempler</a> for oppdiktede bedrifter. Vi startet i 2026, så listen er kort</td></tr>
+<tr><td>Hva har dere laget før?</td><td>Nettbutikken til <a href="/arbeid/on-the-record/">On the Record</a>, denne siden og <a href="/eksempler/">tretten eksempler</a>, de fleste for oppdiktede bedrifter. Vi startet i 2026, så listen er kort</td></tr>
 </tbody>
 </table>
 
@@ -514,7 +514,7 @@ SIDER = [
 <p>Vi heter Berg og Mellberg, og et bergverk er en gruve. Derfor Bergverket. Vi driver ikke med gruvedrift, og vi har ingenting med romanen «Bergverket» av Ingvild Schade å gjøre.</p>
 
 <h2>Hva har Bergverket laget?</h2>
-<p>Den første nettbutikken vår åpnet i desember 2026, for platesjappa <a href="/arbeid/on-the-record/">On the Record i Trondheim</a>. Vi har også laget <a href="/eksempler/">tolv eksempelsider</a> for oppdiktede bedrifter, så du kan prøve hva som er mulig før du bestiller noe.</p>
+<p>Den første nettbutikken vår åpnet i desember 2026, for platesjappa <a href="/arbeid/on-the-record/">On the Record i Trondheim</a>. Vi har også laget <a href="/eksempler/">tretten eksempelsider</a>, tolv for oppdiktede bedrifter og ett forslag til en ekte restaurant, så du kan prøve hva som er mulig før du bestiller noe.</p>
 """,
   "faq": [
    ("Er Bergverket et gruveselskap?", "Nei. Bergverket på bergverket.no er et nettbyrå i Stavanger som lager nettsider og nettbutikker."),
@@ -815,9 +815,11 @@ ARTIKLER = [(a["path"], a["kort"]) for a in ART_SIDER]
 SIDER = SIDER + ART_SIDER
 
 # Konseptsidene i /eksempler/. Selve sidene ligger som egne filer i eksempler/<slug>/ og er noindex.
-# Bedriftene er oppdiktede, og det skal alltid stå tydelig. Rekkefølgen her er rekkefølgen på siden.
+# Bedriftene er oppdiktede, og det skal alltid stå tydelig. Unntak: Golden Crown er en ekte restaurant og merkes som et forslag. Rekkefølgen her er rekkefølgen på siden.
 # Felt: slug, navn, hva det er, én setning, alt-tekst, grupper (nøklene i GRUPPER, for knappene på /eksempler/).
 EKSEMPLER = [
+    ("golden-crown", "Golden Crown", "Forslag til en restaurant i Horten", "Snurr bordet og finn nummeret ditt. Hele menyen blir til en lapp du kan lese opp i telefonen.",
+     "Gult dreiebord med tegnede kinesiske retter på blåhvite tallerkener, ved siden av navnet Golden Crown på plommelilla bunn", "gass"),
     ("svidd-gummi", "Svidd Gummi", "Gokarthall med bane du kan kjøre", "Forsiden er banen. Kjør en runde, svi litt gummi og ta med tida til bestillingen.",
      "Rødt gokart sladder gjennom en blå hårnålssving på oker gulv, over navnet Svidd Gummi", "gass booking"),
     ("styrtregn", "Styrtregn", "Regnjakker med nettbutikk", "Dra i værspaken og se jakka stå i storm. Fargen du velger, endrer hele siden.",
@@ -844,7 +846,7 @@ EKSEMPLER = [
      "Fargesterk blomstereng foran navnet Villvikke på gul bakgrunn", "gass butikk"),
 ]
 GRUPPER = [("gass", "Full gass"), ("rolig", "Rolig og enkelt"), ("butikk", "Nettbutikk"), ("booking", "Booking og billetter"), ("tjeneste", "Håndverk og tjenester")]
-TALLORD = {5: "fem", 6: "seks", 7: "sju", 8: "åtte", 9: "ni", 10: "ti", 11: "elleve", 12: "tolv"}
+TALLORD = {5: "fem", 6: "seks", 7: "sju", 8: "åtte", 9: "ni", 10: "ti", 11: "elleve", 12: "tolv", 13: "tretten"}
 ANTALL = TALLORD.get(len(EKSEMPLER), str(len(EKSEMPLER)))
 FORSIDE_EKSEMPLER = ["svidd-gummi", "styrtregn", "blekksol", "pannelugg", "subbass", "drapestopp"]
 # Hvilke tre eksempler som vises på tjenestesidene
@@ -1185,7 +1187,7 @@ def eksempel_side():
     n = {"path": "/eksempler/", "kort": "Eksempler", "title": "Eksempler på nettsider og nettbutikk · Bergverket",
          "desc": f"{ANTALL.capitalize()} nettsider du kan prøve: spill, 3D og lyd, og rolige sider for frisør, rørlegger og regnskap. Se hva vi kan lage til bedriften din.",
          "eyebrow": "Eksempler", "h1": f"{ANTALL.capitalize()} sider du kan prøve", "liste": True, "hel": True, "og": "/assets/eksempler/og.jpg", "dato": "2026-12-23",
-         "lead": "Noen gir full gass, andre holder seg i ro. Bedriftene er oppdiktede, men sidene virker på ordentlig, og alt du ser er laget i kode. Trykk deg inn og lek litt.",
+         "lead": "Noen gir full gass, andre holder seg i ro. Golden Crown er en ekte restaurant som har fått et forslag av oss. Resten av bedriftene er oppdiktede, men sidene virker på ordentlig, og alt du ser er laget i kode. Trykk deg inn og lek litt.",
          "body": f'''<section class="ex-side dark" aria-label="Konsepter">
   <div class="wrap">
 {eksempel_knapper()}

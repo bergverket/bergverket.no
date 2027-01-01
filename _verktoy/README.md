@@ -16,10 +16,10 @@
 
 ## Eksempler (konseptsider)
 - Hver konseptside ligger ferdig i `eksempler/<slug>/` og redigeres der. Listen på `/eksempler/` og forsiden lages fra `EKSEMPLER` i `lag_sider.py`.
-- Bedriftene er oppdiktede. Baren øverst og feltet nederst som sier det, skal stå. Sidene er `noindex` og skal ikke i sitemap.
+- Bedriftene er oppdiktede, bortsett fra Golden Crown, som er et forslag til en ekte restaurant. Baren øverst og feltet nederst som sier det, skal stå. Sidene er `noindex` og skal ikke i sitemap.
 - Film og bilder til listen ligger i `assets/eksempler/`. Åpne en konseptside med `?demo` og kall `window.__demo(t)` (t fra 0 til 6) for å filme på nytt.
 - Biblioteker ligger i `eksempler/lib/` (GSAP og three.js), ikke fra CDN.
-- Ny konseptside: legg mappa i `eksempler/`, legg den til i `EKSEMPLER` med grupper (`gass`, `rolig`, `butikk`, `booking`, `tjeneste`), og kjør `lag_sider.py`. Den oppdaterer `/eksempler/`, forsiden, tjenestesidene og «Neste: …» nederst på hver side. Tallet «12» i menyen og «tolv» i teksten på forsiden og i `llms.txt` endres for hånd.
+- Ny konseptside: legg mappa i `eksempler/`, legg den til i `EKSEMPLER` med grupper (`gass`, `rolig`, `butikk`, `booking`, `tjeneste`), og kjør `lag_sider.py`. Den oppdaterer `/eksempler/`, forsiden, tjenestesidene og «Neste: …» nederst på hver side. Tallet «13» i menyen og «tretten» i teksten på forsiden og i `llms.txt` endres for hånd.
 
 ## AI-søk
 - `/om/` er fasitsiden om hvem Bergverket er. Endres tjenester, sted eller folk, oppdater den, `ORG` i `lag_sider.py`, JSON-LD i `index.html` og `llms.txt` samtidig.
