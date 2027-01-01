@@ -1,9 +1,5 @@
-import { tegnRett } from './mat.js';
 const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
 const RETTER = $$('.rett');
-
-/* Det dekkede bordet på toppen */
-document.querySelectorAll('.duk canvas').forEach(c => tegnRett(c, c.dataset.rett, 760));
 
 /* Ringeknappene. Siden er et forslag, så de forklarer i stedet for å ringe. */
 $$('.ring').forEach(b => b.onclick = () => $('#ringdialog').showModal());
