@@ -4,134 +4,104 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Golden Crown i Horten · forslag fra Bergverket</title>
-<meta name="description" content="Et forslag til ny nettside for kinarestauranten Golden Crown i Horten, laget av Bergverket. Snurr bordet, finn nummeret og lag bestillingen.">
+<meta name="description" content="Et forslag til ny nettside for kinarestauranten Golden Crown i Horten, laget av Bergverket.">
 <meta name="robots" content="noindex, follow">
 <meta name="format-detection" content="telephone=no">
-<meta name="theme-color" content="#9a0062">
+<meta name="theme-color" content="#8f1414">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="preload" href="fonts/dela.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/pagella-bold.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/eksempler/lib/konsept.css">
 <link rel="stylesheet" href="style.css">
-<script>document.documentElement.classList.add('js')</script>
-<script type="module" src="main.js" onerror="document.documentElement.classList.remove('js')"></script>
+<script type="module" src="main.js"></script>
 </head>
 <body>
 <a class="hopp" href="#innhold">Hopp til innholdet</a>
 <div class="bv-bar"><p><b>Forslag fra Bergverket.</b> Ikke restaurantens egen side.</p><a href="/eksempler/">Alle eksempler</a></div>
 <main id="innhold">
 <section class="hero" aria-labelledby="tittel">
-  <nav class="topp" aria-label="Hovedmeny"><a href="#meny">Meny</a><a href="#lapp">Bestill</a><a href="#finn">Finn oss</a></nav>
-  <div class="venstre">
-    <h1 id="tittel">Golden Crown</h1>
-    <p class="under">Kinarestaurant i Storgata i Horten. Snurr bordet og finn nummeret ditt.</p>
-    <div class="valgt" id="valgt"><span class="nr" id="v-nr">69</span><p id="v-navn">Golden Crown chopsuey</p><p id="v-pris">268 kr</p></div>
-    <div class="knapper"><button class="knapp" type="button" id="leggtil">Legg på lappen</button><button class="pil" type="button" id="forrige" aria-label="Forrige rett"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 4l-8 8 8 8"/></svg></button><button class="pil" type="button" id="neste" aria-label="Neste rett"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4l8 8-8 8"/></svg></button></div>
-  </div>
-  <div class="bord" id="bord" aria-hidden="true"><div id="dreie"><canvas id="skive"></canvas></div></div>
+  <svg class="lykt v" viewBox="0 0 120 190" aria-hidden="true"><path d="M60 0v52" stroke="#8a6a1c" stroke-width="2.500"/><path d="M42 138v44M48 138v49M54 138v51M60 138v52M66 138v51M72 138v49M78 138v44" stroke="#c9962b" stroke-width="2"/><ellipse cx="60" cy="96" rx="54" ry="38" fill="#b81818"/><g fill="none" stroke="#8f1010" stroke-width="2"><ellipse cx="60" cy="96" rx="46" ry="36"/><ellipse cx="60" cy="96" rx="30" ry="36"/><ellipse cx="60" cy="96" rx="12" ry="36"/></g><path d="M36 54h48v8H36zM36 130h48v9H36z" fill="#dba93a"/></svg><svg class="lykt h" viewBox="0 0 120 190" aria-hidden="true"><path d="M60 0v52" stroke="#8a6a1c" stroke-width="2.500"/><path d="M42 138v44M48 138v49M54 138v51M60 138v52M66 138v51M72 138v49M78 138v44" stroke="#c9962b" stroke-width="2"/><ellipse cx="60" cy="96" rx="54" ry="38" fill="#b81818"/><g fill="none" stroke="#8f1010" stroke-width="2"><ellipse cx="60" cy="96" rx="46" ry="36"/><ellipse cx="60" cy="96" rx="30" ry="36"/><ellipse cx="60" cy="96" rx="12" ry="36"/></g><path d="M36 54h48v8H36zM36 130h48v9H36z" fill="#dba93a"/></svg>
+  <nav aria-label="Hovedmeny"><a href="#meny">Meny</a><a href="#finn">Finn oss</a></nav>
+  <h1 id="tittel">Golden Crown</h1>
+  <p class="under">Kinarestaurant i Horten siden 1999</p>
+  <p id="naa">Åpent fra kl. 15. Tirsdag er stengt.</p>
+  <img class="tallerken" src="tallerken.webp" srcset="tallerken-700.webp 700w, tallerken.webp 1300w" sizes="(max-width: 548px) 84vw, 460px" width="1300" height="1300" alt="Tegning av Golden Crown chopsuey på en hvit tallerken med blått mønster">
 </section>
-
-<div class="bestill">
-  <section id="meny" aria-labelledby="h-meny">
-    <h2 id="h-meny">Hele menyen</h2>
-    <p class="inn">Trykk på en rett, så havner den på lappen. Skal du hente maten selv, er det 15 % rabatt på alt.</p>
-    <div class="verktoy" id="verktoy" hidden>
-      <label class="vh" for="sok">Søk etter nummer eller rett</label><input id="sok" type="search" placeholder="Nummer eller rett" autocomplete="off">
-      <div class="styrke" role="group" aria-label="Hvor sterkt"><button type="button" data-c="" aria-pressed="true">Alt</button><button type="button" data-c="0" aria-pressed="false">Mildt</button><button type="button" data-c="1" aria-pressed="false">Litt sterkt</button><button type="button" data-c="2" aria-pressed="false">Sterkt</button></div>
-      <p id="treff" role="status"></p>
-    </div>
-    <p id="ingen" hidden>Fant ingen retter. Prøv et annet ord, eller velg «Alt».</p>
-    <div class="grupper">
+<section class="om" aria-label="Om oss"><p>Midt i Horten har vi servert tradisjonell mat fra Szechuan og Canton siden 1999. Du får også norske retter her, og barna har sin egen meny.</p></section>
+<section class="meny" id="meny" aria-labelledby="h-meny">
+  <h2 id="h-meny">Meny</h2>
+  <p class="inn">Ring 33 04 80 70 for å bestille. Tar du med maten hjem, får du 15 % rabatt.</p>
+  <div class="grupper">
 <section class="gruppe"><h3>Forretter</h3><ul>
-<li><button type="button" class="rett" data-nr="01" data-navn="Vårrull" data-mer="1 stk." data-chili="0" data-pris="68"><b>01</b><span>Vårrull<small>1 stk.</small></span><span class="pr"><span class="stk"></span> 68 kr</span></button></li>
-<li><button type="button" class="rett" data-nr="02" data-navn="Frityrstekte kongereker" data-mer="" data-chili="0" data-pris="128"><b>02</b><span>Frityrstekte kongereker</span><span class="pr"><span class="stk"></span> 128 kr</span></button></li>
-<li><button type="button" class="rett" data-nr="03" data-navn="Frityrstekt wonton" data-mer="" data-chili="0" data-pris="88"><b>03</b><span>Frityrstekt wonton</span><span class="pr"><span class="stk"></span> 88 kr</span></button></li>
-<li><button type="button" class="rett" data-nr="04" data-navn="Kyllingsuppe" data-mer="" data-chili="0" data-pris="88"><b>04</b><span>Kyllingsuppe</span><span class="pr"><span class="stk"></span> 88 kr</span></button></li>
-<li><button type="button" class="rett" data-nr="05" data-navn="Pekingsuppe" data-mer="" data-chili="1" data-pris="88"><b>05</b><span>Pekingsuppe<svg class="ch" viewBox="0 0 9 17" aria-hidden="true"><path d="M5 0h2L6.500 3C9 4 9 9 6 13 4.500 15 2.500 16.500 0 17 2.500 13 2 5 4.800 3z"/></svg><span class="vh">litt sterk</span></span><span class="pr"><span class="stk"></span> 88 kr</span></button></li>
-<li><button type="button" class="rett" data-nr="07" data-navn="Wontonsuppe" data-mer="" data-chili="0" data-pris="88"><b>07</b><span>Wontonsuppe</span><span class="pr"><span class="stk"></span> 88 kr</span></button></li>
-<li><button type="button" class="rett" data-nr="08" data-navn="Rekecocktail" data-mer="" data-chili="0" data-pris="128"><b>08</b><span>Rekecocktail</span><span class="pr"><span class="stk"></span> 128 kr</span></button></li>
+<li><span class="nr">01</span><span>Vårrull<small>1 stk.</small></span><span>68,–</span></li>
+<li><span class="nr">02</span><span>Frityrstekte kongereker</span><span>128,–</span></li>
+<li><span class="nr">03</span><span>Frityrstekt wonton</span><span>88,–</span></li>
+<li><span class="nr">04</span><span>Kyllingsuppe</span><span>88,–</span></li>
+<li><span class="nr">05</span><span>Pekingsuppe<svg class="ch" viewBox="0 0 9 17" aria-hidden="true"><path d="M5 0h2L6.500 3C9 4 9 9 6 13 4.500 15 2.500 16.500 0 17 2.500 13 2 5 4.800 3z"/></svg><span class="vh"> litt sterk</span></span><span>88,–</span></li>
+<li><span class="nr">07</span><span>Wontonsuppe</span><span>88,–</span></li>
+<li><span class="nr">08</span><span>Rekecocktail</span><span>128,–</span></li>
 </ul></section>
 <section class="gruppe"><h3>Nudler og ris</h3><ul>
-<li><button type="button" class="rett" data-nr="11" data-navn="Stekt ris med reker, skinke og egg" data-mer="" data-chili="0" data-pris="208"><b>11</b><span>Stekt ris med reker, skinke og egg</span><span class="pr"><span class="stk"></span> 208 kr</span></button></li>
-<li><button type="button" class="rett" data-nr="12" data-navn="Stekte nudler med biff" data-mer="" data-chili="0" data-pris="208"><b>12</b><span>Stekte nudler med biff</span><span class="pr"><span class="stk"></span> 208 kr</span></button></li>
-<li><button type="button" class="rett" data-nr="13" data-navn="Stekte nudler med kongereker" data-mer="" data-chili="0" data-pris="238"><b>13</b><span>Stekte nudler med kongereker</span><span class="pr"><span class="stk"></span> 238 kr</span></button></li>
+<li><span class="nr">11</span><span>Stekt ris med reker, skinke og egg</span><span>208,–</span></li>
+<li><span class="nr">12</span><span>Stekte nudler med biff</span><span>208,–</span></li>
+<li><span class="nr">13</span><span>Stekte nudler med kongereker</span><span>238,–</span></li>
 </ul></section>
 <section class="gruppe"><h3>Biff</h3><ul>
-<li><button type="button" class="rett" data-nr="21" data-navn="Biff med bambusskudd og sopp" data-mer="" data-chili="0" data-pris="238"><b>21</b><span>Biff med bambusskudd og sopp</span><span class="pr"><span class="stk"></span> 238 kr</span></button></li>
-<li><button type="button" class="rett" data-nr="22" data-navn="Biff med brokkoli" data-mer="I østersaus" data-chili="0" data-pris="238"><b>22</b><span>Biff med brokkoli<small>I østersaus</small></span><span class="pr"><span class="stk"></span> 238 kr</span></button></li>
-<li><button type="button" class="rett" data-nr="23" data-navn="Biff med løk i soyasaus" data-mer="" data-chili="0" data-pris="238"><b>23</b><span>Biff med løk i soyasaus</span><span class="pr"><span class="stk"></span> 238 kr</span></button></li>
-<li><button type="button" class="rett" data-nr="24" data-navn="Biff med løk i peppersaus" data-mer="" data-chili="1" data-pris="238"><b>24</b><span>Biff med løk i peppersaus<svg class="ch" viewBox="0 0 9 17" aria-hidden="true"><path d="M5 0h2L6.500 3C9 4 9 9 6 13 4.500 15 2.500 16.500 0 17 2.500 13 2 5 4.800 3z"/></svg><span class="vh">litt sterk</span></span><span class="pr"><span class="stk"></span> 238 kr</span></button></li>
-<li><button type="button" class="rett" data-nr="25" data-navn="Biff chopsuey" data-mer="" data-chili="0" data-pris="238"><b>25</b><span>Biff chopsuey</span><span class="pr"><span class="stk"></span> 238 kr</span></button></li>
-<li><button type="button" class="rett" data-nr="26" data-navn="Biff i karrisaus" data-mer="" data-chili="0" data-pris="238"><b>26</b><span>Biff i karrisaus</span><span class="pr"><span class="stk"></span> 238 kr</span></button></li>
-<li><button type="button" class="rett" data-nr="27" data-navn="Biff i satesaus" data-mer="" data-chili="1" data-pris="238"><b>27</b><span>Biff i satesaus<svg class="ch" viewBox="0 0 9 17" aria-hidden="true"><path d="M5 0h2L6.500 3C9 4 9 9 6 13 4.500 15 2.500 16.500 0 17 2.500 13 2 5 4.800 3z"/></svg><span class="vh">litt sterk</span></span><span class="pr"><span class="stk"></span> 238 kr</span></button></li>
-<li><button type="button" class="rett" data-nr="28" data-navn="Biff i szechuansaus" data-mer="" data-chili="2" data-pris="238"><b>28</b><span>Biff i szechuansaus<svg class="ch" viewBox="0 0 9 17" aria-hidden="true"><path d="M5 0h2L6.500 3C9 4 9 9 6 13 4.500 15 2.500 16.500 0 17 2.500 13 2 5 4.800 3z"/></svg><svg class="ch" viewBox="0 0 9 17" aria-hidden="true"><path d="M5 0h2L6.500 3C9 4 9 9 6 13 4.500 15 2.500 16.500 0 17 2.500 13 2 5 4.800 3z"/></svg><span class="vh">sterk</span></span><span class="pr"><span class="stk"></span> 238 kr</span></button></li>
-<li><button type="button" class="rett" data-nr="29" data-navn="Biff i malasaus" data-mer="" data-chili="2" data-pris="238"><b>29</b><span>Biff i malasaus<svg class="ch" viewBox="0 0 9 17" aria-hidden="true"><path d="M5 0h2L6.500 3C9 4 9 9 6 13 4.500 15 2.500 16.500 0 17 2.500 13 2 5 4.800 3z"/></svg><svg class="ch" viewBox="0 0 9 17" aria-hidden="true"><path d="M5 0h2L6.500 3C9 4 9 9 6 13 4.500 15 2.500 16.500 0 17 2.500 13 2 5 4.800 3z"/></svg><span class="vh">sterk</span></span><span class="pr"><span class="stk"></span> 238 kr</span></button></li>
-<li><button type="button" class="rett" data-nr="30" data-navn="Sursøt biff i varmplate" data-mer="" data-chili="0" data-pris="238"><b>30</b><span>Sursøt biff i varmplate</span><span class="pr"><span class="stk"></span> 238 kr</span></button></li>
+<li><span class="nr">21</span><span>Biff med bambusskudd og sopp</span><span>238,–</span></li>
+<li><span class="nr">22</span><span>Biff med brokkoli<small>I østersaus</small></span><span>238,–</span></li>
+<li><span class="nr">23</span><span>Biff med løk i soyasaus</span><span>238,–</span></li>
+<li><span class="nr">24</span><span>Biff med løk i peppersaus<svg class="ch" viewBox="0 0 9 17" aria-hidden="true"><path d="M5 0h2L6.500 3C9 4 9 9 6 13 4.500 15 2.500 16.500 0 17 2.500 13 2 5 4.800 3z"/></svg><span class="vh"> litt sterk</span></span><span>238,–</span></li>
+<li><span class="nr">25</span><span>Biff chopsuey</span><span>238,–</span></li>
+<li><span class="nr">26</span><span>Biff i karrisaus</span><span>238,–</span></li>
+<li><span class="nr">27</span><span>Biff i satesaus<svg class="ch" viewBox="0 0 9 17" aria-hidden="true"><path d="M5 0h2L6.500 3C9 4 9 9 6 13 4.500 15 2.500 16.500 0 17 2.500 13 2 5 4.800 3z"/></svg><span class="vh"> litt sterk</span></span><span>238,–</span></li>
+<li><span class="nr">28</span><span>Biff i szechuansaus<svg class="ch" viewBox="0 0 9 17" aria-hidden="true"><path d="M5 0h2L6.500 3C9 4 9 9 6 13 4.500 15 2.500 16.500 0 17 2.500 13 2 5 4.800 3z"/></svg><svg class="ch" viewBox="0 0 9 17" aria-hidden="true"><path d="M5 0h2L6.500 3C9 4 9 9 6 13 4.500 15 2.500 16.500 0 17 2.500 13 2 5 4.800 3z"/></svg><span class="vh"> sterk</span></span><span>238,–</span></li>
+<li><span class="nr">29</span><span>Biff i malasaus<svg class="ch" viewBox="0 0 9 17" aria-hidden="true"><path d="M5 0h2L6.500 3C9 4 9 9 6 13 4.500 15 2.500 16.500 0 17 2.500 13 2 5 4.800 3z"/></svg><svg class="ch" viewBox="0 0 9 17" aria-hidden="true"><path d="M5 0h2L6.500 3C9 4 9 9 6 13 4.500 15 2.500 16.500 0 17 2.500 13 2 5 4.800 3z"/></svg><span class="vh"> sterk</span></span><span>238,–</span></li>
+<li><span class="nr">30</span><span>Sursøt biff i varmplate</span><span>238,–</span></li>
 </ul></section>
 <section class="gruppe"><h3>Svinekjøtt</h3><ul>
-<li><button type="button" class="rett" data-nr="35" data-navn="Frityrstekt svinefilet med sursøt saus" data-mer="" data-chili="0" data-pris="238"><b>35</b><span>Frityrstekt svinefilet med sursøt saus</span><span class="pr"><span class="stk"></span> 238 kr</span></button></li>
-<li><button type="button" class="rett" data-nr="36" data-navn="Sursøt svinefilet i original oppskrift" data-mer="" data-chili="0" data-pris="238"><b>36</b><span>Sursøt svinefilet i original oppskrift</span><span class="pr"><span class="stk"></span> 238 kr</span></button></li>
+<li><span class="nr">35</span><span>Frityrstekt svinefilet med sursøt saus</span><span>238,–</span></li>
+<li><span class="nr">36</span><span>Sursøt svinefilet i original oppskrift</span><span>238,–</span></li>
 </ul></section>
 <section class="gruppe"><h3>And</h3><ul>
-<li><button type="button" class="rett" data-nr="39" data-navn="Pekingand med bambusskudd og sopp" data-mer="" data-chili="1" data-pris="268"><b>39</b><span>Pekingand med bambusskudd og sopp<svg class="ch" viewBox="0 0 9 17" aria-hidden="true"><path d="M5 0h2L6.500 3C9 4 9 9 6 13 4.500 15 2.500 16.500 0 17 2.500 13 2 5 4.800 3z"/></svg><span class="vh">litt sterk</span></span><span class="pr"><span class="stk"></span> 268 kr</span></button></li>
-<li><button type="button" class="rett" data-nr="40" data-navn="Frityrstekt and med sursøt saus" data-mer="" data-chili="0" data-pris="268"><b>40</b><span>Frityrstekt and med sursøt saus</span><span class="pr"><span class="stk"></span> 268 kr</span></button></li>
+<li><span class="nr">39</span><span>Pekingand med bambusskudd og sopp<svg class="ch" viewBox="0 0 9 17" aria-hidden="true"><path d="M5 0h2L6.500 3C9 4 9 9 6 13 4.500 15 2.500 16.500 0 17 2.500 13 2 5 4.800 3z"/></svg><span class="vh"> litt sterk</span></span><span>268,–</span></li>
+<li><span class="nr">40</span><span>Frityrstekt and med sursøt saus</span><span>268,–</span></li>
 </ul></section>
 <section class="gruppe"><h3>Kylling</h3><ul>
-<li><button type="button" class="rett" data-nr="44" data-navn="Frityrstekt kylling med sursøt saus" data-mer="" data-chili="0" data-pris="238"><b>44</b><span>Frityrstekt kylling med sursøt saus</span><span class="pr"><span class="stk"></span> 238 kr</span></button></li>
-<li><button type="button" class="rett" data-nr="45" data-navn="Kylling i karrisaus" data-mer="" data-chili="0" data-pris="238"><b>45</b><span>Kylling i karrisaus</span><span class="pr"><span class="stk"></span> 238 kr</span></button></li>
-<li><button type="button" class="rett" data-nr="46" data-navn="Kylling chopsuey" data-mer="" data-chili="0" data-pris="238"><b>46</b><span>Kylling chopsuey</span><span class="pr"><span class="stk"></span> 238 kr</span></button></li>
-<li><button type="button" class="rett" data-nr="47" data-navn="Kylling med cashewnøtter" data-mer="" data-chili="2" data-pris="248"><b>47</b><span>Kylling med cashewnøtter<svg class="ch" viewBox="0 0 9 17" aria-hidden="true"><path d="M5 0h2L6.500 3C9 4 9 9 6 13 4.500 15 2.500 16.500 0 17 2.500 13 2 5 4.800 3z"/></svg><svg class="ch" viewBox="0 0 9 17" aria-hidden="true"><path d="M5 0h2L6.500 3C9 4 9 9 6 13 4.500 15 2.500 16.500 0 17 2.500 13 2 5 4.800 3z"/></svg><span class="vh">sterk</span></span><span class="pr"><span class="stk"></span> 248 kr</span></button></li>
-<li><button type="button" class="rett" data-nr="48" data-navn="Kylling med ananas i sursøt saus" data-mer="" data-chili="0" data-pris="238"><b>48</b><span>Kylling med ananas i sursøt saus</span><span class="pr"><span class="stk"></span> 238 kr</span></button></li>
-<li><button type="button" class="rett" data-nr="49" data-navn="Kylling i szechuansaus" data-mer="" data-chili="2" data-pris="238"><b>49</b><span>Kylling i szechuansaus<svg class="ch" viewBox="0 0 9 17" aria-hidden="true"><path d="M5 0h2L6.500 3C9 4 9 9 6 13 4.500 15 2.500 16.500 0 17 2.500 13 2 5 4.800 3z"/></svg><svg class="ch" viewBox="0 0 9 17" aria-hidden="true"><path d="M5 0h2L6.500 3C9 4 9 9 6 13 4.500 15 2.500 16.500 0 17 2.500 13 2 5 4.800 3z"/></svg><span class="vh">sterk</span></span><span class="pr"><span class="stk"></span> 238 kr</span></button></li>
+<li><span class="nr">44</span><span>Frityrstekt kylling med sursøt saus</span><span>238,–</span></li>
+<li><span class="nr">45</span><span>Kylling i karrisaus</span><span>238,–</span></li>
+<li><span class="nr">46</span><span>Kylling chopsuey</span><span>238,–</span></li>
+<li><span class="nr">47</span><span>Kylling med cashewnøtter<svg class="ch" viewBox="0 0 9 17" aria-hidden="true"><path d="M5 0h2L6.500 3C9 4 9 9 6 13 4.500 15 2.500 16.500 0 17 2.500 13 2 5 4.800 3z"/></svg><svg class="ch" viewBox="0 0 9 17" aria-hidden="true"><path d="M5 0h2L6.500 3C9 4 9 9 6 13 4.500 15 2.500 16.500 0 17 2.500 13 2 5 4.800 3z"/></svg><span class="vh"> sterk</span></span><span>248,–</span></li>
+<li><span class="nr">48</span><span>Kylling med ananas i sursøt saus</span><span>238,–</span></li>
+<li><span class="nr">49</span><span>Kylling i szechuansaus<svg class="ch" viewBox="0 0 9 17" aria-hidden="true"><path d="M5 0h2L6.500 3C9 4 9 9 6 13 4.500 15 2.500 16.500 0 17 2.500 13 2 5 4.800 3z"/></svg><svg class="ch" viewBox="0 0 9 17" aria-hidden="true"><path d="M5 0h2L6.500 3C9 4 9 9 6 13 4.500 15 2.500 16.500 0 17 2.500 13 2 5 4.800 3z"/></svg><span class="vh"> sterk</span></span><span>238,–</span></li>
 </ul></section>
 <section class="gruppe"><h3>Skalldyr</h3><ul>
-<li><button type="button" class="rett" data-nr="55" data-navn="Frityrstekte kongereker med sursøt saus" data-mer="" data-chili="0" data-pris="258"><b>55</b><span>Frityrstekte kongereker med sursøt saus</span><span class="pr"><span class="stk"></span> 258 kr</span></button></li>
-<li><button type="button" class="rett" data-nr="56" data-navn="Kongereker med cashewnøtter" data-mer="" data-chili="2" data-pris="268"><b>56</b><span>Kongereker med cashewnøtter<svg class="ch" viewBox="0 0 9 17" aria-hidden="true"><path d="M5 0h2L6.500 3C9 4 9 9 6 13 4.500 15 2.500 16.500 0 17 2.500 13 2 5 4.800 3z"/></svg><svg class="ch" viewBox="0 0 9 17" aria-hidden="true"><path d="M5 0h2L6.500 3C9 4 9 9 6 13 4.500 15 2.500 16.500 0 17 2.500 13 2 5 4.800 3z"/></svg><span class="vh">sterk</span></span><span class="pr"><span class="stk"></span> 268 kr</span></button></li>
-<li><button type="button" class="rett" data-nr="57" data-navn="Kongereker i karrisaus" data-mer="" data-chili="0" data-pris="258"><b>57</b><span>Kongereker i karrisaus</span><span class="pr"><span class="stk"></span> 258 kr</span></button></li>
-<li><button type="button" class="rett" data-nr="58" data-navn="Kongereker med brokkoli i hvitløksaus" data-mer="" data-chili="0" data-pris="258"><b>58</b><span>Kongereker med brokkoli i hvitløksaus</span><span class="pr"><span class="stk"></span> 258 kr</span></button></li>
-<li><button type="button" class="rett" data-nr="59" data-navn="Kongereker i szechuansaus" data-mer="" data-chili="2" data-pris="258"><b>59</b><span>Kongereker i szechuansaus<svg class="ch" viewBox="0 0 9 17" aria-hidden="true"><path d="M5 0h2L6.500 3C9 4 9 9 6 13 4.500 15 2.500 16.500 0 17 2.500 13 2 5 4.800 3z"/></svg><svg class="ch" viewBox="0 0 9 17" aria-hidden="true"><path d="M5 0h2L6.500 3C9 4 9 9 6 13 4.500 15 2.500 16.500 0 17 2.500 13 2 5 4.800 3z"/></svg><span class="vh">sterk</span></span><span class="pr"><span class="stk"></span> 258 kr</span></button></li>
-<li><button type="button" class="rett" data-nr="60" data-navn="Hummer og kongereker i hvitløksaus" data-mer="" data-chili="1" data-pris="368"><b>60</b><span>Hummer og kongereker i hvitløksaus<svg class="ch" viewBox="0 0 9 17" aria-hidden="true"><path d="M5 0h2L6.500 3C9 4 9 9 6 13 4.500 15 2.500 16.500 0 17 2.500 13 2 5 4.800 3z"/></svg><span class="vh">litt sterk</span></span><span class="pr"><span class="stk"></span> 368 kr</span></button></li>
+<li><span class="nr">55</span><span>Frityrstekte kongereker med sursøt saus</span><span>258,–</span></li>
+<li><span class="nr">56</span><span>Kongereker med cashewnøtter<svg class="ch" viewBox="0 0 9 17" aria-hidden="true"><path d="M5 0h2L6.500 3C9 4 9 9 6 13 4.500 15 2.500 16.500 0 17 2.500 13 2 5 4.800 3z"/></svg><svg class="ch" viewBox="0 0 9 17" aria-hidden="true"><path d="M5 0h2L6.500 3C9 4 9 9 6 13 4.500 15 2.500 16.500 0 17 2.500 13 2 5 4.800 3z"/></svg><span class="vh"> sterk</span></span><span>268,–</span></li>
+<li><span class="nr">57</span><span>Kongereker i karrisaus</span><span>258,–</span></li>
+<li><span class="nr">58</span><span>Kongereker med brokkoli i hvitløksaus</span><span>258,–</span></li>
+<li><span class="nr">59</span><span>Kongereker i szechuansaus<svg class="ch" viewBox="0 0 9 17" aria-hidden="true"><path d="M5 0h2L6.500 3C9 4 9 9 6 13 4.500 15 2.500 16.500 0 17 2.500 13 2 5 4.800 3z"/></svg><svg class="ch" viewBox="0 0 9 17" aria-hidden="true"><path d="M5 0h2L6.500 3C9 4 9 9 6 13 4.500 15 2.500 16.500 0 17 2.500 13 2 5 4.800 3z"/></svg><span class="vh"> sterk</span></span><span>258,–</span></li>
+<li><span class="nr">60</span><span>Hummer og kongereker i hvitløksaus<svg class="ch" viewBox="0 0 9 17" aria-hidden="true"><path d="M5 0h2L6.500 3C9 4 9 9 6 13 4.500 15 2.500 16.500 0 17 2.500 13 2 5 4.800 3z"/></svg><span class="vh"> litt sterk</span></span><span>368,–</span></li>
 </ul></section>
 <section class="gruppe"><h3>Spesialiteter</h3><ul>
-<li><button type="button" class="rett" data-nr="64" data-navn="Fiskefilet i varmplate i hvitløksaus" data-mer="" data-chili="1" data-pris="268"><b>64</b><span>Fiskefilet i varmplate i hvitløksaus<svg class="ch" viewBox="0 0 9 17" aria-hidden="true"><path d="M5 0h2L6.500 3C9 4 9 9 6 13 4.500 15 2.500 16.500 0 17 2.500 13 2 5 4.800 3z"/></svg><span class="vh">litt sterk</span></span><span class="pr"><span class="stk"></span> 268 kr</span></button></li>
-<li><button type="button" class="rett" data-nr="65" data-navn="Mørnet kyllingfilet i varmplate" data-mer="" data-chili="0" data-pris="258"><b>65</b><span>Mørnet kyllingfilet i varmplate</span><span class="pr"><span class="stk"></span> 258 kr</span></button></li>
-<li><button type="button" class="rett" data-nr="66" data-navn="Mørnet biff i varmplate" data-mer="" data-chili="0" data-pris="258"><b>66</b><span>Mørnet biff i varmplate</span><span class="pr"><span class="stk"></span> 258 kr</span></button></li>
-<li><button type="button" class="rett" data-nr="67" data-navn="Lammestrimler i varmplate" data-mer="" data-chili="0" data-pris="258"><b>67</b><span>Lammestrimler i varmplate</span><span class="pr"><span class="stk"></span> 258 kr</span></button></li>
-<li><button type="button" class="rett" data-nr="68" data-navn="Muntre familien" data-mer="Biff, kylling og svinefilet" data-chili="0" data-pris="248"><b>68</b><span>Muntre familien<small>Biff, kylling og svinefilet</small></span><span class="pr"><span class="stk"></span> 248 kr</span></button></li>
-<li><button type="button" class="rett" data-nr="69" data-navn="Golden Crown chopsuey" data-mer="Wok med and, forskjellig kjøtt og kongereker" data-chili="2" data-pris="268"><b>69</b><span>Golden Crown chopsuey<svg class="ch" viewBox="0 0 9 17" aria-hidden="true"><path d="M5 0h2L6.500 3C9 4 9 9 6 13 4.500 15 2.500 16.500 0 17 2.500 13 2 5 4.800 3z"/></svg><svg class="ch" viewBox="0 0 9 17" aria-hidden="true"><path d="M5 0h2L6.500 3C9 4 9 9 6 13 4.500 15 2.500 16.500 0 17 2.500 13 2 5 4.800 3z"/></svg><span class="vh">sterk</span><small>Wok med and, forskjellig kjøtt og kongereker</small></span><span class="pr"><span class="stk"></span> 268 kr</span></button></li>
-<li><button type="button" class="rett" data-nr="70" data-navn="Skalldyr med akkar i szechuansaus" data-mer="" data-chili="2" data-pris="268"><b>70</b><span>Skalldyr med akkar i szechuansaus<svg class="ch" viewBox="0 0 9 17" aria-hidden="true"><path d="M5 0h2L6.500 3C9 4 9 9 6 13 4.500 15 2.500 16.500 0 17 2.500 13 2 5 4.800 3z"/></svg><svg class="ch" viewBox="0 0 9 17" aria-hidden="true"><path d="M5 0h2L6.500 3C9 4 9 9 6 13 4.500 15 2.500 16.500 0 17 2.500 13 2 5 4.800 3z"/></svg><span class="vh">sterk</span></span><span class="pr"><span class="stk"></span> 268 kr</span></button></li>
-<li><button type="button" class="rett" data-nr="71" data-navn="Skalldyr med akkar i hvitløk- og ingefærsaus" data-mer="" data-chili="2" data-pris="268"><b>71</b><span>Skalldyr med akkar i hvitløk- og ingefærsaus<svg class="ch" viewBox="0 0 9 17" aria-hidden="true"><path d="M5 0h2L6.500 3C9 4 9 9 6 13 4.500 15 2.500 16.500 0 17 2.500 13 2 5 4.800 3z"/></svg><svg class="ch" viewBox="0 0 9 17" aria-hidden="true"><path d="M5 0h2L6.500 3C9 4 9 9 6 13 4.500 15 2.500 16.500 0 17 2.500 13 2 5 4.800 3z"/></svg><span class="vh">sterk</span></span><span class="pr"><span class="stk"></span> 268 kr</span></button></li>
-<li><button type="button" class="rett" data-nr="72" data-navn="Fiskefilet i sachasaus" data-mer="" data-chili="2" data-pris="268"><b>72</b><span>Fiskefilet i sachasaus<svg class="ch" viewBox="0 0 9 17" aria-hidden="true"><path d="M5 0h2L6.500 3C9 4 9 9 6 13 4.500 15 2.500 16.500 0 17 2.500 13 2 5 4.800 3z"/></svg><svg class="ch" viewBox="0 0 9 17" aria-hidden="true"><path d="M5 0h2L6.500 3C9 4 9 9 6 13 4.500 15 2.500 16.500 0 17 2.500 13 2 5 4.800 3z"/></svg><span class="vh">sterk</span></span><span class="pr"><span class="stk"></span> 268 kr</span></button></li>
-<li><button type="button" class="rett" data-nr="73" data-navn="Kongereker i sachasaus" data-mer="" data-chili="2" data-pris="268"><b>73</b><span>Kongereker i sachasaus<svg class="ch" viewBox="0 0 9 17" aria-hidden="true"><path d="M5 0h2L6.500 3C9 4 9 9 6 13 4.500 15 2.500 16.500 0 17 2.500 13 2 5 4.800 3z"/></svg><svg class="ch" viewBox="0 0 9 17" aria-hidden="true"><path d="M5 0h2L6.500 3C9 4 9 9 6 13 4.500 15 2.500 16.500 0 17 2.500 13 2 5 4.800 3z"/></svg><span class="vh">sterk</span></span><span class="pr"><span class="stk"></span> 268 kr</span></button></li>
-<li><button type="button" class="rett" data-nr="74" data-navn="Kongereker og kylling i rød karrisaus" data-mer="" data-chili="2" data-pris="268"><b>74</b><span>Kongereker og kylling i rød karrisaus<svg class="ch" viewBox="0 0 9 17" aria-hidden="true"><path d="M5 0h2L6.500 3C9 4 9 9 6 13 4.500 15 2.500 16.500 0 17 2.500 13 2 5 4.800 3z"/></svg><svg class="ch" viewBox="0 0 9 17" aria-hidden="true"><path d="M5 0h2L6.500 3C9 4 9 9 6 13 4.500 15 2.500 16.500 0 17 2.500 13 2 5 4.800 3z"/></svg><span class="vh">sterk</span></span><span class="pr"><span class="stk"></span> 268 kr</span></button></li>
+<li><span class="nr">64</span><span>Fiskefilet i varmplate i hvitløksaus<svg class="ch" viewBox="0 0 9 17" aria-hidden="true"><path d="M5 0h2L6.500 3C9 4 9 9 6 13 4.500 15 2.500 16.500 0 17 2.500 13 2 5 4.800 3z"/></svg><span class="vh"> litt sterk</span></span><span>268,–</span></li>
+<li><span class="nr">65</span><span>Mørnet kyllingfilet i varmplate</span><span>258,–</span></li>
+<li><span class="nr">66</span><span>Mørnet biff i varmplate</span><span>258,–</span></li>
+<li><span class="nr">67</span><span>Lammestrimler i varmplate</span><span>258,–</span></li>
+<li><span class="nr">68</span><span>Muntre familien<small>Biff, kylling og svinefilet</small></span><span>248,–</span></li>
+<li><span class="nr">69</span><span>Golden Crown chopsuey<svg class="ch" viewBox="0 0 9 17" aria-hidden="true"><path d="M5 0h2L6.500 3C9 4 9 9 6 13 4.500 15 2.500 16.500 0 17 2.500 13 2 5 4.800 3z"/></svg><svg class="ch" viewBox="0 0 9 17" aria-hidden="true"><path d="M5 0h2L6.500 3C9 4 9 9 6 13 4.500 15 2.500 16.500 0 17 2.500 13 2 5 4.800 3z"/></svg><span class="vh"> sterk</span><small>Wok med and, forskjellig kjøtt og kongereker</small></span><span>268,–</span></li>
+<li><span class="nr">70</span><span>Skalldyr med akkar i szechuansaus<svg class="ch" viewBox="0 0 9 17" aria-hidden="true"><path d="M5 0h2L6.500 3C9 4 9 9 6 13 4.500 15 2.500 16.500 0 17 2.500 13 2 5 4.800 3z"/></svg><svg class="ch" viewBox="0 0 9 17" aria-hidden="true"><path d="M5 0h2L6.500 3C9 4 9 9 6 13 4.500 15 2.500 16.500 0 17 2.500 13 2 5 4.800 3z"/></svg><span class="vh"> sterk</span></span><span>268,–</span></li>
+<li><span class="nr">71</span><span>Skalldyr med akkar i hvitløk- og ingefærsaus<svg class="ch" viewBox="0 0 9 17" aria-hidden="true"><path d="M5 0h2L6.500 3C9 4 9 9 6 13 4.500 15 2.500 16.500 0 17 2.500 13 2 5 4.800 3z"/></svg><svg class="ch" viewBox="0 0 9 17" aria-hidden="true"><path d="M5 0h2L6.500 3C9 4 9 9 6 13 4.500 15 2.500 16.500 0 17 2.500 13 2 5 4.800 3z"/></svg><span class="vh"> sterk</span></span><span>268,–</span></li>
+<li><span class="nr">72</span><span>Fiskefilet i sachasaus<svg class="ch" viewBox="0 0 9 17" aria-hidden="true"><path d="M5 0h2L6.500 3C9 4 9 9 6 13 4.500 15 2.500 16.500 0 17 2.500 13 2 5 4.800 3z"/></svg><svg class="ch" viewBox="0 0 9 17" aria-hidden="true"><path d="M5 0h2L6.500 3C9 4 9 9 6 13 4.500 15 2.500 16.500 0 17 2.500 13 2 5 4.800 3z"/></svg><span class="vh"> sterk</span></span><span>268,–</span></li>
+<li><span class="nr">73</span><span>Kongereker i sachasaus<svg class="ch" viewBox="0 0 9 17" aria-hidden="true"><path d="M5 0h2L6.500 3C9 4 9 9 6 13 4.500 15 2.500 16.500 0 17 2.500 13 2 5 4.800 3z"/></svg><svg class="ch" viewBox="0 0 9 17" aria-hidden="true"><path d="M5 0h2L6.500 3C9 4 9 9 6 13 4.500 15 2.500 16.500 0 17 2.500 13 2 5 4.800 3z"/></svg><span class="vh"> sterk</span></span><span>268,–</span></li>
+<li><span class="nr">74</span><span>Kongereker og kylling i rød karrisaus<svg class="ch" viewBox="0 0 9 17" aria-hidden="true"><path d="M5 0h2L6.500 3C9 4 9 9 6 13 4.500 15 2.500 16.500 0 17 2.500 13 2 5 4.800 3z"/></svg><svg class="ch" viewBox="0 0 9 17" aria-hidden="true"><path d="M5 0h2L6.500 3C9 4 9 9 6 13 4.500 15 2.500 16.500 0 17 2.500 13 2 5 4.800 3z"/></svg><span class="vh"> sterk</span></span><span>268,–</span></li>
 </ul></section>
-    </div>
-    <p class="liten">Har du allergi, si ifra når du bestiller. Allergenene står merket på menyen på <a href="https://goldencrown.no/meny.html">goldencrown.no</a>.</p>
-  </section>
-  <aside class="lapp tom" id="lapp" aria-labelledby="h-lapp">
-    <h2 id="h-lapp" tabindex="-1">Lappen din</h2>
-    <fieldset class="hvor"><legend class="vh">Hvor skal du spise?</legend><label><input type="radio" name="hvor" value="hente" checked><span>Hente</span></label><label><input type="radio" name="hvor" value="der"><span>Spise der</span></label></fieldset>
-    <p class="tomt">Ingenting her ennå. Trykk på en rett i menyen.</p>
-    <ul id="linjer"></ul>
-    <div class="full">
-      <dl class="sum"><div id="rabatt"><dt>15 % for henting</dt><dd id="avslag"></dd></div><div class="vh"><dt>Før rabatt</dt><dd id="sum"></dd></div><div class="tot"><dt>Å betale</dt><dd id="total"></dd></div></dl>
-      <div class="replikk"><h3 id="replikk-h"></h3><p id="replikk"></p></div>
-      <button class="knapp" type="button" id="ring">Ring 33 04 80 70</button>
-      <button class="tekstknapp" type="button" id="kopier">Kopier lappen</button>
-    </div>
-  </aside>
-</div>
-
-<section class="om"><div><h2>Szechuan og Canton i Horten siden 1999</h2><p>Her får du kinesiske og norske retter, og barna har sin egen meny. Husets spesialrett er nummer 69, Golden Crown chopsuey.</p></div></section>
-
+  </div>
+  <div class="merk"><p><svg class="ch" viewBox="0 0 9 17" aria-hidden="true"><path d="M5 0h2L6.500 3C9 4 9 9 6 13 4.500 15 2.500 16.500 0 17 2.500 13 2 5 4.800 3z"/></svg>litt sterk &nbsp; <svg class="ch" viewBox="0 0 9 17" aria-hidden="true"><path d="M5 0h2L6.500 3C9 4 9 9 6 13 4.500 15 2.500 16.500 0 17 2.500 13 2 5 4.800 3z"/></svg><svg class="ch" viewBox="0 0 9 17" aria-hidden="true"><path d="M5 0h2L6.500 3C9 4 9 9 6 13 4.500 15 2.500 16.500 0 17 2.500 13 2 5 4.800 3z"/></svg>sterk</p><p>Alle vårrullene inneholder melkeprodukter. Har du allergi, si ifra når du bestiller. Allergenene for hver rett står på menyen på <a href="https://goldencrown.no/meny.html">goldencrown.no</a>.</p></div>
+</section>
 <section class="finn" id="finn" aria-labelledby="h-finn"><div>
-  <svg class="kart" viewBox="0 0 600 560" role="img" aria-label="Kart: Golden Crown ligger i Storgata på hjørnet ved Torggata, skrått overfor Horten torv"><g fill="#fff2bd"><path d="M0 0h262v200H0zM50 244h212v88H50zM0 404h262v156H0zM354 0h76v116h76v64H354zM354 250h152v66h-76v244h-76z"/></g><path fill="#9a0062" d="M354 250h152v66h-76v34h-76z"/><path fill="#ffcf1f" d="m370 306-7-37 16 13 13-21 13 21 16-13-7 37z"/><g font-family="Familjen, sans-serif" font-weight="700" font-size="25" fill="#4b0031"><text x="28" y="48">Horten torv</text><text x="452" y="224">Torggata</text><text x="28" y="377">Skippergata</text><text transform="translate(317 530) rotate(-90)">Storgata</text></g></svg>
-  <div><h2 id="h-finn">Rett ved torvet</h2><p class="adr">Storgata 17, 3183 Horten<br>Telefon 33 04 80 70</p>
-  <p id="naa"></p><table id="tider"><caption class="vh">Åpningstider</caption><tbody><tr><th scope="row">Mandag</th><td>15.00–22.00</td></tr><tr><th scope="row">Tirsdag</th><td>Stengt</td></tr><tr><th scope="row">Onsdag</th><td>15.00–22.00</td></tr><tr><th scope="row">Torsdag</th><td>15.00–22.00</td></tr><tr><th scope="row">Fredag</th><td>15.00–22.00</td></tr><tr><th scope="row">Lørdag</th><td>15.00–22.00</td></tr><tr><th scope="row">Søndag</th><td>15.00–22.00</td></tr></tbody></table><p class="liten">Kjøkkenet stenger 45 minutter før. Tidene kan være annerledes på helligdager.</p></div>
+  <div><h2 id="h-finn">Velkommen til oss</h2><p>Storgata 17, 3183 Horten<br>På hjørnet ved Torggata, rett ved torvet</p><p>Telefon 33 04 80 70</p></div>
+  <div><table id="tider"><caption class="vh">Åpningstider</caption><tbody><tr><th scope="row">Mandag</th><td>15.00–22.00</td></tr><tr><th scope="row">Tirsdag</th><td>Stengt</td></tr><tr><th scope="row">Onsdag</th><td>15.00–22.00</td></tr><tr><th scope="row">Torsdag</th><td>15.00–22.00</td></tr><tr><th scope="row">Fredag</th><td>15.00–22.00</td></tr><tr><th scope="row">Lørdag</th><td>15.00–22.00</td></tr><tr><th scope="row">Søndag</th><td>15.00–22.00</td></tr></tbody></table><p class="liten">Kjøkkenet stenger 45 minutter før. Tidene kan være annerledes på helligdager.</p></div>
 </div></section>
 </main>
-<a id="bunn" href="#lapp" hidden><span id="b-ant"></span><span>Se lappen</span><span id="b-sum"></span></a>
-<p class="vh" id="si" role="status"></p>
-<dialog id="ringdialog" aria-labelledby="rd-t"><h2 id="rd-t">Her ville det ringt</h2><p>Dette er et forslag, så knappen ringer ikke til restauranten. Vil du faktisk bestille, finner du Golden Crown på <a href="https://goldencrown.no/">goldencrown.no</a>.</p><form method="dialog"><button class="knapp">Skjønner</button></form></dialog>
-<aside class="bv-end" aria-label="Om forslaget"><p><b>Vil du ha noe sånt til din bedrift?</b>Golden Crown finnes på ordentlig, men dette er bare et forslag fra oss. Retter, priser og tider er hentet fra goldencrown.no 1. januar 2027, og rettene på bordet er tegnet.</p><div><a href="/#kontakt">Start et prosjekt</a><a href="/eksempler/svidd-gummi/">Neste: Svidd Gummi</a></div></aside>
+<aside class="bv-end" aria-label="Om forslaget"><p><b>Vil du ha noe sånt til din bedrift?</b>Golden Crown finnes på ordentlig, men dette er bare et forslag fra oss. Retter, priser og tider er hentet fra goldencrown.no 1. januar 2027, og tallerkenen er tegnet.</p><div><a href="/#kontakt">Start et prosjekt</a><a href="/eksempler/svidd-gummi/">Neste: Svidd Gummi</a></div></aside>
 </body>
 </html>
