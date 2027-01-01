@@ -818,8 +818,8 @@ SIDER = SIDER + ART_SIDER
 # Bedriftene er oppdiktede, og det skal alltid stå tydelig. Unntak: Golden Crown er en ekte restaurant og merkes som et forslag. Rekkefølgen her er rekkefølgen på siden.
 # Felt: slug, navn, hva det er, én setning, alt-tekst, grupper (nøklene i GRUPPER, for knappene på /eksempler/).
 EKSEMPLER = [
-    ("golden-crown", "Golden Crown", "Forslag til en restaurant i Horten", "Rolig side for en kinarestaurant fra 1999. Hele menyen ligger framme, og du ser om det er åpent nå.",
-     "To røde lykter på hver side av navnet Golden Crown, over en tegnet tallerken chopsuey med blått mønster", "rolig"),
+    ("golden-crown", "Golden Crown", "Forslag til en restaurant i Horten", "Kinarestaurant fra 1999. Finn nummeret på menyen og ring inn bestillingen.",
+     "Navnet Golden Crown i gult på plommelilla, ved siden av et gult bord med tegnede retter på blåhvite tallerkener", "rolig"),
     ("svidd-gummi", "Svidd Gummi", "Gokarthall med bane du kan kjøre", "Forsiden er banen. Kjør en runde, svi litt gummi og ta med tida til bestillingen.",
      "Rødt gokart sladder gjennom en blå hårnålssving på oker gulv, over navnet Svidd Gummi", "gass booking"),
     ("styrtregn", "Styrtregn", "Regnjakker med nettbutikk", "Dra i værspaken og se jakka stå i storm. Fargen du velger, endrer hele siden.",
