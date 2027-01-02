@@ -38,7 +38,7 @@ TJENESTER = [
 SIDER = [
  {
   "path": "/nettbutikk-shopify/",
-  "dato": "2026-12-29",
+  "dato": "2027-01-02",
   "kort": "Nettbutikk i Shopify",
   "title": "Nettbutikk i Shopify · Bergverket nettbyrå",
   "desc": "Vi lager nettbutikker i Shopify for små bedrifter i hele Norge: design, vareimport, Vipps og kort, frakt og vilkår på norsk. Første prat er uforpliktende.",
@@ -99,7 +99,7 @@ SIDER = [
 </ol>
 
 <h2>Eksempel: On the Record</h2>
-<p>Platesjappa On the Record i Trondheim ville selge brukte plater på nett ved siden av butikken. Vi bygde nettbutikken i Shopify fra bunnen, med eget tema, over 200 plater lagt inn fra bilder og regneark, og kortbetaling, frakt og vilkår på norsk. Butikken åpnet kvelden 1. desember 2026, med offisiell åpning 2. desember.</p>
+<p>Platesjappa On the Record i Trondheim ville selge brukte plater på nett ved siden av butikken. Vi bygde nettbutikken i Shopify fra bunnen, med eget tema, over 700 plater lagt inn fra bilder og regneark, og kortbetaling, frakt og vilkår på norsk. Butikken åpnet kvelden 1. desember 2026, med offisiell åpning 2. desember.</p>
 """,
   "faq": [
    ("Hva koster en nettbutikk i Shopify hos Bergverket?", "Fra 19 900 kr eks. mva med ferdig tema, opptil omtrent 100 varer, betaling, frakt og vilkår. Et eget tema med vareimport starter på 34 900 kr. Shopify, apper og domene betaler du selv."),
@@ -191,7 +191,7 @@ SIDER = [
  },
  {
   "path": "/automatisering/",
-  "dato": "2026-12-29",
+  "dato": "2027-01-02",
   "kort": "Automatisering",
   "title": "AI-agenter og automatisering for små bedrifter · Bergverket",
   "desc": "AI-agenter som skriver produkttekster, legger inn varer, sjekker butikken og sender ukesrapport. Et menneske godkjenner alt. Bergverket, nettbyrå i Stavanger.",
@@ -213,7 +213,7 @@ SIDER = [
 </table>
 
 <h2>Slik så det ut for On the Record</h2>
-<p>Platesjappa <a href="/arbeid/on-the-record/">On the Record i Trondheim</a> skulle ha over 200 brukte plater på nett, og nesten alle var enkelteksemplarer. Det gikk slik:</p>
+<p>Platesjappa <a href="/arbeid/on-the-record/">On the Record i Trondheim</a> har fått over 700 plater på nett, og nesten alle er enkelteksemplarer. Det gikk slik:</p>
 <ol>
 <li>Platene kom i bunker, med bilder og opplysninger fra sjappa.</li>
 <li>Agenter leste artist, tittel og format, og skrev produkttekst, kategori og søketittel.</li>
@@ -417,7 +417,7 @@ SIDER = [
 
  ,{
   "path": "/nettbutikk-stavanger/",
-  "dato": "2026-12-29",
+  "dato": "2027-01-02",
   "kort": "Nettbutikk i Stavanger",
   "title": "Nettbutikk i Stavanger · Shopify med Vipps · Bergverket",
   "desc": "Trenger du nettbutikk i Stavanger? Bergverket lager nettbutikker i Shopify for små butikker, med Vipps, frakt, kasse og lager koblet sammen. Du eier alt selv.",
@@ -451,7 +451,7 @@ SIDER = [
 </table>
 
 <h2>En butikk vi har laget</h2>
-<p>Platesjappa <a href="/arbeid/on-the-record/">On the Record</a> selger brukte plater i Trondheim. Vi bygde nettbutikken i Shopify og la inn over 200 plater fra bilder og regneark. Salg i sjappa og på nett går i samme system. Butikken åpnet i desember 2026, og du finner den på <a href="https://ontherecord.no" rel="noopener">ontherecord.no</a>.</p>
+<p>Platesjappa <a href="/arbeid/on-the-record/">On the Record</a> selger brukte plater i Trondheim. Vi bygde nettbutikken i Shopify og la inn over 700 plater fra bilder og regneark. Salg i sjappa og på nett går i samme system. Butikken åpnet i desember 2026, og du finner den på <a href="https://ontherecord.no" rel="noopener">ontherecord.no</a>.</p>
 
 <h2>Pris</h2>
 <table>
@@ -759,7 +759,7 @@ CASES = [
   "path": "/arbeid/on-the-record/",
   "kort": "On the Record",
   "title": "Case: nettbutikk for platesjappa On the Record · Bergverket",
-  "desc": "Slik bygde vi nettbutikken i Shopify for platesjappa On the Record i Trondheim: eget tema, over 200 brukte plater lagt inn fra bilder, kasse og butikk i samme system.",
+  "desc": "Slik bygde vi nettbutikken i Shopify for platesjappa On the Record i Trondheim: eget tema, over 700 plater lagt inn fra bilder, kasse og butikk i samme system.",
   "eyebrow": "Case · Nettbutikk i Shopify",
   "hero_media": """
 <div class="case-hero">
@@ -769,13 +769,13 @@ CASES = [
       </figure>
     </div>""",
   "h1": "On the Record",
-  "dato": "2026-12-02",
+  "dato": "2027-01-02",
   "lead": "Platesjappa On the Record i Trondheim ville selge brukte plater på nett, ved siden av butikken. Vi bygde nettbutikken i Shopify fra bunnen. Butikken åpnet kvelden 1. desember 2026, med offisiell åpning 2. desember.",
   "butikk": "https://ontherecord.no",
   "butikk_tekst": "Besøk butikken på ontherecord.no",
   "body": """
 <div class="case-facts">
-  <div><b>200+</b><span>plater lagt inn</span></div>
+  <div><b>700+</b><span>plater lagt inn</span></div>
   <div><b>2.12</b><span>offisiell åpning</span></div>
   <div><b>1</b><span>lager for butikk og nett</span></div>
 </div>
@@ -803,7 +803,7 @@ CASES = [
 <li><strong>Agenter.</strong> Agenter laget produkttekst, kategori og søkeord for hver plate.</li>
 <li><strong>Kontroll.</strong> Vi gikk gjennom alt før platene ble satt som aktive i butikken.</li>
 </ol>
-<p>Over 200 plater kom inn på denne måten før åpning. Det samme oppsettet bruker vi når nye bunker kommer.</p>
+<p>Over 400 plater kom inn på denne måten før åpning, og nå har vi passert 700. Det samme oppsettet bruker vi når nye bunker kommer.</p>
 <h2>Hva betyr det for deg?</h2>
 <p>Har du mange varer, eller varer som ikke finnes i en ferdig produktliste, er det her vi sparer deg mest tid. Les mer om <a href="/nettbutikk-shopify/">nettbutikk i Shopify</a> og <a href="/automatisering/">automatisering med AI-agenter</a>.</p>
 """,
@@ -1237,7 +1237,7 @@ for navn in ("404.html", "personvern.html"):
             open(p, "w", encoding="utf-8").write(ny)
 
 dato_for_sti = {s["path"]: s.get("dato", DATO) for s in SIDER}
-urls = [("/", "2026-12-29"), ("/personvern.html", DATO)] + [(p, dato_for_sti.get(p, DATO)) for p, _ in TJENESTER] + [("/om/", dato_for_sti["/om/"])] + [(c["path"], c.get("dato", DATO)) for c in CASES] + [("/eksempler/", "2026-12-23")] + [("/artikler/", max([DATO] + [a["dato"] for a in ART_SIDER]))] + [(a["path"], a.get("oppdatert", a["dato"])) for a in ART_SIDER]
+urls = [("/", "2027-01-02"), ("/personvern.html", DATO)] + [(p, dato_for_sti.get(p, DATO)) for p, _ in TJENESTER] + [("/om/", dato_for_sti["/om/"])] + [(c["path"], c.get("dato", DATO)) for c in CASES] + [("/eksempler/", "2026-12-23")] + [("/artikler/", max([DATO] + [a["dato"] for a in ART_SIDER]))] + [(a["path"], a.get("oppdatert", a["dato"])) for a in ART_SIDER]
 sm = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(
     f"  <url><loc>{BASE}{u}</loc><lastmod>{d}</lastmod></url>\n" for u, d in urls) + "</urlset>\n"
 open(os.path.join(ROOT, "sitemap.xml"), "w", encoding="utf-8").write(sm)
